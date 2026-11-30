@@ -31,7 +31,7 @@
    "n_20d": 0,
    "avg_excess_20d": null,
    "hit_rate_20d": null,
-   "n_total": 8
+   "n_total": 12
   },
   {
    "signal_type": "🔵 三方共振",
@@ -42,7 +42,7 @@
    "n_20d": 0,
    "avg_excess_20d": null,
    "hit_rate_20d": null,
-   "n_total": 1
+   "n_total": 2
   },
   {
    "signal_type": "🟢 默默吸籌",
@@ -53,7 +53,7 @@
    "n_20d": 0,
    "avg_excess_20d": null,
    "hit_rate_20d": null,
-   "n_total": 3
+   "n_total": 18
   }
  ],
  "signals": [
@@ -155,7 +155,7 @@
    "n_20d": 14,
    "avg_excess_20d": 7.31,
    "hit_rate_20d": 71,
-   "n_total": 15
+   "n_total": 16
   },
   {
    "broker": "法人",
@@ -163,7 +163,7 @@
    "n_20d": 9,
    "avg_excess_20d": 4.37,
    "hit_rate_20d": 56,
-   "n_total": 13
+   "n_total": 14
   },
   {
    "broker": "（未具名）",

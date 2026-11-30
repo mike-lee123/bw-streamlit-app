@@ -1,5 +1,145 @@
 [
  {
+  "date": "2026-11-30",
+  "stock_id": "2330",
+  "name": "台積電",
+  "mentions": 6,
+  "in_watchlist": true,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81eFN3SUJ5Y1NBb2ZIZkxWeDVmSmlJQ3R5bjV2V3Z2ZV9KajUxS0dQd2NfcWpOM0xkZ0ZwN3g5SGpQb09wWElMWUxlMnc0UmpYTzJCUkVn?oc=5",
+    "time": "2026-11-30T03:10:00.000Z",
+    "title": "台股投資不只看台積電！00407A降低權值股集中度 布局AI供應鏈多元商機"
+   },
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWWVRNSm1RaDhyM0xUZzZzM2pjdXZlMGlWQ1dPM1Zab1h4Y1pyNjg1ZzFGeGdSVzFON3lxcUhsMDdUMEEtRmswMFhuaVZxb2ZOMnBvdWFB?oc=5",
+    "time": "2026-11-30T01:16:00.000Z",
+    "title": "台股狂噴1300點！ 台積電大漲50元 「這檔PCB」連拉3漲停"
+   },
+   {
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wbWE3TGJLSEM1d3Q4U3B6bndtOXNzN0ZJRVY3UFp6dHZQTHVVSHZKQVBWVmtUZ1U1aUxnZzAzOXNtUjR4NDBRb2kwNTA5UGpUaW8zRWprbmF1Zw?oc=5",
+    "time": "2026-11-30T04:01:00.000Z",
+    "title": "選後台股收復4萬點大關！台積電領軍盤中漲45元"
+   },
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96MFpQVE1ycEtwY1lSdUhhV1h3cGFMS3FiSjNNZk54TjFwWno2QUI3eDd3cndNTDFjcXhxNmhzaExKYkl3Qk9CNzJyYks1ZmlnVHJ1OG93?oc=5",
+    "time": "2026-11-30T06:21:00.000Z",
+    "title": "最後一把狂拉！台股收漲1811點、台積電噴百元 原因找到了"
+   },
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zczNoVk55amk0YkJaTFRmcGh3aTFyVFcxV2N4d3ZocmpEdHVON0xoOEpzb2xnYTRtMG4wUlh1WU13VTdYeW1ydWRsYUtfcm9LMTczZWpR?oc=5",
+    "time": "2026-11-30T01:38:00.000Z",
+    "title": "「135萬張台積電」外資倒貨誰接走？ 專家揭密：不是公司變差"
+   }
+  ],
+  "news_total": 58
+ },
+ {
+  "date": "2026-11-30",
+  "stock_id": "7717",
+  "name": "萊德光電-KY",
+  "mentions": 1,
+  "in_watchlist": true,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzNmhFR2pEaG9FZVI2RE9oNno1Z3BBakVwVG91WTEwWjVyakExenlWVkRTaEtvTzdIVGRNaEF0aDJZMGFMR2lOQU56b3NtcXVBSS1vbEhn?oc=5",
+    "time": "2026-11-30T05:05:00.000Z",
+    "title": "焦點股：SPCX百萬顆太空AI衛星引爆商機！萊德光電連三根漲停，明年營運看旺"
+   }
+  ],
+  "news_total": 58
+ },
+ {
+  "date": "2026-11-30",
+  "stock_id": "2313",
+  "name": "華通",
+  "mentions": 1,
+  "in_watchlist": true,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDVHpPcGdLZ29IeTBMamxHSjV4WjlTS2ZTdWpEa21Jbm83WUZKa0xaWVhrcFVsc3diOGJYZzFGTlFQX0pQOGZvR053U1ZtVmFhNFdnT0JRV3BDdw?oc=5",
+    "time": "2026-11-30T01:16:00.000Z",
+    "title": "太空AI資料中心帶旺「3族群」 法人點名華通、昇達科有望受惠"
+   }
+  ],
+  "news_total": 58
+ },
+ {
+  "date": "2026-11-30",
+  "stock_id": "2317",
+  "name": "鴻海",
+  "mentions": 1,
+  "in_watchlist": true,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qMWttTVZIdmxpUzBWV2ExbHc5a3l6VzV1c1ZjOFJCZlpRRlUyOGJFUEVRWWx0M2RDRDkwb2xHR0xRMWVReWVrMHJSVm92VnFDZmF6RWpB?oc=5",
+    "time": "2026-11-30T01:05:00.000Z",
+    "title": "個股：鴻海再次攜手海洋大學，第二期專案投入3000萬打造台灣海洋復育基石"
+   }
+  ],
+  "news_total": 58
+ },
+ {
+  "date": "2026-11-30",
+  "stock_id": "2345",
+  "name": "智邦",
+  "mentions": 1,
+  "in_watchlist": true,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13VGdGbVdDdmotMUJ1V1RrQ0ZUVFRZZE1sVDBqQXExRW1VbDFGZ3A0Z3JkeDJ2bjhNbFgzdEVBQmNSLVR5bDVZQ1FRN042MVJQTEFDd19R?oc=5",
+    "time": "2026-11-30T03:05:00.000Z",
+    "title": "外資觀點：AI網通需求＋產品附加價值升，外資看好智邦目標價喊3200、2250元"
+   }
+  ],
+  "news_total": 58
+ },
+ {
+  "date": "2026-11-30",
+  "stock_id": "2892",
+  "name": "第一金",
+  "mentions": 1,
+  "in_watchlist": true,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yU01QTTlZWUgtb3RUeWt2MUFPblFQN05MdHVmN0N5ZmE2enNaQ1dOMWFqY1hjejFENGd0Qnp5VlFiMm1iRU15NU9qNlRwS3YySjhfdkln?oc=5",
+    "time": "2026-11-30T03:05:00.000Z",
+    "title": "個股：第一金(2892)前三季獲利年增26.9%，EPS 1.82元創高，早盤股價漲逾4%"
+   }
+  ],
+  "news_total": 58
+ },
+ {
+  "date": "2026-11-30",
+  "stock_id": "3491",
+  "name": "昇達科",
+  "mentions": 1,
+  "in_watchlist": true,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDVHpPcGdLZ29IeTBMamxHSjV4WjlTS2ZTdWpEa21Jbm83WUZKa0xaWVhrcFVsc3diOGJYZzFGTlFQX0pQOGZvR053U1ZtVmFhNFdnT0JRV3BDdw?oc=5",
+    "time": "2026-11-30T01:16:00.000Z",
+    "title": "太空AI資料中心帶旺「3族群」 法人點名華通、昇達科有望受惠"
+   }
+  ],
+  "news_total": 58
+ },
+ {
+  "date": "2026-11-30",
+  "stock_id": "1605",
+  "name": "華新",
+  "mentions": 1,
+  "in_watchlist": false,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jU01DUld5Umc3Tm41T1IzRHV0QXh4QmNzR2FDX0x4Z0RrRG02V1dvQnZfQ0g5bHpaank4UXFzWEEyYjVZSUhoXy0yeWl0X1NId1NlX3hR?oc=5",
+    "time": "2026-11-30T01:05:00.000Z",
+    "title": "個股：鉬鐵漲幅顯著，華新(1605)12月盤價316系每公噸大漲5000元"
+   }
+  ],
+  "news_total": 58
+ },
+ {
   "date": "2026-11-27",
   "stock_id": "2330",
   "name": "台積電",
@@ -15,6 +155,21 @@
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvXy1UcWY4UElaTnRGY2hpaUlxTmhNdHRQenU2QUtqUEFzYjFuZ3lfM0tjRE4yWW4zUEo2VUdGMkxURzVvSW1IclZJWDQ2WDhRLTV0OHZRZWZrQQ?oc=5",
     "time": "2026-11-27T04:32:00.000Z",
     "title": "4年前台積電、4年後美光 張善政轟：別把產業當選舉工具"
+   }
+  ],
+  "news_total": 65
+ },
+ {
+  "date": "2026-11-27",
+  "stock_id": "2880",
+  "name": "華南金",
+  "mentions": 1,
+  "in_watchlist": true,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfYjVwUlg0SVBrcFR4dS1TMlgyQTNBU3VPZU5SUnhmX3FjZWxRSDBqQ2pYRVh2N2dLNjNUcWt6M2k5RlZURmRYUkJVczk0VUdVaFkxQ3Jn?oc=5",
+    "time": "2026-11-27T02:04:00.000Z",
+    "title": "個股：華南金(2880)多元獲利引擎發威，前10月EPS 2.02元賺贏去年全年"
    }
   ],
   "news_total": 65
@@ -51,30 +206,15 @@
  },
  {
   "date": "2026-11-27",
-  "stock_id": "2880",
-  "name": "華南金",
-  "mentions": 1,
-  "in_watchlist": true,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfYjVwUlg0SVBrcFR4dS1TMlgyQTNBU3VPZU5SUnhmX3FjZWxRSDBqQ2pYRVh2N2dLNjNUcWt6M2k5RlZURmRYUkJVczk0VUdVaFkxQ3Jn?oc=5",
-    "time": "2026-11-27T02:04:00.000Z",
-    "title": "個股：華南金(2880)多元獲利引擎發威，前10月EPS 2.02元賺贏去年全年"
-   }
-  ],
-  "news_total": 65
- },
- {
-  "date": "2026-11-27",
-  "stock_id": "6415",
-  "name": "矽力-KY",
+  "stock_id": "6689",
+  "name": "伊雲谷",
   "mentions": 1,
   "in_watchlist": false,
   "titles": [
    {
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqN3pMUThVdXNzckR2SnFXTnozVVRaaEtkQ2lMY0FNN1lRekxMWGdKN3FjdmxlbE1WdHFnMlhjaXpfYVNTRVFManBSVUl5SGZsTUhGag?oc=5",
-    "time": "2026-11-27T03:04:00.000Z",
-    "title": "個股：AI與車用撐腰，矽力-KY(6415)2027年營收拚增逾2成、毛利率站回50%以上"
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aLUFYZU96SWo0c3VSY212b2hIbFQ0bjVFQk5wbDBjOGdhLUpRUTBMWHZlcGxyajJHeGNCT3FMUzdWVmdYTnI2UnFYelJXb1MxajRiTjVn?oc=5",
+    "time": "2026-11-27T04:04:00.000Z",
+    "title": "個股：瞄準端到端數位轉型，伊雲谷(6689)旗下雲爍數位eCloudXD進軍市場"
    }
   ],
   "news_total": 65
@@ -126,15 +266,15 @@
  },
  {
   "date": "2026-11-27",
-  "stock_id": "6689",
-  "name": "伊雲谷",
+  "stock_id": "6415",
+  "name": "矽力-KY",
   "mentions": 1,
   "in_watchlist": false,
   "titles": [
    {
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aLUFYZU96SWo0c3VSY212b2hIbFQ0bjVFQk5wbDBjOGdhLUpRUTBMWHZlcGxyajJHeGNCT3FMUzdWVmdYTnI2UnFYelJXb1MxajRiTjVn?oc=5",
-    "time": "2026-11-27T04:04:00.000Z",
-    "title": "個股：瞄準端到端數位轉型，伊雲谷(6689)旗下雲爍數位eCloudXD進軍市場"
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqN3pMUThVdXNzckR2SnFXTnozVVRaaEtkQ2lMY0FNN1lRekxMWGdKN3FjdmxlbE1WdHFnMlhjaXpfYVNTRVFManBSVUl5SGZsTUhGag?oc=5",
+    "time": "2026-11-27T03:04:00.000Z",
+    "title": "個股：AI與車用撐腰，矽力-KY(6415)2027年營收拚增逾2成、毛利率站回50%以上"
    }
   ],
   "news_total": 65
@@ -186,60 +326,15 @@
  },
  {
   "date": "2026-11-26",
-  "stock_id": "8086",
-  "name": "宏捷科",
+  "stock_id": "2317",
+  "name": "鴻海",
   "mentions": 1,
   "in_watchlist": true,
   "titles": [
    {
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TSUo1cm44UVRnSklaUUNUMGpibC1hbDVFMEREanY5RXRxNmtQQ1N2dXdpNEhWOS1xUzJkWi0yODVNRHRXbWRBSzNTaVdaSWk0dEpGMmF3?oc=5",
-    "time": "2026-11-26T05:04:00.000Z",
-    "title": "個股：報價調漲與市占擴張助攻，宏捷科(8086)2027年營收、毛利率將顯著成長"
-   }
-  ],
-  "news_total": 73
- },
- {
-  "date": "2026-11-26",
-  "stock_id": "6830",
-  "name": "汎銓",
-  "mentions": 1,
-  "in_watchlist": true,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOOUV6VGM0TFFYNFMxWnpMSWdEblZsQXl4TVdxZno1OXQ1b0xudkt1R1NZMFNmN1FnZXc1Yk9OUTFKSWZFbHpzVl9oaDhTa2pGWTloVA?oc=5",
-    "time": "2026-11-26T04:04:00.000Z",
-    "title": "產業：汎銓與光焱專利侵權案估明年上半現初步結果，光焱獲得客戶認可"
-   }
-  ],
-  "news_total": 73
- },
- {
-  "date": "2026-11-26",
-  "stock_id": "6515",
-  "name": "穎崴",
-  "mentions": 1,
-  "in_watchlist": true,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42ZGRSNDlHRHBEWkxhcDhnQnB5dmVsNkJOUFl1SWhVdGFmcmJrZnMzRVNwLXJEaWh6M3dwQnJTUmxTM1JDV2RwT09LaXdQMnRhQUFUWVlCMTRXUQ?oc=5",
-    "time": "2026-11-26T06:41:00.000Z",
-    "title": "GPU、ASIC需求續旺！ 穎崴估明年雙位數成長"
-   }
-  ],
-  "news_total": 73
- },
- {
-  "date": "2026-11-26",
-  "stock_id": "3105",
-  "name": "穩懋",
-  "mentions": 1,
-  "in_watchlist": true,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZeHZiWG8yTlcycXFOcmZUQzQzVm1UejRZZWZHc2prdnhUdnhOa1JZd1BVLXhRRU1IU3FqS0pBNUhhS3J3R2JIeWo2QjRaVnBOT3B0cDVBX2kydw?oc=5",
-    "time": "2026-11-26T03:08:00.000Z",
-    "title": "SpaceX獲准擴大部署星系 台廠低軌衛星開轟趴 華通、穩懋攻漲停"
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45NV9ieFQzRFoyUFZKS3pxYzdGcGF3djN1YW9Pd21BNHlXZGdCU3FfSTh6amVrNmRPdl96ZkU2bnA2U3FaS2IyWWVoTnA1UndReEVSNG1vQ050dw?oc=5",
+    "time": "2026-11-25T11:16:00.000Z",
+    "title": "鴻海印度子公司挨控延遲付款 廠商追討4.8億提破產聲請"
    }
   ],
   "news_total": 73
@@ -261,15 +356,60 @@
  },
  {
   "date": "2026-11-26",
-  "stock_id": "2317",
-  "name": "鴻海",
+  "stock_id": "6515",
+  "name": "穎崴",
   "mentions": 1,
   "in_watchlist": true,
   "titles": [
    {
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45NV9ieFQzRFoyUFZKS3pxYzdGcGF3djN1YW9Pd21BNHlXZGdCU3FfSTh6amVrNmRPdl96ZkU2bnA2U3FaS2IyWWVoTnA1UndReEVSNG1vQ050dw?oc=5",
-    "time": "2026-11-25T11:16:00.000Z",
-    "title": "鴻海印度子公司挨控延遲付款 廠商追討4.8億提破產聲請"
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42ZGRSNDlHRHBEWkxhcDhnQnB5dmVsNkJOUFl1SWhVdGFmcmJrZnMzRVNwLXJEaWh6M3dwQnJTUmxTM1JDV2RwT09LaXdQMnRhQUFUWVlCMTRXUQ?oc=5",
+    "time": "2026-11-26T06:41:00.000Z",
+    "title": "GPU、ASIC需求續旺！ 穎崴估明年雙位數成長"
+   }
+  ],
+  "news_total": 73
+ },
+ {
+  "date": "2026-11-26",
+  "stock_id": "6830",
+  "name": "汎銓",
+  "mentions": 1,
+  "in_watchlist": true,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOOUV6VGM0TFFYNFMxWnpMSWdEblZsQXl4TVdxZno1OXQ1b0xudkt1R1NZMFNmN1FnZXc1Yk9OUTFKSWZFbHpzVl9oaDhTa2pGWTloVA?oc=5",
+    "time": "2026-11-26T04:04:00.000Z",
+    "title": "產業：汎銓與光焱專利侵權案估明年上半現初步結果，光焱獲得客戶認可"
+   }
+  ],
+  "news_total": 73
+ },
+ {
+  "date": "2026-11-26",
+  "stock_id": "8086",
+  "name": "宏捷科",
+  "mentions": 1,
+  "in_watchlist": true,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TSUo1cm44UVRnSklaUUNUMGpibC1hbDVFMEREanY5RXRxNmtQQ1N2dXdpNEhWOS1xUzJkWi0yODVNRHRXbWRBSzNTaVdaSWk0dEpGMmF3?oc=5",
+    "time": "2026-11-26T05:04:00.000Z",
+    "title": "個股：報價調漲與市占擴張助攻，宏捷科(8086)2027年營收、毛利率將顯著成長"
+   }
+  ],
+  "news_total": 73
+ },
+ {
+  "date": "2026-11-26",
+  "stock_id": "3105",
+  "name": "穩懋",
+  "mentions": 1,
+  "in_watchlist": true,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZeHZiWG8yTlcycXFOcmZUQzQzVm1UejRZZWZHc2prdnhUdnhOa1JZd1BVLXhRRU1IU3FqS0pBNUhhS3J3R2JIeWo2QjRaVnBOT3B0cDVBX2kydw?oc=5",
+    "time": "2026-11-26T03:08:00.000Z",
+    "title": "SpaceX獲准擴大部署星系 台廠低軌衛星開轟趴 華通、穩懋攻漲停"
    }
   ],
   "news_total": 73
@@ -296,15 +436,15 @@
  },
  {
   "date": "2026-11-26",
-  "stock_id": "7785",
-  "name": "北祥科服",
+  "stock_id": "2465",
+  "name": "麗臺",
   "mentions": 1,
   "in_watchlist": false,
   "titles": [
    {
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FbWVlc2M4emhBZDVUcGpzeG9pSnozMVpJVGg5TzdnVkdxcFpCNVhDQVQ1U1dIbFB5T2VjUnJSVXlqNXJyNXV0bEVDQ0VZeUJESnJnQQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kUHZRZWFxSUVWMktCeXN1UFJqWWlUS1laREtYendMY0F2U3NGVUF1VXMzWktXZ1I4WERfeVNRblRSY3g0Q1NSX2hZemFSMXZDcE5hS3hn?oc=5",
     "time": "2026-11-26T05:04:00.000Z",
-    "title": "興櫃：台灣積層(8999)、北祥科服(7785)25日送件申請上櫃"
+    "title": "個股：麗臺(2465)AI業務升空，獲高盛大啖逾5%股權，大訊也通吃私募全餐"
    }
   ],
   "news_total": 73
@@ -335,6 +475,21 @@
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tanBmZlhLV001SnczNi1DQXJvZGRqV1BObDA3X2V6NTk1NWhLa0xVVFV0eDZDc3FTcXI0aTkteHpjeEN1NEpUUGJ0cGwxQ2dUMjZoMGxn?oc=5",
     "time": "2026-11-26T04:04:00.000Z",
     "title": "個股：宏于電機(7869)前三季賺逾一個股本，模組化與海外布局啟動成長"
+   }
+  ],
+  "news_total": 73
+ },
+ {
+  "date": "2026-11-26",
+  "stock_id": "7785",
+  "name": "北祥科服",
+  "mentions": 1,
+  "in_watchlist": false,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FbWVlc2M4emhBZDVUcGpzeG9pSnozMVpJVGg5TzdnVkdxcFpCNVhDQVQ1U1dIbFB5T2VjUnJSVXlqNXJyNXV0bEVDQ0VZeUJESnJnQQ?oc=5",
+    "time": "2026-11-26T05:04:00.000Z",
+    "title": "興櫃：台灣積層(8999)、北祥科服(7785)25日送件申請上櫃"
    }
   ],
   "news_total": 73
@@ -395,21 +550,6 @@
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mV1ROb3hiY0MzREJTd2M3MFFKc1RxVXM3bkpQVFpURlVxazQ3OWVRTmlUd05EeWw2cllrTkhfN0Zud3RzM1Z6SDRXRldoWk45bWRfM0F3?oc=5",
     "time": "2026-11-26T01:17:00.000Z",
     "title": "政院關稅拚15%不疊加！台股漲927點 大立光、國巨攻漲停"
-   }
-  ],
-  "news_total": 73
- },
- {
-  "date": "2026-11-26",
-  "stock_id": "2465",
-  "name": "麗臺",
-  "mentions": 1,
-  "in_watchlist": false,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kUHZRZWFxSUVWMktCeXN1UFJqWWlUS1laREtYendMY0F2U3NGVUF1VXMzWktXZ1I4WERfeVNRblRSY3g0Q1NSX2hZemFSMXZDcE5hS3hn?oc=5",
-    "time": "2026-11-26T05:04:00.000Z",
-    "title": "個股：麗臺(2465)AI業務升空，獲高盛大啖逾5%股權，大訊也通吃私募全餐"
    }
   ],
   "news_total": 73
@@ -511,21 +651,6 @@
  },
  {
   "date": "2026-11-25",
-  "stock_id": "0050",
-  "name": "元大台灣50",
-  "mentions": 1,
-  "in_watchlist": true,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43OGNXSTRncVJ4V0lFSUhpUXhrdzV3dU1JVjdIa200cTMwX015bEc2dXk0TENoUUpZQlZzRW8zWjR1UnN6MlVkY0FJeGJLSFAwUUtPWWlndzJUUQ?oc=5",
-    "time": "2026-11-25T00:27:00.000Z",
-    "title": "今年首例！「元大台灣50反1」爆3946萬違約交割"
-   }
-  ],
-  "news_total": 74
- },
- {
-  "date": "2026-11-25",
   "stock_id": "3081",
   "name": "聯亞",
   "mentions": 1,
@@ -556,15 +681,15 @@
  },
  {
   "date": "2026-11-25",
-  "stock_id": "2308",
-  "name": "台達電",
+  "stock_id": "0050",
+  "name": "元大台灣50",
   "mentions": 1,
   "in_watchlist": true,
   "titles": [
    {
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xcUl6bmZoTWNJdjZOaEpJZmM0UC1nM0ZkQl9tM0NiUGhjN25Wa09tQVNMSmljLTlrR1p0T0FHRHJ5TktDT25IVDVkMjNpbVF3WFVXYlhB?oc=5",
-    "time": "2026-11-25T01:19:00.000Z",
-    "title": "台股重挫1800點！台達電、台塑化走高 資安概念逆勢強"
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43OGNXSTRncVJ4V0lFSUhpUXhrdzV3dU1JVjdIa200cTMwX015bEc2dXk0TENoUUpZQlZzRW8zWjR1UnN6MlVkY0FJeGJLSFAwUUtPWWlndzJUUQ?oc=5",
+    "time": "2026-11-25T00:27:00.000Z",
+    "title": "今年首例！「元大台灣50反1」爆3946萬違約交割"
    }
   ],
   "news_total": 74
@@ -595,6 +720,21 @@
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KYUFFVXhER1NZeGNRU0NIaHFJeldZeWwtWFlKVllOd0NyZkN0b3ZSMy03ME5BejBNc3JtakExYThaRW85S0FsN2dseUkyX0FSSWtzSHFB?oc=5",
     "time": "2026-11-25T06:05:00.000Z",
     "title": "個股：中鋼(2002)節能減碳成果獲肯定，連續16年獲頒溫室氣體減量績優廠商"
+   }
+  ],
+  "news_total": 74
+ },
+ {
+  "date": "2026-11-25",
+  "stock_id": "2308",
+  "name": "台達電",
+  "mentions": 1,
+  "in_watchlist": true,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xcUl6bmZoTWNJdjZOaEpJZmM0UC1nM0ZkQl9tM0NiUGhjN25Wa09tQVNMSmljLTlrR1p0T0FHRHJ5TktDT25IVDVkMjNpbVF3WFVXYlhB?oc=5",
+    "time": "2026-11-25T01:19:00.000Z",
+    "title": "台股重挫1800點！台達電、台塑化走高 資安概念逆勢強"
    }
   ],
   "news_total": 74
@@ -791,21 +931,6 @@
  },
  {
   "date": "2026-11-24",
-  "stock_id": "3231",
-  "name": "緯創",
-  "mentions": 1,
-  "in_watchlist": true,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEZXdmdWpCOGtoM09Fd3ItY1lySFlTM2tEdEZxbjdXTWJTNVZjSzZMV2oydmFKYjdHRUtpeFg0bF9fMEtmMUhGUlpuX3oyLWxfSGd4SU1R?oc=5",
-    "time": "2026-11-24T06:05:00.000Z",
-    "title": "個股：AI教父回歸，AI大廠股價獲救，廣達/緯創/緯穎PE跌破10倍直接鎖漲停"
-   }
-  ],
-  "news_total": 85
- },
- {
-  "date": "2026-11-24",
   "stock_id": "2382",
   "name": "廣達",
   "mentions": 1,
@@ -866,6 +991,21 @@
  },
  {
   "date": "2026-11-24",
+  "stock_id": "3231",
+  "name": "緯創",
+  "mentions": 1,
+  "in_watchlist": true,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEZXdmdWpCOGtoM09Fd3ItY1lySFlTM2tEdEZxbjdXTWJTNVZjSzZMV2oydmFKYjdHRUtpeFg0bF9fMEtmMUhGUlpuX3oyLWxfSGd4SU1R?oc=5",
+    "time": "2026-11-24T06:05:00.000Z",
+    "title": "個股：AI教父回歸，AI大廠股價獲救，廣達/緯創/緯穎PE跌破10倍直接鎖漲停"
+   }
+  ],
+  "news_total": 85
+ },
+ {
+  "date": "2026-11-24",
   "stock_id": "6830",
   "name": "汎銓",
   "mentions": 1,
@@ -881,105 +1021,15 @@
  },
  {
   "date": "2026-11-24",
-  "stock_id": "7827",
-  "name": "漢康-KY創",
+  "stock_id": "2357",
+  "name": "華碩",
   "mentions": 1,
   "in_watchlist": false,
   "titles": [
    {
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92WndBMGltdjh2WVQzbnpuM0o1aVVPaEtWeVBmZV9PZ0NDWTNmbHlQOWZJZThtN3ZEdzRUY0V0V2JOSF9lME5Mb2hIeGRVM0xYY3l4dGln?oc=5",
-    "time": "2026-11-24T02:05:00.000Z",
-    "title": "個股：漢康-KY創(7827)HCB301臨床暫停股價崩，董座自掏腰包加碼持股"
-   }
-  ],
-  "news_total": 85
- },
- {
-  "date": "2026-11-24",
-  "stock_id": "7978",
-  "name": "明昌國際",
-  "mentions": 1,
-  "in_watchlist": false,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EVmRwcW5DVzE3UzJSb0dmekp3RDVOaGJWelpYMzl6X1V0WklnS1ROWGZZVXZ3Y1lRenc2eXVOMjB4RXhyVE5Ub21RNWFqaE9MZ2ZiRA?oc=5",
-    "time": "2026-11-24T03:05:00.000Z",
-    "title": "未上市：明昌國際(7978)23日送件，最快12月中旬登興櫃"
-   }
-  ],
-  "news_total": 85
- },
- {
-  "date": "2026-11-24",
-  "stock_id": "009830",
-  "name": "中信金屬及礦業",
-  "mentions": 1,
-  "in_watchlist": false,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GRkV0dmNJVVZzSWd6SDlkYUxIUlFBNlg5NDQ0Nk0tR3ZUclBJcGRyR0JSMGRwaXBlcDl5NHhmQzd0UEZiSzBNeTRTVzBXZFZjUVl5Sg?oc=5",
-    "time": "2026-11-24T03:05:00.000Z",
-    "title": "基金：中信金屬及礦業(009830)募集至27日，聚焦美金屬礦業、AI與能源轉型商機"
-   }
-  ],
-  "news_total": 85
- },
- {
-  "date": "2026-11-24",
-  "stock_id": "4904",
-  "name": "遠傳",
-  "mentions": 1,
-  "in_watchlist": false,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYRXM2b1BzLUZDQ0Q3RmdnR1lPM1R3M3RoTG9EZVloc29iS0oxd1A0RUNJN0U0dTQxalZKTDBZVkdxd2R5VDNCOXJwWGlBQlRheEg3NUdB?oc=5",
-    "time": "2026-11-24T01:05:00.000Z",
-    "title": "個股：遠傳(4904)稱行動通信與衛星頻譜共存共用為國際趨勢，無移頻之必要"
-   }
-  ],
-  "news_total": 85
- },
- {
-  "date": "2026-11-24",
-  "stock_id": "6143",
-  "name": "振曜",
-  "mentions": 1,
-  "in_watchlist": false,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vNGdTQ19vVVJSdEpQcWVhMHpsVGxaRjFZaEstNGZYNmk5WjY3SUJ0dUkxdTdfQXFwczlBWlZOYTFXN1QyamI4UlpYNnBEOGVfLVI3MGd3?oc=5",
-    "time": "2026-11-24T04:05:00.000Z",
-    "title": "個股：振曜(6143)Q4不旺力拚持平Q3，明年攜大客戶再推全彩電子書全球首發"
-   }
-  ],
-  "news_total": 85
- },
- {
-  "date": "2026-11-24",
-  "stock_id": "6925",
-  "name": "意藍",
-  "mentions": 1,
-  "in_watchlist": false,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94YWdVd1p4S09OeUhPNzRpS3hldG9pOTBEOU5lYVVTMUt3V3BER3NRQzFBeTdjVTNzVWZFLUtTcnFfNmhxa0pHeGVBU2xUUmR4bmFaYlVn?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EdG1IUFdVcjc2ekVucU9MRy1EX3dNMDNJbVRkZWNKWEZnYlhDVXBIZ09vT3FyQjNicDc4NVNXaUdzcW44RERSU29USlFIXzlsWE1xTk9B?oc=5",
     "time": "2026-11-24T06:05:00.000Z",
-    "title": "個股：意藍(6925)自結10月EPS 0.41元，Q4旺季營運動能可期"
-   }
-  ],
-  "news_total": 85
- },
- {
-  "date": "2026-11-24",
-  "stock_id": "7942",
-  "name": "東佑達",
-  "mentions": 1,
-  "in_watchlist": false,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BXzFqdDFuaTBBT1NCWllMZGZQWkxEOEhLcHhUR2ZEU0F6ZUxJSHpDdXRXVHkyeXIxM0VlOVVTbTZWRjVDWEp6b1IzVzl5NjVZZUdueg?oc=5",
-    "time": "2026-11-24T05:05:00.000Z",
-    "title": "興櫃：東佑達(7942)參展無人載具暨機器人展，聚焦半導體、人形機器人及CPO"
+    "title": "個股：擴大佈局邊緣AI，華碩(2357)推醫用超音波AI Agent平台，12/22上線"
    }
   ],
   "news_total": 85
@@ -995,21 +1045,6 @@
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HeXpxQm1kX1g0SE9Qd0tZNWFYY2c0cVFfdU1rZ0Q2Nl9NN29KWElrd0U2bVV4b2N3RS1NS1FFM3lxdTRyQ2gxVG5SWHV1MlhXaDVrVGJn?oc=5",
     "time": "2026-11-24T05:05:00.000Z",
     "title": "個股：華邦電(2344)攜手成大設共同研發中心，年投千萬培育半導體人才"
-   }
-  ],
-  "news_total": 85
- },
- {
-  "date": "2026-11-24",
-  "stock_id": "2357",
-  "name": "華碩",
-  "mentions": 1,
-  "in_watchlist": false,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EdG1IUFdVcjc2ekVucU9MRy1EX3dNMDNJbVRkZWNKWEZnYlhDVXBIZ09vT3FyQjNicDc4NVNXaUdzcW44RERSU29USlFIXzlsWE1xTk9B?oc=5",
-    "time": "2026-11-24T06:05:00.000Z",
-    "title": "個股：擴大佈局邊緣AI，華碩(2357)推醫用超音波AI Agent平台，12/22上線"
    }
   ],
   "news_total": 85
@@ -1075,6 +1110,111 @@
   "news_total": 85
  },
  {
+  "date": "2026-11-24",
+  "stock_id": "4904",
+  "name": "遠傳",
+  "mentions": 1,
+  "in_watchlist": false,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYRXM2b1BzLUZDQ0Q3RmdnR1lPM1R3M3RoTG9EZVloc29iS0oxd1A0RUNJN0U0dTQxalZKTDBZVkdxd2R5VDNCOXJwWGlBQlRheEg3NUdB?oc=5",
+    "time": "2026-11-24T01:05:00.000Z",
+    "title": "個股：遠傳(4904)稱行動通信與衛星頻譜共存共用為國際趨勢，無移頻之必要"
+   }
+  ],
+  "news_total": 85
+ },
+ {
+  "date": "2026-11-24",
+  "stock_id": "6143",
+  "name": "振曜",
+  "mentions": 1,
+  "in_watchlist": false,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vNGdTQ19vVVJSdEpQcWVhMHpsVGxaRjFZaEstNGZYNmk5WjY3SUJ0dUkxdTdfQXFwczlBWlZOYTFXN1QyamI4UlpYNnBEOGVfLVI3MGd3?oc=5",
+    "time": "2026-11-24T04:05:00.000Z",
+    "title": "個股：振曜(6143)Q4不旺力拚持平Q3，明年攜大客戶再推全彩電子書全球首發"
+   }
+  ],
+  "news_total": 85
+ },
+ {
+  "date": "2026-11-24",
+  "stock_id": "6925",
+  "name": "意藍",
+  "mentions": 1,
+  "in_watchlist": false,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94YWdVd1p4S09OeUhPNzRpS3hldG9pOTBEOU5lYVVTMUt3V3BER3NRQzFBeTdjVTNzVWZFLUtTcnFfNmhxa0pHeGVBU2xUUmR4bmFaYlVn?oc=5",
+    "time": "2026-11-24T06:05:00.000Z",
+    "title": "個股：意藍(6925)自結10月EPS 0.41元，Q4旺季營運動能可期"
+   }
+  ],
+  "news_total": 85
+ },
+ {
+  "date": "2026-11-24",
+  "stock_id": "7827",
+  "name": "漢康-KY創",
+  "mentions": 1,
+  "in_watchlist": false,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92WndBMGltdjh2WVQzbnpuM0o1aVVPaEtWeVBmZV9PZ0NDWTNmbHlQOWZJZThtN3ZEdzRUY0V0V2JOSF9lME5Mb2hIeGRVM0xYY3l4dGln?oc=5",
+    "time": "2026-11-24T02:05:00.000Z",
+    "title": "個股：漢康-KY創(7827)HCB301臨床暫停股價崩，董座自掏腰包加碼持股"
+   }
+  ],
+  "news_total": 85
+ },
+ {
+  "date": "2026-11-24",
+  "stock_id": "7942",
+  "name": "東佑達",
+  "mentions": 1,
+  "in_watchlist": false,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BXzFqdDFuaTBBT1NCWllMZGZQWkxEOEhLcHhUR2ZEU0F6ZUxJSHpDdXRXVHkyeXIxM0VlOVVTbTZWRjVDWEp6b1IzVzl5NjVZZUdueg?oc=5",
+    "time": "2026-11-24T05:05:00.000Z",
+    "title": "興櫃：東佑達(7942)參展無人載具暨機器人展，聚焦半導體、人形機器人及CPO"
+   }
+  ],
+  "news_total": 85
+ },
+ {
+  "date": "2026-11-24",
+  "stock_id": "7978",
+  "name": "明昌國際",
+  "mentions": 1,
+  "in_watchlist": false,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EVmRwcW5DVzE3UzJSb0dmekp3RDVOaGJWelpYMzl6X1V0WklnS1ROWGZZVXZ3Y1lRenc2eXVOMjB4RXhyVE5Ub21RNWFqaE9MZ2ZiRA?oc=5",
+    "time": "2026-11-24T03:05:00.000Z",
+    "title": "未上市：明昌國際(7978)23日送件，最快12月中旬登興櫃"
+   }
+  ],
+  "news_total": 85
+ },
+ {
+  "date": "2026-11-24",
+  "stock_id": "009830",
+  "name": "中信金屬及礦業",
+  "mentions": 1,
+  "in_watchlist": false,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GRkV0dmNJVVZzSWd6SDlkYUxIUlFBNlg5NDQ0Nk0tR3ZUclBJcGRyR0JSMGRwaXBlcDl5NHhmQzd0UEZiSzBNeTRTVzBXZFZjUVl5Sg?oc=5",
+    "time": "2026-11-24T03:05:00.000Z",
+    "title": "基金：中信金屬及礦業(009830)募集至27日，聚焦美金屬礦業、AI與能源轉型商機"
+   }
+  ],
+  "news_total": 85
+ },
+ {
   "date": "2026-11-23",
   "stock_id": "2303",
   "name": "聯電",
@@ -1116,6 +1256,21 @@
  },
  {
   "date": "2026-11-23",
+  "stock_id": "7717",
+  "name": "萊德光電-KY",
+  "mentions": 1,
+  "in_watchlist": true,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ocU41bzZ5cExKdlJ5Qkc0aDhHSDNtVmRlY0kwMVpBalRwNkpwY1RsZERVQnRTTXhxcXNibU1fX056YzA1RDJNcm1JQmluWHhJUkgzV2NB?oc=5",
+    "time": "2026-11-23T06:05:00.000Z",
+    "title": "個股：萊德光電-KY(7717)衛星部署加速、規格升級雙引擎，明年營運續看旺"
+   }
+  ],
+  "news_total": 62
+ },
+ {
+  "date": "2026-11-23",
   "stock_id": "2454",
   "name": "聯發科",
   "mentions": 1,
@@ -1131,15 +1286,30 @@
  },
  {
   "date": "2026-11-23",
-  "stock_id": "7717",
-  "name": "萊德光電-KY",
+  "stock_id": "1568",
+  "name": "倉佑",
   "mentions": 1,
-  "in_watchlist": true,
+  "in_watchlist": false,
   "titles": [
    {
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ocU41bzZ5cExKdlJ5Qkc0aDhHSDNtVmRlY0kwMVpBalRwNkpwY1RsZERVQnRTTXhxcXNibU1fX056YzA1RDJNcm1JQmluWHhJUkgzV2NB?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCc0FZU0pqU2R5VUNOd0RxcUg5dFlwQ2FTamRBdVQ3NjFfa3FzTmphdTQ5UTlLRC1zOGRkUno5TF90dEQwTjAya1JOTkVTal9XWUtDMzlB?oc=5",
     "time": "2026-11-23T06:05:00.000Z",
-    "title": "個股：萊德光電-KY(7717)衛星部署加速、規格升級雙引擎，明年營運續看旺"
+    "title": "個股：倉佑(1568)訂單能見度直達明年Q4，看好未來營運動能"
+   }
+  ],
+  "news_total": 62
+ },
+ {
+  "date": "2026-11-23",
+  "stock_id": "00757",
+  "name": "ETF",
+  "mentions": 1,
+  "in_watchlist": false,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfNjNRX2p3QXVSX1lJSmJTUkE5ME5KT1V6U2FWNFhyM0xQUmVqZmlWSjduTkFOVVpwSmM5MVlfeER5Qm0zZFFGbFpNNHpNWmFOR3JLaQ?oc=5",
+    "time": "2026-11-23T02:05:00.000Z",
+    "title": "基金：統一FANG+ETF(00757)分割投票倒數，1張門檻有望降至2萬元"
    }
   ],
   "news_total": 62
@@ -1161,6 +1331,21 @@
  },
  {
   "date": "2026-11-23",
+  "stock_id": "7788",
+  "name": "松川精密",
+  "mentions": 1,
+  "in_watchlist": false,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzQkFkeHNOalowbkRUNjc1Z1drM09hOVNyWXVGaTdSLTBCVU1qTXE2NDR3YXVmUHR2anYzeFZtR2sxSG0zLXpNTER4RjduclpRdmt3bTF3?oc=5",
+    "time": "2026-11-23T05:05:00.000Z",
+    "title": "焦點股：松川精密(7788)AI比重拼20%，獲利動能看增，股價樂奔漲停"
+   }
+  ],
+  "news_total": 62
+ },
+ {
+  "date": "2026-11-23",
   "stock_id": "7781",
   "name": "昕力資*",
   "mentions": 1,
@@ -1170,6 +1355,21 @@
     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVTy03LUs3ZzhXMlp0M2R0d21hdzQ2dDZYRkRCc2hMZ3NHTkxsUDlMelFXLTJqMjFkQ1ZmUTYyWGd5czZMSEZjZDJLa0FOaHBLbnFSRw?oc=5",
     "time": "2026-11-23T01:05:00.000Z",
     "title": "興櫃：昕力資*(7781)力拚Q4單季轉盈，規劃12月中旬申請上櫃"
+   }
+  ],
+  "news_total": 62
+ },
+ {
+  "date": "2026-11-23",
+  "stock_id": "6603",
+  "name": "富強鑫",
+  "mentions": 1,
+  "in_watchlist": false,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPdHpsOUtzSVBWdHVyMmZXVHZ3a0NtckRvUHVDY0hCSXRSaG1NcndYQnY2eGlZaEpORURtbzBGUl9pSzhBUXNfM3pCRXlXTFNyRU5TOWxR?oc=5",
+    "time": "2026-11-23T04:05:00.000Z",
+    "title": "個股：富強鑫(6603)Q4可望為全年營運高峰，AI及半導體明年陸續出貨"
    }
   ],
   "news_total": 62
@@ -1235,66 +1435,6 @@
   "news_total": 62
  },
  {
-  "date": "2026-11-23",
-  "stock_id": "1568",
-  "name": "倉佑",
-  "mentions": 1,
-  "in_watchlist": false,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCc0FZU0pqU2R5VUNOd0RxcUg5dFlwQ2FTamRBdVQ3NjFfa3FzTmphdTQ5UTlLRC1zOGRkUno5TF90dEQwTjAya1JOTkVTal9XWUtDMzlB?oc=5",
-    "time": "2026-11-23T06:05:00.000Z",
-    "title": "個股：倉佑(1568)訂單能見度直達明年Q4，看好未來營運動能"
-   }
-  ],
-  "news_total": 62
- },
- {
-  "date": "2026-11-23",
-  "stock_id": "6603",
-  "name": "富強鑫",
-  "mentions": 1,
-  "in_watchlist": false,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPdHpsOUtzSVBWdHVyMmZXVHZ3a0NtckRvUHVDY0hCSXRSaG1NcndYQnY2eGlZaEpORURtbzBGUl9pSzhBUXNfM3pCRXlXTFNyRU5TOWxR?oc=5",
-    "time": "2026-11-23T04:05:00.000Z",
-    "title": "個股：富強鑫(6603)Q4可望為全年營運高峰，AI及半導體明年陸續出貨"
-   }
-  ],
-  "news_total": 62
- },
- {
-  "date": "2026-11-23",
-  "stock_id": "00757",
-  "name": "ETF",
-  "mentions": 1,
-  "in_watchlist": false,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfNjNRX2p3QXVSX1lJSmJTUkE5ME5KT1V6U2FWNFhyM0xQUmVqZmlWSjduTkFOVVpwSmM5MVlfeER5Qm0zZFFGbFpNNHpNWmFOR3JLaQ?oc=5",
-    "time": "2026-11-23T02:05:00.000Z",
-    "title": "基金：統一FANG+ETF(00757)分割投票倒數，1張門檻有望降至2萬元"
-   }
-  ],
-  "news_total": 62
- },
- {
-  "date": "2026-11-23",
-  "stock_id": "7788",
-  "name": "松川精密",
-  "mentions": 1,
-  "in_watchlist": false,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzQkFkeHNOalowbkRUNjc1Z1drM09hOVNyWXVGaTdSLTBCVU1qTXE2NDR3YXVmUHR2anYzeFZtR2sxSG0zLXpNTER4RjduclpRdmt3bTF3?oc=5",
-    "time": "2026-11-23T05:05:00.000Z",
-    "title": "焦點股：松川精密(7788)AI比重拼20%，獲利動能看增，股價樂奔漲停"
-   }
-  ],
-  "news_total": 62
- },
- {
   "date": "2026-11-19",
   "stock_id": "2330",
   "name": "台積電",
@@ -1341,6 +1481,21 @@
  },
  {
   "date": "2026-11-19",
+  "stock_id": "3037",
+  "name": "欣興",
+  "mentions": 1,
+  "in_watchlist": true,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pT0t4bEpSTlk3Yzc5RzdmOG1OZWRmRjRaTVRyM2pNdlJNSGcwN3A0WDRkZ1VJZjNqRzVYdFdvelJlWjRFZ0tVU1F2cmM0UEhSYmhscEVB?oc=5",
+    "time": "2026-11-19T00:44:00.000Z",
+    "title": "「9大熱門股」驚爆違約交割 創意、欣興、華通全上榜"
+   }
+  ],
+  "news_total": 67
+ },
+ {
+  "date": "2026-11-19",
   "stock_id": "2313",
   "name": "華通",
   "mentions": 1,
@@ -1356,15 +1511,15 @@
  },
  {
   "date": "2026-11-19",
-  "stock_id": "3037",
-  "name": "欣興",
+  "stock_id": "4439",
+  "name": "冠星-KY",
   "mentions": 1,
-  "in_watchlist": true,
+  "in_watchlist": false,
   "titles": [
    {
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pT0t4bEpSTlk3Yzc5RzdmOG1OZWRmRjRaTVRyM2pNdlJNSGcwN3A0WDRkZ1VJZjNqRzVYdFdvelJlWjRFZ0tVU1F2cmM0UEhSYmhscEVB?oc=5",
-    "time": "2026-11-19T00:44:00.000Z",
-    "title": "「9大熱門股」驚爆違約交割 創意、欣興、華通全上榜"
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DdXgycEhhbktnRjMyejFPUmphTGVJR0gybTlNUG5rb3pVQkxWSy1ncTFfem41UGFocm1TVlh4R1ZBX2ZvdHV3OWY4VTd6eFc0Y3Z3OFNR?oc=5",
+    "time": "2026-11-19T04:05:00.000Z",
+    "title": "個股：冠星-KY(4439)耕耘日系客戶傳捷，奪亞瑟士大單，明年再戰雙位數成長"
    }
   ],
   "news_total": 67
@@ -1445,21 +1600,6 @@
   "news_total": 67
  },
  {
-  "date": "2026-11-19",
-  "stock_id": "4439",
-  "name": "冠星-KY",
-  "mentions": 1,
-  "in_watchlist": false,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DdXgycEhhbktnRjMyejFPUmphTGVJR0gybTlNUG5rb3pVQkxWSy1ncTFfem41UGFocm1TVlh4R1ZBX2ZvdHV3OWY4VTd6eFc0Y3Z3OFNR?oc=5",
-    "time": "2026-11-19T04:05:00.000Z",
-    "title": "個股：冠星-KY(4439)耕耘日系客戶傳捷，奪亞瑟士大單，明年再戰雙位數成長"
-   }
-  ],
-  "news_total": 67
- },
- {
   "date": "2026-11-18",
   "stock_id": "3189",
   "name": "景碩",
@@ -1483,81 +1623,6 @@
    }
   ],
   "news_total": 72
- },
- {
-  "date": "2026-11-18",
-  "stock_id": "6223",
-  "name": "旺矽",
-  "mentions": 1,
-  "in_watchlist": true,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14cmFydzhublpNa1BqV2xyUHdTQmZsbU9XQkpBMnJXVDk4eGhZTWZnZGNXVFZuczRPRTVENHd0QXFmN3dLUUhqMGhfdFlmaHBjY1VJUm53?oc=5",
-    "time": "2026-11-18T02:05:00.000Z",
-    "title": "旺矽、穩懋、創意單日漲近一成 00418A成分股輪流發動"
-   }
-  ],
-  "news_total": 72
- },
- {
-  "date": "2026-11-18",
-  "stock_id": "3665",
-  "name": "貿聯-KY",
-  "mentions": 1,
-  "in_watchlist": true,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PR056b0RvUTdlaXUwa1MteUFlRGZfWDhVUnJqVmg3T0ljRTlHVGtBbzU3U3RzTGhjeXJnLVJzZEFZYWhNUEtPUTNOY1VuV2ItcHN1S0l3?oc=5",
-    "time": "2026-11-18T04:05:00.000Z",
-    "title": "個股：Interplex貢獻優於預期，貿聯-KY(3665)獲利動能大躍進，股價攻漲停"
-   }
-  ],
-  "news_total": 72
- },
- {
-  "date": "2026-11-18",
-  "stock_id": "3443",
-  "name": "創意",
-  "mentions": 1,
-  "in_watchlist": true,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14cmFydzhublpNa1BqV2xyUHdTQmZsbU9XQkpBMnJXVDk4eGhZTWZnZGNXVFZuczRPRTVENHd0QXFmN3dLUUhqMGhfdFlmaHBjY1VJUm53?oc=5",
-    "time": "2026-11-18T02:05:00.000Z",
-    "title": "旺矽、穩懋、創意單日漲近一成 00418A成分股輪流發動"
-   }
-  ],
-  "news_total": 72
- },
- {
-  "date": "2026-11-18",
-  "stock_id": "3105",
-  "name": "穩懋",
-  "mentions": 1,
-  "in_watchlist": true,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14cmFydzhublpNa1BqV2xyUHdTQmZsbU9XQkpBMnJXVDk4eGhZTWZnZGNXVFZuczRPRTVENHd0QXFmN3dLUUhqMGhfdFlmaHBjY1VJUm53?oc=5",
-    "time": "2026-11-18T02:05:00.000Z",
-    "title": "旺矽、穩懋、創意單日漲近一成 00418A成分股輪流發動"
-   }
-  ],
-  "news_total": 72
- },
- {
-  "date": "2026-11-18",
-  "stock_id": "2455",
-  "name": "全新",
-  "mentions": 1,
-  "in_watchlist": true,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mS0xxYlIyeEk5clAxc09DdVdYM1NIM1ZUaVRiVllhNm1tLUU2OWF4SU1FVkZma0E4WjNfbWRxN2dQMDhOYzZ5Z0J6cUpVOTRTcFF4dQ?oc=5",
-    "time": "2026-11-17T08:05:00.000Z",
-    "title": "基金：兆豐00913成分股調整3進3出今收盤後生效，納入南亞科、全新、精材"
-   }
-  ],
-  "news_total": 86
  },
  {
   "date": "2026-11-18",
@@ -1621,85 +1686,55 @@
  },
  {
   "date": "2026-11-18",
-  "stock_id": "2413",
-  "name": "環科",
+  "stock_id": "3105",
+  "name": "穩懋",
   "mentions": 1,
-  "in_watchlist": false,
+  "in_watchlist": true,
   "titles": [
    {
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHVTZEek40aV9GY2RpTUpza0ZSejFYZnQ5UEhsVFZ6X0VyOWYtNUR2aE05eXJqV3llMmZFd3Z4bXZQN2JtYlQxb0ZINE9PX3Brc18zdTRB?oc=5",
-    "time": "2026-11-18T06:05:00.000Z",
-    "title": "焦點股：環科(2413)前三季獲利大幅超越去年全年，盤中股價強攻漲停"
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14cmFydzhublpNa1BqV2xyUHdTQmZsbU9XQkpBMnJXVDk4eGhZTWZnZGNXVFZuczRPRTVENHd0QXFmN3dLUUhqMGhfdFlmaHBjY1VJUm53?oc=5",
+    "time": "2026-11-18T02:05:00.000Z",
+    "title": "旺矽、穩懋、創意單日漲近一成 00418A成分股輪流發動"
    }
   ],
   "news_total": 72
  },
  {
   "date": "2026-11-18",
-  "stock_id": "7861",
-  "name": "貝爾威勒",
+  "stock_id": "3443",
+  "name": "創意",
   "mentions": 1,
-  "in_watchlist": false,
+  "in_watchlist": true,
   "titles": [
    {
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCZ0RZMGZScFpyRnJTWGRPYTd5bWpaOG5aNlNPSWFMUnlvbFFUajEyM3JRRnUwaHpQNnJ1MXFUeW5xZWNHbFB4dUROWWZSY1liVXZhSw?oc=5",
-    "time": "2026-11-17T08:05:00.000Z",
-    "title": "興櫃：貝爾威勒(7861)前三季賺逾三個股本，布局800V與EBO迎接AI資料中心升級"
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14cmFydzhublpNa1BqV2xyUHdTQmZsbU9XQkpBMnJXVDk4eGhZTWZnZGNXVFZuczRPRTVENHd0QXFmN3dLUUhqMGhfdFlmaHBjY1VJUm53?oc=5",
+    "time": "2026-11-18T02:05:00.000Z",
+    "title": "旺矽、穩懋、創意單日漲近一成 00418A成分股輪流發動"
    }
   ],
-  "news_total": 86
+  "news_total": 72
  },
  {
   "date": "2026-11-18",
-  "stock_id": "7848",
-  "name": "騏億鑫",
+  "stock_id": "3665",
+  "name": "貿聯-KY",
   "mentions": 1,
-  "in_watchlist": false,
+  "in_watchlist": true,
   "titles": [
    {
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzdklfUUR0S0pzSjNUb3V4QVg0cjNVVUlHYkxvQkdBYUcxMnlRelAtN1FyT2t1QW5Xd3JXdFRYOGlxNFpOYTBFXzJOX1A1VkxxQ0pTUnF3?oc=5",
-    "time": "2026-11-17T06:05:00.000Z",
-    "title": "個股：上櫃新兵騏億鑫(7848)營運亮眼，法人估今年每股淨利15～20元"
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PR056b0RvUTdlaXUwa1MteUFlRGZfWDhVUnJqVmg3T0ljRTlHVGtBbzU3U3RzTGhjeXJnLVJzZEFZYWhNUEtPUTNOY1VuV2ItcHN1S0l3?oc=5",
+    "time": "2026-11-18T04:05:00.000Z",
+    "title": "個股：Interplex貢獻優於預期，貿聯-KY(3665)獲利動能大躍進，股價攻漲停"
    }
   ],
-  "news_total": 86
+  "news_total": 72
  },
  {
   "date": "2026-11-18",
-  "stock_id": "6796",
-  "name": "晉弘",
+  "stock_id": "2455",
+  "name": "全新",
   "mentions": 1,
-  "in_watchlist": false,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IS21CWXhxbEdRcVdSOHp5RGlTLWxBN1NrYnlVMjlUU1NXREhzRWV1bk1rZ0pZUmF5d3pNazlpWFdiaGlCQ1pHRnA3NjZ4eUpDcHFqXzRB?oc=5",
-    "time": "2026-11-17T08:05:00.000Z",
-    "title": "個股：晉弘(6796)Q4毛利率、獲利看升，不排除實施庫藏股"
-   }
-  ],
-  "news_total": 86
- },
- {
-  "date": "2026-11-18",
-  "stock_id": "6461",
-  "name": "益得",
-  "mentions": 1,
-  "in_watchlist": false,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mdGhBZjRrRzE1dEFwbU1KMDVuR3hWdjZUMW5vTUtyenhwc2tXeWZFZVJNb3ljVmIyeFlqcTNNNDF4ZWdQRklLWWtkdHJhZFA3dlhheTJB?oc=5",
-    "time": "2026-11-17T08:05:00.000Z",
-    "title": "個股：全球吸入劑加速低碳轉型，益得(6461)雙軌推進三複方、SABA吸入劑"
-   }
-  ],
-  "news_total": 86
- },
- {
-  "date": "2026-11-18",
-  "stock_id": "2408",
-  "name": "南亞科",
-  "mentions": 1,
-  "in_watchlist": false,
+  "in_watchlist": true,
   "titles": [
    {
     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mS0xxYlIyeEk5clAxc09DdVdYM1NIM1ZUaVRiVllhNm1tLUU2OWF4SU1FVkZma0E4WjNfbWRxN2dQMDhOYzZ5Z0J6cUpVOTRTcFF4dQ?oc=5",
@@ -1711,33 +1746,18 @@
  },
  {
   "date": "2026-11-18",
-  "stock_id": "2754",
-  "name": "亞洲藏壽司",
+  "stock_id": "6223",
+  "name": "旺矽",
   "mentions": 1,
-  "in_watchlist": false,
+  "in_watchlist": true,
   "titles": [
    {
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5cHpJRlNEQmU1aWlrT2FCdzRzQUdGMEFxY2o0NVQ0YXFaSFMtcEIzYlo4ZTY0MTRPNlFDNzB3YnFGbE9MNXVsS0FwWE14QVFBdnBJVURn?oc=5",
-    "time": "2026-11-17T08:05:00.000Z",
-    "title": "個股：亞洲藏壽司(2754)明年台灣展店上看10家，年初將首度插旗泰國市場"
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14cmFydzhublpNa1BqV2xyUHdTQmZsbU9XQkpBMnJXVDk4eGhZTWZnZGNXVFZuczRPRTVENHd0QXFmN3dLUUhqMGhfdFlmaHBjY1VJUm53?oc=5",
+    "time": "2026-11-18T02:05:00.000Z",
+    "title": "旺矽、穩懋、創意單日漲近一成 00418A成分股輪流發動"
    }
   ],
-  "news_total": 86
- },
- {
-  "date": "2026-11-18",
-  "stock_id": "4548",
-  "name": "名超",
-  "mentions": 1,
-  "in_watchlist": false,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NWEVqVUJXbkZUb1hnTGdVcjVncEFiVlVRY0NJdTFLQWlyTVJtdkp2NmZvT1hVVTNxSUx1WjNuejB1OUJhdFd2LTNVZzNvcnFQTmFFMA?oc=5",
-    "time": "2026-11-17T07:05:00.000Z",
-    "title": "興櫃：名超(4548)登興櫃，AI與先進封裝擴產帶動，前3季營收獲利超越去年全年"
-   }
-  ],
-  "news_total": 86
+  "news_total": 72
  },
  {
   "date": "2026-11-18",
@@ -1750,21 +1770,6 @@
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UcDZHZHRDMW43SzVWQ3lVWTVLcXF4M1Vrc0FhdFpVbjdzRmJfODJYZmZrbUQ3SlhhQWdpZWQ0eUh0MFJwQ3N5TEZqUnVNdDYyRnlnN3F3?oc=5",
     "time": "2026-11-17T08:05:00.000Z",
     "title": "個股：永冠-KY(1589)週三下市前夕，與銀行團債務協商獲准，CB清償未達共識"
-   }
-  ],
-  "news_total": 86
- },
- {
-  "date": "2026-11-18",
-  "stock_id": "6416",
-  "name": "瑞祺電通",
-  "mentions": 1,
-  "in_watchlist": false,
-  "titles": [
-   {
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qN1Z6RVJMNWlVYXhJRUhneFFLYlExRWdWX0dJTlJrR0c0c00zWEpROGVyVlNkMmlLVEQtV2JDa0NtVUs0Z1kxZW5xOTB0TVBERjVpUERn?oc=5",
-    "time": "2026-11-17T07:05:00.000Z",
-    "title": "焦點股：瑞祺電通(6416)Q3三率升，前三季EPS 5.4元，搭資安題材股價大漲"
    }
   ],
   "news_total": 86
@@ -1903,5 +1908,140 @@
    }
   ],
   "news_total": 72
+ },
+ {
+  "date": "2026-11-18",
+  "stock_id": "2413",
+  "name": "環科",
+  "mentions": 1,
+  "in_watchlist": false,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHVTZEek40aV9GY2RpTUpza0ZSejFYZnQ5UEhsVFZ6X0VyOWYtNUR2aE05eXJqV3llMmZFd3Z4bXZQN2JtYlQxb0ZINE9PX3Brc18zdTRB?oc=5",
+    "time": "2026-11-18T06:05:00.000Z",
+    "title": "焦點股：環科(2413)前三季獲利大幅超越去年全年，盤中股價強攻漲停"
+   }
+  ],
+  "news_total": 72
+ },
+ {
+  "date": "2026-11-18",
+  "stock_id": "7861",
+  "name": "貝爾威勒",
+  "mentions": 1,
+  "in_watchlist": false,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCZ0RZMGZScFpyRnJTWGRPYTd5bWpaOG5aNlNPSWFMUnlvbFFUajEyM3JRRnUwaHpQNnJ1MXFUeW5xZWNHbFB4dUROWWZSY1liVXZhSw?oc=5",
+    "time": "2026-11-17T08:05:00.000Z",
+    "title": "興櫃：貝爾威勒(7861)前三季賺逾三個股本，布局800V與EBO迎接AI資料中心升級"
+   }
+  ],
+  "news_total": 86
+ },
+ {
+  "date": "2026-11-18",
+  "stock_id": "7848",
+  "name": "騏億鑫",
+  "mentions": 1,
+  "in_watchlist": false,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzdklfUUR0S0pzSjNUb3V4QVg0cjNVVUlHYkxvQkdBYUcxMnlRelAtN1FyT2t1QW5Xd3JXdFRYOGlxNFpOYTBFXzJOX1A1VkxxQ0pTUnF3?oc=5",
+    "time": "2026-11-17T06:05:00.000Z",
+    "title": "個股：上櫃新兵騏億鑫(7848)營運亮眼，法人估今年每股淨利15～20元"
+   }
+  ],
+  "news_total": 86
+ },
+ {
+  "date": "2026-11-18",
+  "stock_id": "6796",
+  "name": "晉弘",
+  "mentions": 1,
+  "in_watchlist": false,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IS21CWXhxbEdRcVdSOHp5RGlTLWxBN1NrYnlVMjlUU1NXREhzRWV1bk1rZ0pZUmF5d3pNazlpWFdiaGlCQ1pHRnA3NjZ4eUpDcHFqXzRB?oc=5",
+    "time": "2026-11-17T08:05:00.000Z",
+    "title": "個股：晉弘(6796)Q4毛利率、獲利看升，不排除實施庫藏股"
+   }
+  ],
+  "news_total": 86
+ },
+ {
+  "date": "2026-11-18",
+  "stock_id": "6461",
+  "name": "益得",
+  "mentions": 1,
+  "in_watchlist": false,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mdGhBZjRrRzE1dEFwbU1KMDVuR3hWdjZUMW5vTUtyenhwc2tXeWZFZVJNb3ljVmIyeFlqcTNNNDF4ZWdQRklLWWtkdHJhZFA3dlhheTJB?oc=5",
+    "time": "2026-11-17T08:05:00.000Z",
+    "title": "個股：全球吸入劑加速低碳轉型，益得(6461)雙軌推進三複方、SABA吸入劑"
+   }
+  ],
+  "news_total": 86
+ },
+ {
+  "date": "2026-11-18",
+  "stock_id": "6416",
+  "name": "瑞祺電通",
+  "mentions": 1,
+  "in_watchlist": false,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qN1Z6RVJMNWlVYXhJRUhneFFLYlExRWdWX0dJTlJrR0c0c00zWEpROGVyVlNkMmlLVEQtV2JDa0NtVUs0Z1kxZW5xOTB0TVBERjVpUERn?oc=5",
+    "time": "2026-11-17T07:05:00.000Z",
+    "title": "焦點股：瑞祺電通(6416)Q3三率升，前三季EPS 5.4元，搭資安題材股價大漲"
+   }
+  ],
+  "news_total": 86
+ },
+ {
+  "date": "2026-11-18",
+  "stock_id": "4548",
+  "name": "名超",
+  "mentions": 1,
+  "in_watchlist": false,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NWEVqVUJXbkZUb1hnTGdVcjVncEFiVlVRY0NJdTFLQWlyTVJtdkp2NmZvT1hVVTNxSUx1WjNuejB1OUJhdFd2LTNVZzNvcnFQTmFFMA?oc=5",
+    "time": "2026-11-17T07:05:00.000Z",
+    "title": "興櫃：名超(4548)登興櫃，AI與先進封裝擴產帶動，前3季營收獲利超越去年全年"
+   }
+  ],
+  "news_total": 86
+ },
+ {
+  "date": "2026-11-18",
+  "stock_id": "2754",
+  "name": "亞洲藏壽司",
+  "mentions": 1,
+  "in_watchlist": false,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5cHpJRlNEQmU1aWlrT2FCdzRzQUdGMEFxY2o0NVQ0YXFaSFMtcEIzYlo4ZTY0MTRPNlFDNzB3YnFGbE9MNXVsS0FwWE14QVFBdnBJVURn?oc=5",
+    "time": "2026-11-17T08:05:00.000Z",
+    "title": "個股：亞洲藏壽司(2754)明年台灣展店上看10家，年初將首度插旗泰國市場"
+   }
+  ],
+  "news_total": 86
+ },
+ {
+  "date": "2026-11-18",
+  "stock_id": "2408",
+  "name": "南亞科",
+  "mentions": 1,
+  "in_watchlist": false,
+  "titles": [
+   {
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mS0xxYlIyeEk5clAxc09DdVdYM1NIM1ZUaVRiVllhNm1tLUU2OWF4SU1FVkZma0E4WjNfbWRxN2dQMDhOYzZ5Z0J6cUpVOTRTcFF4dQ?oc=5",
+    "time": "2026-11-17T08:05:00.000Z",
+    "title": "基金：兆豐00913成分股調整3進3出今收盤後生效，納入南亞科、全新、精材"
+   }
+  ],
+  "news_total": 86
  }
 ]
