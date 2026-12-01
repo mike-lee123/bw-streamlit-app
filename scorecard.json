@@ -3,9 +3,9 @@
   {
    "signal_type": "⚠ 散戶追高",
    "bias": "bear",
-   "n_5d": 0,
-   "avg_excess_5d": null,
-   "hit_rate_5d": null,
+   "n_5d": 1,
+   "avg_excess_5d": -1.23,
+   "hit_rate_5d": 100,
    "n_20d": 0,
    "avg_excess_20d": null,
    "hit_rate_20d": null,
@@ -25,8 +25,8 @@
   {
    "signal_type": "🟠 黑馬但法人倒貨",
    "bias": "bear",
-   "n_5d": 2,
-   "avg_excess_5d": -9.31,
+   "n_5d": 3,
+   "avg_excess_5d": -7.38,
    "hit_rate_5d": 100,
    "n_20d": 0,
    "avg_excess_20d": null,
@@ -47,9 +47,9 @@
   {
    "signal_type": "🟢 默默吸籌",
    "bias": "bull",
-   "n_5d": 1,
-   "avg_excess_5d": -0.74,
-   "hit_rate_5d": 0,
+   "n_5d": 2,
+   "avg_excess_5d": 1.89,
+   "hit_rate_5d": 50,
    "n_20d": 0,
    "avg_excess_20d": null,
    "hit_rate_20d": null,
@@ -70,9 +70,9 @@
   {
    "signal_type": "🔴 背離警報",
    "bias": "bear",
-   "n_5d": 15,
-   "avg_excess_5d": -0.34,
-   "hit_rate_5d": 47,
+   "n_5d": 16,
+   "avg_excess_5d": 1.18,
+   "hit_rate_5d": 44,
    "n_20d": 14,
    "avg_excess_20d": 4.88,
    "hit_rate_20d": 36
@@ -100,9 +100,9 @@
   {
    "signal_type": "🔵 順風車",
    "bias": "bull",
-   "n_5d": 17,
-   "avg_excess_5d": -0.18,
-   "hit_rate_5d": 35,
+   "n_5d": 18,
+   "avg_excess_5d": -0.88,
+   "hit_rate_5d": 33,
    "n_20d": 14,
    "avg_excess_20d": -7.03,
    "hit_rate_20d": 14
@@ -110,9 +110,9 @@
   {
    "signal_type": "🟢 黃金坑候選",
    "bias": "bull",
-   "n_5d": 0,
-   "avg_excess_5d": null,
-   "hit_rate_5d": null,
+   "n_5d": 1,
+   "avg_excess_5d": -4.5,
+   "hit_rate_5d": 0,
    "n_20d": 0,
    "avg_excess_20d": null,
    "hit_rate_20d": null
@@ -120,8 +120,8 @@
   {
    "signal_type": "⚪ 簡報下載或解析失敗，只列籌碼",
    "bias": "none",
-   "n_5d": 4,
-   "avg_excess_5d": 2.99,
+   "n_5d": 5,
+   "avg_excess_5d": 5.31,
    "hit_rate_5d": 0,
    "n_20d": 1,
    "avg_excess_20d": -0.02,
@@ -140,8 +140,8 @@
   {
    "signal_type": "🟡 訊號不明顯",
    "bias": "none",
-   "n_5d": 71,
-   "avg_excess_5d": -1.07,
+   "n_5d": 72,
+   "avg_excess_5d": -0.94,
    "hit_rate_5d": 0,
    "n_20d": 59,
    "avg_excess_20d": -1.45,
