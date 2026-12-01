@@ -31,7 +31,7 @@
    "n_20d": 0,
    "avg_excess_20d": null,
    "hit_rate_20d": null,
-   "n_total": 12
+   "n_total": 17
   },
   {
    "signal_type": "🔵 三方共振",
@@ -53,7 +53,7 @@
    "n_20d": 0,
    "avg_excess_20d": null,
    "hit_rate_20d": null,
-   "n_total": 18
+   "n_total": 22
   }
  ],
  "signals": [
@@ -203,7 +203,7 @@
    "n_20d": 2,
    "avg_excess_20d": -2.45,
    "hit_rate_20d": 100,
-   "n_total": 3
+   "n_total": 4
   },
   {
    "broker": "美銀",
@@ -238,39 +238,7 @@
    "n_total": 2
   },
   {
-   "broker": "小摩",
-   "direction": "down",
-   "n_20d": 1,
-   "avg_excess_20d": -13.15,
-   "hit_rate_20d": 100,
-   "n_total": 1
-  },
-  {
    "broker": "花旗",
-   "direction": "up",
-   "n_20d": 1,
-   "avg_excess_20d": 3.0,
-   "hit_rate_20d": 100,
-   "n_total": 1
-  },
-  {
-   "broker": "歐系外資",
-   "direction": "up",
-   "n_20d": 1,
-   "avg_excess_20d": -13.28,
-   "hit_rate_20d": 0,
-   "n_total": 1
-  },
-  {
-   "broker": "里昂",
-   "direction": "up",
-   "n_20d": 1,
-   "avg_excess_20d": -0.24,
-   "hit_rate_20d": 0,
-   "n_total": 1
-  },
-  {
-   "broker": "元大",
    "direction": "up",
    "n_20d": 1,
    "avg_excess_20d": 3.0,
@@ -286,6 +254,30 @@
    "n_total": 1
   },
   {
+   "broker": "元大",
+   "direction": "up",
+   "n_20d": 1,
+   "avg_excess_20d": 3.0,
+   "hit_rate_20d": 100,
+   "n_total": 1
+  },
+  {
+   "broker": "里昂",
+   "direction": "up",
+   "n_20d": 1,
+   "avg_excess_20d": -0.24,
+   "hit_rate_20d": 0,
+   "n_total": 1
+  },
+  {
+   "broker": "小摩",
+   "direction": "down",
+   "n_20d": 1,
+   "avg_excess_20d": -13.15,
+   "hit_rate_20d": 100,
+   "n_total": 1
+  },
+  {
    "broker": "高盛",
    "direction": "down",
    "n_20d": 1,
@@ -294,7 +286,15 @@
    "n_total": 1
   },
   {
-   "broker": "大摩",
+   "broker": "歐系外資",
+   "direction": "up",
+   "n_20d": 1,
+   "avg_excess_20d": -13.28,
+   "hit_rate_20d": 0,
+   "n_total": 1
+  },
+  {
+   "broker": "美系外資",
    "direction": "down",
    "n_20d": 0,
    "avg_excess_20d": null,
@@ -302,7 +302,15 @@
    "n_total": 1
   },
   {
-   "broker": "美系外資",
+   "broker": "大和",
+   "direction": "down",
+   "n_20d": 0,
+   "avg_excess_20d": null,
+   "hit_rate_20d": null,
+   "n_total": 1
+  },
+  {
+   "broker": "大摩",
    "direction": "down",
    "n_20d": 0,
    "avg_excess_20d": null,
