@@ -4567,6 +4567,8 @@ tabs_list = [
     "💱 台幣匯率×台股艙",
     "📋 每日綜合戰情總結艙",
     "🕑 盤後定價艙",
+    "📦 箱型 × n² Gate艙",
+    "🦅 選擇權大師艙（四重共振）",
 ]
 
 # 網址參數 ?cabin=radar&stock=3231：直接打開雷達艙並聚焦該股（雷達 Email 的連結用這個格式）；?cabin=fx 直接打開台幣匯率艙；?cabin=after 直接打開盤後定價艙
@@ -6660,3 +6662,17 @@ elif col_sel == "📋 每日綜合戰情總結艙":
       "sj_retry": lambda fn: bw_sj_retry(fn, {"api": globals().get("global_sj_api"),
                                              "sim": globals().get("global_is_simulation", True)}),
   })
+
+elif col_sel == "📦 箱型 × n² Gate艙":
+  from box_cabin import render_box_cabin
+  render_box_cabin(
+      sj=lambda: globals().get("global_sj_api"),
+      sim=lambda: bool(globals().get("global_is_simulation", True)),
+      # 連線中斷時 bw_sj_retry 會自動重新登入一次
+      sj_retry=lambda fn: bw_sj_retry(fn, {"api": globals().get("global_sj_api"),
+                                          "sim": globals().get("global_is_simulation", True)}),
+  )
+
+elif col_sel == "🦅 選擇權大師艙（四重共振）":
+  from options_master_cabin import render_options_master_cabin
+  render_options_master_cabin()
