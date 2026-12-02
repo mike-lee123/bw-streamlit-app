@@ -611,7 +611,8 @@ def render_summary_cabin(deps: dict):
     st.caption("燈號規則：8 票合計 ≥ +3 為 🟢 偏多、≤ −3 為 🔴 偏空，其餘 🟡 中性。"
                "🟢 部位上限 80%／單筆風險 1%／共振 ≥ 3；🟡 50%／0.75%／≥ 4；🔴 20%／0.5%／≥ 4。")
     if len(groups[group]) > 60:
-      st.warning(f"此族群有 {len(groups[group])} 檔，掃描約需 1～3 分鐘。")
+      st.warning(f"此族群有 {len(groups[group])} 檔，掃描約需 1～3 分鐘。"
+                 "掃描沒有獨立按鈕：按下方「🚀 產生今日總結報告」就會開始。")
 
   _NAMES.update(deps.get("names") or {})
   holdings = er.effective(render_holdings_editor())
@@ -623,7 +624,9 @@ def render_summary_cabin(deps: dict):
       im.render_monitor(deps, holdings, cands, deps["names"])
 
   b1, b2 = st.columns([1, 1])
-  run = b1.button("🚀 產生今日總結報告", type="primary", key="sm_run")
+  run = b1.button("🚀 產生今日總結報告", type="primary", key="sm_run",
+                  help="依序執行：大盤 8 票投票 → 掃描選股族群 → 籌碼確認 → 風控，產生一頁報告")
+  b1.caption(f"會一併掃描「{group}」{len(groups[group])} 檔（族群在上方「⚙️ 本艙設定」選）")
   if b2.button("🔄 清除快取重新抓取", key="sm_refresh"):
     market_votes.clear()
     scan_group.clear()
