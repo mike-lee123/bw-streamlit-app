@@ -6,7 +6,8 @@
   ③ 進場時機：日線跳空缺口、爆量
   ④ 風控：依燈號決定總部位上限、單筆風險與最低共振門檻；停損 = 收盤 − 2×ATR14
   ⑤ 明日觀察：每張空方（或多方）票要翻轉的條件
-報告可下載 Markdown / HTML。app.py 內的策略函式以 deps 傳入（app.py 是腳本，不能被 import）。
+  ⑥ 多策略共振矩陣（cabin_matrix.py）：各艙核心規則逐檔判多／空，畫成熱力圖、廣度圖，附 29 艙整合對照表
+報告以圖表呈現（大盤儀表、共振矩陣、艙位廣度、資金配置、支撐壓力），可下載 Markdown / HTML（HTML 內含互動圖表）。app.py 內的策略函式以 deps 傳入（app.py 是腳本，不能被 import）。
 
 PCR 來自期交所（taifex_pcr.py）、VIX 來自 Yahoo ^VIX，都是真實數據。全商品艙的夜盤、回測艙的績效是示範用的固定值，本艙不採用。
 期現價差需要永豐連線，第一版不納入投票。
@@ -24,6 +25,7 @@ import streamlit as st
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
+import cabin_matrix as cm
 import exit_rules as er
 import trade_signals as ts
 from taifex_pcr import PCR_BEAR, PCR_BULL, pcr_signal, taifex_pcr
@@ -250,6 +252,12 @@ def _scan_one(code: str, deps: dict) -> dict | None:
   gap_dn = float(df["High"].iloc[-1]) < float(df["Low"].iloc[-2])
   hits = [n for n, ok in (("Fibonacci", res["fib"]), ("MACD強化", res["macd"]),
                           ("活躍籌碼", res["mfi_ok"]), ("量能扣底", res["comb"])) if ok]
+  sig = {}
+  if "bw" in deps:
+    try:
+      sig = cm.stock_signals(df, deps["bw"], res, deps.get("box_az"))
+    except Exception:  # noqa: BLE001
+      sig = {}
   return {
     "代號": code, "名稱": deps["names"].get(code, ""), "日期": df.index[-1].date().isoformat(), "收盤": round(close, 2),
     "漲跌%": round((close / prev - 1) * 100, 2), "共振分數": res["score"], "評等": res["grade"],
@@ -258,6 +266,7 @@ def _scan_one(code: str, deps: dict) -> dict | None:
     "120MA": round(float(ma120), 2) if pd.notna(ma120) else None,
     "ATR14": round(atr, 2), "量比": round(vol_ratio, 2),
     "缺口": "⬆️ 跳空向上" if gap_up else "⬇️ 跳空向下" if gap_dn else "",
+    "艙位訊號": sig, "多方艙數": sum(x > 0 for x in sig.values()), "空方艙數": sum(x < 0 for x in sig.values()),
   }
 
 
@@ -338,9 +347,13 @@ def _html_table(df: pd.DataFrame) -> str:
   return f"<table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table>"
 
 
+def _cols(df: pd.DataFrame, cols: list[str]) -> pd.DataFrame:
+  return df[[c for c in cols if c in df.columns]]
+
+
 def build_sections(votes, info, total, regime, plan, scan, chips_day, group, capital, n_codes=None,
-                   buys=None, sells=None, preopen_fc=None) -> list[tuple[str, list]]:
-  """回傳 [(標題, [段落 str 或 DataFrame, ...]), ...]，Markdown 與 HTML 共用"""
+                   buys=None, sells=None, preopen_fc=None, twii=None) -> list[tuple[str, list]]:
+  """回傳 [(標題, [段落 str、DataFrame 或 plotly Figure, ...]), ...]，艙內、Markdown 與 HTML 共用"""
   cap_pct, risk_pct, min_score = REGIMES[regime]
   n_up, n_dn = sum(v["票"] > 0 for v in votes), sum(v["票"] < 0 for v in votes)
   n_fail = (n_codes or len(scan)) - len(scan)
@@ -351,6 +364,7 @@ def build_sections(votes, info, total, regime, plan, scan, chips_day, group, cap
     f"大盤燈號：**{regime}**（{len(votes)} 票：{n_up} 多、{n_dn} 空，合計 {total:+d}）。"
     f"加權指數 {info['twii']:,.2f}（{info['twii_chg']:+.2f}%），RSI {info['twii_rsi']:.1f}；"
     f"USD/TWD {info['usdtwd']:.3f}。",
+    cm.fig_regime(votes, total, regime),
     vt,
   ])]
 
@@ -359,10 +373,20 @@ def build_sections(votes, info, total, regime, plan, scan, chips_day, group, cap
             f"在 {regime} 門檻（共振 ≥ {min_score} 分、守住 13MA、法人未賣超）下**沒有入選標的**，建議空手觀望。"]
     near = scan[scan["共振分數"] >= min_score - 1].sort_values("共振分數", ascending=False).head(5) if not scan.empty else scan
     if not near.empty:
-      body += ["差一步的觀察名單：", near[["代號", "名稱", "收盤", "共振分數", "命中戰法", "守13MA"]]]
+      body += ["差一步的觀察名單：", _cols(near, ["代號", "名稱", "收盤", "共振分數", "艙位共識", "命中戰法", "守13MA"])]
   else:
     body = [f"{scanned}，入選 {len(plan)} 檔（共振 ≥ {min_score} 分、守住 13MA、法人未賣超）。",
-            plan[["代號", "名稱", "收盤", "漲跌%", "共振分數", "評等", "命中戰法", "籌碼"]]]
+            _cols(plan, ["代號", "名稱", "收盤", "漲跌%", "共振分數", "艙位共識", "評等", "命中戰法", "籌碼"])]
+  if not scan.empty and "艙位訊號" in scan and scan["艙位訊號"].map(bool).any():
+    mat = cm.matrix_table(scan)
+    br = cm.breadth_table(scan)
+    picks = set(plan["代號"]) if plan is not None and not plan.empty else set()
+    strong = br.sort_values("淨多%", ascending=False)
+    body += [f"**多策略共振矩陣**：{len(cm.CABINS)} 個艙位的核心規則逐檔判讀（紅＝多、綠＝空、灰＝中性），"
+             f"列出淨多方艙數最高的 {len(mat)} 檔；「艙位共識」＝偏多艙數／偏空艙數。"
+             f"族群內最偏多的艙位：{strong.iloc[0]['艙位']}（{strong.iloc[0]['偏多%']:.0f}% 偏多）；"
+             f"最偏空：{strong.iloc[-1]['艙位']}（{strong.iloc[-1]['偏空%']:.0f}% 偏空）。各艙規則見附錄。",
+             cm.fig_matrix(mat, picks), cm.fig_consensus(scan), cm.fig_breadth(br)]
   sec.append(("二、選股名單", body))
 
   timing = scan[(scan["缺口"] != "") | (scan["量比"] >= 2)] if not scan.empty else scan
@@ -372,7 +396,8 @@ def build_sections(votes, info, total, regime, plan, scan, chips_day, group, cap
   ]))
 
   risk = [f"依燈號 {regime}：總部位上限 **{cap_pct}%**（{capital * cap_pct / 100:,.0f} 元）、"
-          f"單筆風險 {risk_pct}% 資金、停損 = 收盤 − {ATR_STOP_MULT:g}×ATR14，並以 13MA 為防線。"]
+          f"單筆風險 {risk_pct}% 資金、停損 = 收盤 − {ATR_STOP_MULT:g}×ATR14，並以 13MA 為防線。",
+          cm.fig_risk(plan, capital, cap_pct)]
   if plan is not None and not plan.empty:
     risk += [plan[["代號", "名稱", "收盤", "停損", "13MA", "張數", "金額"]].assign(金額=lambda d: d["金額"].map("{:,.0f}".format)),
              f"合計動用 {plan['金額'].sum():,.0f} 元（{plan['金額'].sum() / capital * 100:.1f}% 資金）。"]
@@ -406,12 +431,21 @@ def build_sections(votes, info, total, regime, plan, scan, chips_day, group, cap
 
     def _fmt(d):
       return "、".join(f"{r['價位']}（{r['類型']}，{r['距現價%']:+.2f}%）" for _, r in d.iterrows()) or "無"
-    five += [f"加權指數支撐／壓力（由近到遠）：\n- 下檔支撐：{_fmt(sup)}\n- 上檔壓力：{_fmt(res)}", lv]
+    five += [f"加權指數支撐／壓力（由近到遠）：\n- 下檔支撐：{_fmt(sup)}\n- 上檔壓力：{_fmt(res)}"]
+    if twii is not None and not twii.empty:
+      five.append(cm.fig_levels(twii, lv))
+    five.append(lv)
   sec.append(("六、明日觀察", five))
   if preopen_fc is not None:
     import preopen
     h, body = preopen.section(preopen_fc, sells=sells, buys=buys)
     sec.append((f"七、{h}", body))
+
+  appx = ["29 個艙位在本報告中的角色（示範值、需另外下載或盤中才有的資料不納入固定規則）：", cm.coverage_table(),
+          "多策略共振矩陣各艙的多／空規則：", cm.rules_table()]
+  if not scan.empty and "艙位訊號" in scan and scan["艙位訊號"].map(bool).any():
+    appx += [f"艙位廣度（「{group}」{len(scan)} 檔）：", cm.breadth_table(scan)]
+  sec.append(("附錄、29 艙整合對照", appx))
 
   notes = [f"資料截至 {info['date']}（若在台股盤中產生，當日 K 棒尚未收盤）。"
            f"籌碼來自雷達艙 {chips_day or '（未取得）'} 的掃描，僅涵蓋雷達自選股。",
@@ -426,9 +460,24 @@ def to_markdown(title: str, sections) -> str:
   for h, items in sections:
     out.append(f"\n## {h}\n")
     for it in items:
-      out.append(_md_table(it) if isinstance(it, pd.DataFrame) else it)
+      if isinstance(it, go.Figure):
+        out.append(f"（圖表：{_fig_title(it)}；請看 HTML 版或艙內）")
+      else:
+        out.append(_md_table(it) if isinstance(it, pd.DataFrame) else it)
       out.append("")
   return "\n".join(out)
+
+
+def _fig_title(fig: go.Figure) -> str:
+  return (fig.layout.title.text or "圖表") if fig.layout.title else "圖表"
+
+
+def _html_fig(fig: go.Figure, first: bool) -> str:
+  f = go.Figure(fig)
+  f.update_layout(template="plotly_white", paper_bgcolor="white")
+  f.update_traces(colorscale=[[0, cm.DN], [0.5, "#e9ecef"], [1, cm.UP]], selector=dict(type="heatmap"))
+  return f.to_html(full_html=False, include_plotlyjs="cdn" if first else False,
+                   config={"displaylogo": False, "responsive": True})
 
 
 def to_html(title: str, sections) -> str:
@@ -437,13 +486,20 @@ def to_html(title: str, sections) -> str:
     while "**" in s:
       s = s.replace("**", "<b>", 1).replace("**", "</b>", 1)
     return f"<p>{s.replace(chr(10), '<br>')}</p>"
-  body = "".join(
-    f"<h2>{html.escape(h)}</h2>" + "".join(_html_table(it) if isinstance(it, pd.DataFrame) else para(it) for it in items)
-    for h, items in sections)
-  css = ("body{font-family:'Noto Sans TC','Microsoft JhengHei',sans-serif;max-width:960px;margin:2em auto;"
+  seen = [False]
+
+  def item(it) -> str:
+    if isinstance(it, go.Figure):
+      out = _html_fig(it, not seen[0])
+      seen[0] = True
+      return f"<div class='fig'>{out}</div>"
+    return _html_table(it) if isinstance(it, pd.DataFrame) else para(it)
+  body = "".join(f"<h2>{html.escape(h)}</h2>" + "".join(item(it) for it in items) for h, items in sections)
+  css = ("body{font-family:'Noto Sans TC','Microsoft JhengHei',sans-serif;max-width:1100px;margin:2em auto;"
          "padding:0 1em;color:#222;line-height:1.6}h1{border-bottom:3px solid #e03131}"
          "table{border-collapse:collapse;width:100%;margin:.5em 0;font-size:14px}"
-         "th,td{border:1px solid #ccc;padding:4px 8px;text-align:left}th{background:#f3f3f3}")
+         "th,td{border:1px solid #ccc;padding:4px 8px;text-align:left}th{background:#f3f3f3}"
+         ".fig{margin:.8em 0;border:1px solid #eee;border-radius:6px}")
   return (f"<!doctype html><html lang='zh-Hant'><head><meta charset='utf-8'><title>{html.escape(title)}</title>"
           f"<style>{css}</style></head><body><h1>{html.escape(title)}</h1>{body}</body></html>")
 
@@ -650,9 +706,15 @@ def render_summary_cabin(deps: dict):
     except Exception as e:  # noqa: BLE001
       st.error(f"大盤資料取得失敗：{e}")
       return
-    with st.spinner(f"掃描「{group}」{len(groups[group])} 檔…"):
+    deps["box_az"] = cm.load_box_analyzer()
+    with st.spinner(f"掃描「{group}」{len(groups[group])} 檔（{len(cm.CABINS)} 個艙位規則逐檔判讀）…"):
       scan = scan_group(tuple(groups[group]), deps)
     chips, chips_day = radar_chips()
+    scan = cm.apply_radar(scan, chips)
+    try:
+      twii = chart_data("^TWII")
+    except Exception:  # noqa: BLE001
+      twii = None
     total = sum(v["票"] for v in votes)
     regime = regime_of(total)
     plan = build_plan(scan, regime, capital, chips, deps)
@@ -665,7 +727,7 @@ def render_summary_cabin(deps: dict):
     title = f"每日綜合戰情總結報告 {info['date']}"
     st.session_state["sm_report"] = (title, build_sections(votes, info, total, regime, plan, scan,
                                                            chips_day, group, capital, len(groups[group]),
-                                                           buys=buys, sells=sells, preopen_fc=fc),
+                                                           buys=buys, sells=sells, preopen_fc=fc, twii=twii),
                                   regime, total, info, len(votes))
     st.session_state["sm_trade"] = (buys, sells, added)
     st.session_state["sm_report_at"] = pd.Timestamp.now(tz="Asia/Taipei").strftime("%m/%d %H:%M")
@@ -687,10 +749,12 @@ def render_summary_cabin(deps: dict):
   if at:
     st.caption(f"報告產生時間 {at}（資料日期 {info['date']}）。報告不會自己更新，要看最新數據請重按「🚀 產生今日總結報告」；"
                "大盤與掃描結果快取 30 分鐘，要立刻重抓請先按「🔄 清除快取重新抓取」。")
-  for h, items in sections:
+  for i, (h, items) in enumerate(sections):
     st.markdown(f"#### {h}")
-    for it in items:
-      if isinstance(it, pd.DataFrame):
+    for j, it in enumerate(items):
+      if isinstance(it, go.Figure):
+        st.plotly_chart(it, key=f"sm_fig_{i}_{j}")
+      elif isinstance(it, pd.DataFrame):
         st.dataframe(it, hide_index=True, width="stretch")
       else:
         st.markdown(it)
@@ -708,7 +772,8 @@ def render_summary_cabin(deps: dict):
   d1.download_button("⬇️ 下載 Markdown", to_markdown(title, out).encode("utf-8"),
                      file_name=f"{title}.md", mime="text/markdown", key="sm_dl_md")
   d2.download_button("⬇️ 下載 HTML", to_html(title, out).encode("utf-8"),
-                     file_name=f"{title}.html", mime="text/html", key="sm_dl_html")
+                     file_name=f"{title}.html", mime="text/html", key="sm_dl_html",
+                     help="HTML 內含互動圖表（需連網載入 plotly.js）")
 
 
 def render_ai_section(title: str, sections) -> tuple[str, list] | None:
