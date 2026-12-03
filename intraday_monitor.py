@@ -23,6 +23,7 @@
   沒登入或模擬帳號（模擬環境沒有行情）→ 證交所基本市況報導（延遲約 5 秒，均價取自 Yahoo 1 分 K）；
   都取不到 → Yahoo 1 分 K（延遲約 20 分鐘）。
 提醒：每檔記住目前狀態，只有狀態改變才跳通知，避免價格在 13MA 上下來回時一直提醒。
+  可另外推播到手機（Telegram，notify.py）；網頁要保持開著才會持續檢查與推播。
 """
 
 from __future__ import annotations
@@ -35,6 +36,7 @@ import requests
 import streamlit as st
 
 import exit_rules as er
+import notify
 
 TZ = dt.timezone(dt.timedelta(hours=8))
 BUFFER = 0.003            # 跌破 13MA 要超過 0.3% 才算
@@ -332,6 +334,16 @@ def render_monitor(deps: dict, holdings: pd.DataFrame, candidates: list[str], na
   on = c1.toggle("啟動監控", key="im_on")
   every = c2.selectbox("檢查間隔", [60, 120, 300], format_func=lambda s: f"{s // 60} 分鐘", key="im_every")
   extra = c3.text_input("額外觀察代號（逗號分隔，當候選買點監看）", key="im_extra")
+  notify.apply_pending()
+  t1, t2, t3 = st.columns([1, 1, 2])
+  tg_on = t1.toggle("📱 推播到手機", key="im_tg_on", help="訊號改變時推到 Telegram（網頁要保持開著）")
+  tg_all = t2.selectbox("推播哪些", ["只推要動作的", "全部變化"], key="im_tg_scope",
+                        help="要動作的＝🔴 賣出、🟠 警戒、🟡 賣一半／轉強、🟢 可買進／續抱、⛔ 暫停買進；"
+                             "不推 ⏳ 等待、⚪ 觀望／放棄") == "全部變化"
+  with t3.popover("⚙️ Telegram 設定" + ("（✅ 已設定）" if all(notify.config()) else "（尚未設定）")):
+    notify.render_settings()
+  if tg_on and not all(notify.config()):
+    st.warning("已開啟手機推播，但還沒設定 Telegram：按右邊「⚙️ Telegram 設定」。")
   cands = list(dict.fromkeys(candidates + [x.strip().upper() for x in extra.split(",") if x.strip()]))
   hold_codes = list(holdings["代號"]) if not holdings.empty else []
   if not hold_codes and not cands:
@@ -376,7 +388,7 @@ def render_monitor(deps: dict, holdings: pd.DataFrame, candidates: list[str], na
     if state.get("_day") != now.date().isoformat():          # 換日就清狀態
       state.clear()
       state["_day"] = now.date().isoformat()
-    rows = []
+    rows, push = [], []
     for role, lst in (("持股", hold_codes), ("候選", cands)):
       for code in lst:
         q = quotes.get(code)
@@ -401,6 +413,8 @@ def render_monitor(deps: dict, holdings: pd.DataFrame, candidates: list[str], na
           msg = f"{code} {names.get(code, '')}：{prev['signal']} → {sig}"
           alerts.insert(0, {"時間": now.strftime("%H:%M:%S"), "代號": code, "變化": f"{prev['signal']} → {sig}", "理由": why})
           st.toast(msg, icon="🔔")
+          if tg_all or notify.important(sig):
+            push.append(f"{'💼' if role == '持股' else '🎯'} {msg}\n   現價 {q['last']:,.2f}；{why}")
         state[key] = new
         rows.append({"角色": role, "代號": code, "名稱": names.get(code, ""), "訊號": sig,
                      "現價": round(q["last"], 2), "漲跌%": round((q["last"] / q["prev_close"] - 1) * 100, 2)
@@ -408,6 +422,16 @@ def render_monitor(deps: dict, holdings: pd.DataFrame, candidates: list[str], na
                      "出場線": round(new["line"], 2) if new.get("line") else None,
                      "即時13MA": round(new["ma13"], 2), "均價VWAP": round(q["vwap"], 2), "理由": why,
                      "報價": f"{q['src']} {q['ts']}"})
+
+    if push and tg_on and all(notify.config()):
+      try:
+        notify.send(f"🔔 併武盤中警示 {now.strftime('%H:%M')}（{phase}）\n\n" + "\n\n".join(push)
+                    + "\n\n規則的機械輸出，不構成投資建議。")
+        st.session_state.pop("im_tg_err", None)
+      except RuntimeError as e:
+        st.session_state["im_tg_err"] = str(e)
+    if st.session_state.get("im_tg_err"):
+      st.warning(f"手機推播失敗：{st.session_state['im_tg_err']}（網頁內通知照常）")
 
     m1, m2, m3 = st.columns(3)
     m1.metric("時段", phase, now.strftime("%H:%M:%S"), delta_color="off")
