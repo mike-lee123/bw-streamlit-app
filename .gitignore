@@ -21,3 +21,6 @@ data/
 
 # 箱型全市場掃描的行情快取與結果（每天重新下載）
 箱型整理/scan_cache/
+
+# Gemini 每日用量計數（第 20 艙即時 AI 研判）
+.gemini_usage.json

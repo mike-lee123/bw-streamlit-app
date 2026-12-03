@@ -12,3 +12,4 @@ python-dotenv>=1.0.0
 shioaji>=1.7.0
 openpyxl>=3.1
 anthropic>=0.125,<1
+google-genai>=1.0.0

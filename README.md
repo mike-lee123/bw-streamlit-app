@@ -33,6 +33,7 @@
 | `options_master_cabin.py` | 第 29 艙 選擇權大師（四重共振）（由 `sync_box_options.py` 產生） |
 | `exit_rules.py` | 持股類型（核心／交易，依股性自動建議）與出場規則（13MA／60MA／120MA 加緩衝），隔日訊號與盤中監控共用 |
 | `notify.py` | 盤中監控的手機推播（Telegram 機器人；Token 填在網頁，或 Secrets 的 `TELEGRAM_BOT_TOKEN`、`TELEGRAM_CHAT_ID`、`TELEGRAM_PIN`（網站公開，要輸入推播密碼才會用 Secrets 的機器人），不寫進檔案） |
+| `ai_pod.py` | 第 20 艙「⚡ 即時 AI 研判」分頁：輸入代號，用 Gemini（或本機 Ollama qwen2.5:7b）產生六角色研報＋圖表＋HTML 下載。金鑰填在網頁，或 Secrets 的 `GEMINI_API_KEY`、`GEMINI_PIN`（網站公開，要輸入研報密碼才會用 Secrets 的金鑰），不寫進檔案。AI 失敗時不產生範本研報 |
 | `preopen.py` | 開盤前 6 大指標投票與開盤點位預估（總結艙、全商品艙共用） |
 | `taifex_pcr.py` | 期交所臺指選擇權 Put/Call Ratio（選擇權艙、總結艙共用） |
 | `requirements.txt` | 套件 |

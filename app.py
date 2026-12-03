@@ -6471,23 +6471,29 @@ elif col_sel == "🧠 AI投資研究團隊艙":
   st.subheader(
       "🧠 AI 投資研究團隊艙 (研究總監＋總經／產業／基本面／技術面分析師＋反方風控官 → 機構級研報)"
   )
-  BW_RESEARCH_DIR = bw_find_module_dir(
-      "股票Agent skills", "research_dashboard.py", "BW_RESEARCH_DIR"
-  )
-  if BW_RESEARCH_DIR not in sys.path:
-    sys.path.insert(0, BW_RESEARCH_DIR)
-  try:
-    import research_dashboard as bw_research
-  except ImportError as e:
-    st.error(f"⚠️ 找不到 AI 投資研究團隊模組（{BW_RESEARCH_DIR}）：{e}")
-    st.stop()
+  _ai_tab_saved, _ai_tab_live = st.tabs(["📚 研究總監研報", "⚡ 即時 AI 研判（Gemini）"])
+  with _ai_tab_live:
+    import ai_pod
+    ai_pod.render(names=ZHTW_MAP, template="plotly_dark")
+  with _ai_tab_saved:
+    BW_RESEARCH_DIR = bw_find_module_dir(
+        "股票Agent skills", "research_dashboard.py", "BW_RESEARCH_DIR"
+    )
+    if BW_RESEARCH_DIR not in sys.path:
+      sys.path.insert(0, BW_RESEARCH_DIR)
+    try:
+      import research_dashboard as bw_research
+    except ImportError as e:
+      bw_research = None
+      st.error(f"⚠️ 找不到 AI 投資研究團隊模組（{BW_RESEARCH_DIR}）：{e}")
 
-  st.caption(
-      "研究由 Claude Code 的 /research-director 產生，存放於 股票Agent skills/work/。"
-      " 台股個股沿用左側控制台的 Shioaji 連線顯示報價（每 30 秒更新；控制台為模擬模式時報價可能非即時）。"
-      " 僅供研究參考，不構成投資建議。"
-  )
-  bw_research.render_cabin(api=global_sj_api, template="plotly_dark")
+    if bw_research is not None:
+      st.caption(
+          "研究由 Claude Code 的 /research-director 產生，存放於 股票Agent skills/work/。"
+          " 台股個股沿用左側控制台的 Shioaji 連線顯示報價（每 30 秒更新；控制台為模擬模式時報價可能非即時）。"
+          " 僅供研究參考，不構成投資建議。"
+      )
+      bw_research.render_cabin(api=global_sj_api, template="plotly_dark")
 
 elif col_sel == "📈 多源即時量化研報艙":
   st.subheader("📈 多源即時量化研報艙 (永豐 Shioaji 券商直連 × Yahoo Finance 雙軌備援 × 20日乖離與量能放大倍數)")
