@@ -1,12 +1,19 @@
 """盤中警示推播到手機（Telegram 機器人，免費）。
 
-金鑰來源（依序）：網頁上輸入（只存在這次瀏覽的記憶體）→ Streamlit Secrets／本機 .streamlit/secrets.toml：
-  TELEGRAM_BOT_TOKEN = "123456:ABC..."
-  TELEGRAM_CHAT_ID = "123456789"
+兩種設定方式，Token 與 chat id 必須成對、不混用：
+  1. 網頁上輸入 Token＋chat id（只存在這次瀏覽的記憶體，用自己的機器人）
+  2. Streamlit Secrets／本機 .streamlit/secrets.toml，並設推播密碼：
+       TELEGRAM_BOT_TOKEN = "123456:ABC..."
+       TELEGRAM_CHAT_ID = "123456789"
+       TELEGRAM_PIN = "自訂密碼"
+     網站是公開的：要在網頁輸入正確的推播密碼才會使用 Secrets 的機器人，避免訪客推播到擁有者手機。
+     沒設 TELEGRAM_PIN 時 Secrets 的設定不會啟用。「查詢 chat id」只用網頁上輸入的 Token。
 金鑰不寫進任何檔案；錯誤訊息不顯示網址（網址含金鑰）。
 """
 
 from __future__ import annotations
+
+import hmac
 
 import requests
 import streamlit as st
@@ -23,14 +30,28 @@ def _secret(name: str) -> str:
     return ""
 
 
-def config() -> tuple[str, str]:
-  tok = st.session_state.get("tg_token") or _secret("TELEGRAM_BOT_TOKEN")
-  chat = st.session_state.get("tg_chat") or _secret("TELEGRAM_CHAT_ID")
-  return str(tok).strip(), str(chat).strip()
+def _ui_pair() -> tuple[str, str]:
+  return (str(st.session_state.get("tg_token") or "").strip(), str(st.session_state.get("tg_chat") or "").strip())
 
 
 def from_secrets() -> bool:
-  return bool(_secret("TELEGRAM_BOT_TOKEN") and _secret("TELEGRAM_CHAT_ID"))
+  """Secrets 有完整的一組（含推播密碼）"""
+  return bool(_secret("TELEGRAM_BOT_TOKEN") and _secret("TELEGRAM_CHAT_ID") and _secret("TELEGRAM_PIN"))
+
+
+def pin_ok() -> bool:
+  pin, typed = _secret("TELEGRAM_PIN"), str(st.session_state.get("tg_pin") or "")
+  return bool(pin) and hmac.compare_digest(pin.encode(), typed.encode())
+
+
+def config() -> tuple[str, str]:
+  """回傳 (Token, chat id)；兩者成對來自同一個來源，否則回傳空字串"""
+  tok, chat = _ui_pair()
+  if tok or chat:                                    # 網頁上有填：只用網頁的這一組
+    return (tok, chat) if tok and chat else ("", "")
+  if from_secrets() and pin_ok():
+    return _secret("TELEGRAM_BOT_TOKEN").strip(), _secret("TELEGRAM_CHAT_ID").strip()
+  return "", ""
 
 
 def _call(token: str, method: str, **params) -> dict:
@@ -43,7 +64,7 @@ def _call(token: str, method: str, **params) -> dict:
     raise RuntimeError(f"連不上 Telegram（{type(e).__name__}）") from None
   if not data.get("ok"):
     desc = str(data.get("description", r.status_code))
-    if r.status_code == 401:
+    if r.status_code in (401, 404):
       desc = "Token 不正確"
     elif "chat not found" in desc:
       desc = "找不到 chat id：請先在 Telegram 對機器人按「開始」或傳一句話"
@@ -53,8 +74,13 @@ def _call(token: str, method: str, **params) -> dict:
 
 def send(text: str) -> None:
   tok, chat = config()
-  if not chat:
-    raise RuntimeError("還沒填 chat id")
+  if not (tok and chat):
+    ui_tok, ui_chat = _ui_pair()
+    if ui_tok and not ui_chat:
+      raise RuntimeError("還沒填 chat id")
+    if ui_chat and not ui_tok:
+      raise RuntimeError("還沒填機器人 Token")
+    raise RuntimeError("推播密碼不正確" if from_secrets() and st.session_state.get("tg_pin") else "還沒設定 Telegram")
   _call(tok, "sendMessage", chat_id=chat, text=text[:4000], disable_web_page_preview=True)
 
 
@@ -77,20 +103,26 @@ def important(signal: str) -> bool:
 
 def render_settings() -> None:
   """Telegram 設定（放在 popover 裡；外層是 expander，不能再用 expander）"""
-  if from_secrets() and not st.session_state.get("tg_token"):
-    st.success("已從 Secrets 讀到 Telegram 設定。")
+  if from_secrets():
+    st.text_input("推播密碼（使用 Secrets 裡的機器人）", type="password", key="tg_pin",
+                  help="Secrets 的 TELEGRAM_PIN。網站是公開的，輸入正確才會推到擁有者的手機。")
+    if pin_ok() and not any(_ui_pair()):
+      st.success("推播密碼正確，使用 Secrets 的機器人（下方不用再填）。")
+    elif st.session_state.get("tg_pin") and not pin_ok():
+      st.error("推播密碼不正確。")
+    st.caption("或在下面填你自己的機器人：")
   st.markdown(
     "**第一次設定（約 3 分鐘）**\n"
     "1. 手機 Telegram 搜尋 **@BotFather** → 傳 `/newbot` → 依指示取名字，最後會給一串 **Token**（像 `123456:ABC-xyz`）。\n"
     "2. 搜尋你剛建的機器人 → 按 **開始（Start）**，再隨便傳一句話。\n"
-    "3. 把 Token 貼到下面，按「🔍 查詢 chat id」→ 按「📨 傳送測試訊息」。")
+    "3. 把 Token 貼到下面，按「🔍 查詢 chat id」→ 按「使用 …」→「📨 傳送測試訊息」。")
   st.text_input("機器人 Token", type="password", key="tg_token",
                 help="只存在這次瀏覽的記憶體，關掉網頁就消失，不會寫進任何檔案。")
   st.text_input("chat id", key="tg_chat")
   c1, c2 = st.columns(2)
   if c1.button("🔍 查詢 chat id", key="tg_find"):
     try:
-      chats = find_chats(config()[0])
+      chats = find_chats(_ui_pair()[0])               # 只用網頁上輸入的 Token，不用 Secrets
       if not chats:
         st.warning("查不到：請先在 Telegram 對機器人按「開始」並傳一句話，再按一次。")
       else:
@@ -107,8 +139,9 @@ def render_settings() -> None:
       st.success("已送出，請看手機。")
     except RuntimeError as e:
       st.error(str(e))
-  st.caption("不想每次重填：本機寫進 `.streamlit/secrets.toml`、Streamlit Cloud 寫在 App settings → Secrets：\n"
-             "`TELEGRAM_BOT_TOKEN = \"…\"`、`TELEGRAM_CHAT_ID = \"…\"`（這兩處都不會上傳到 GitHub）。")
+  st.caption("不想每次重填 Token：本機寫進 `.streamlit/secrets.toml`、Streamlit Cloud 寫在 App settings → Secrets，"
+             "三行都要填：`TELEGRAM_BOT_TOKEN`、`TELEGRAM_CHAT_ID`、`TELEGRAM_PIN`（推播密碼）。"
+             "之後只要在上方輸入推播密碼。這兩處都不會上傳到 GitHub。")
 
 
 def apply_pending() -> None:
