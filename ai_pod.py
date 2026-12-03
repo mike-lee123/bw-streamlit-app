@@ -288,6 +288,9 @@ def run_pod(f: dict, context: str, use_ollama: bool = False) -> dict:
   else:
     key = gemini_key()
     if not key:
+      if _secrets_ready():
+        locked = "（錯太多次，已鎖定）" if pin_guard.locked_minutes("GEMINI_PIN") else ""
+        raise RuntimeError(f"研報密碼不正確或還沒輸入{locked}")
       raise RuntimeError("還沒設定 Gemini 金鑰")
     owner = not _own_key()                       # 用的是 Secrets／環境變數的擁有者金鑰
     if owner and usage_today() >= DAILY_LIMIT:
@@ -452,21 +455,26 @@ def render(names: dict | None = None, template: str = "plotly_dark") -> None:
   history = st.session_state.setdefault("pod_history", [])
 
   if st.button("🚀 產生 AI 研報", type="primary", key="pod_run", disabled=not code.strip()):
+    err = ""                                      # 錯誤訊息放在 status 外面，摺疊時也看得到
     with st.status(f"⏳ 抓資料並請 AI 分析 {code.strip()} …", expanded=False) as s:
       sym, hist = resolve(code)
       if not sym:
-        s.update(label="找不到這個代號", state="error")
-        st.error(f"Yahoo 查不到「{code.strip()}」的行情。")
-        return
-      base = sym.split(".")[0]
-      f = market_facts(sym, hist, names.get(base, ""))
-      f["symbol"] = sym
-      try:
-        res = run_pod(f, context, use_ollama)
-      except RuntimeError as e:
-        s.update(label="AI 分析失敗", state="error")
-        st.error(f"{e}。沒有產生研報（不使用範本冒充 AI 分析）。")
-        return
+        err = f"Yahoo 查不到「{code.strip()}」的行情，請確認代號。"
+      else:
+        base = sym.split(".")[0]
+        f = market_facts(sym, hist, names.get(base, ""))
+        f["symbol"] = sym
+        try:
+          res = run_pod(f, context, use_ollama)
+        except RuntimeError as e:
+          hint = "按上方「⚙️ Gemini 金鑰」設定。" if ("金鑰" in str(e) or "密碼" in str(e)) else ""
+          err = f"AI 分析失敗：{e}。{hint}沒有產生研報（不使用範本冒充 AI 分析）。"
+      if err:
+        s.update(label=err.split("。")[0], state="error")
+    if err:
+      st.error(err)
+      return
+    with s:
       results[sym] = res
       st.session_state["pod_last"] = sym
       fv = res["report"]["final_verdict"]
