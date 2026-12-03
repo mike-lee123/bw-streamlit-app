@@ -1,6 +1,7 @@
 """推播密碼／研報密碼的檢查與防猜：所有訪客共用一個失敗計數。
 
-15 分鐘內累計錯 5 次 → 這個密碼鎖 15 分鐘（期間一律判錯，連正確密碼也不接受）。
+15 分鐘內累計錯 5 次 → 這個密碼鎖 15 分鐘：期間新的輸入一律判錯（連正確密碼也不接受）。
+已經輸入正確的工作階段不受影響（例如開盤中正在跑的盤中監控推播），避免別人故意輸錯來中斷擁有者。
 同一個訪客重複顯示同一組輸入只算一次（Streamlit 每次重新執行都會再檢查）。
 """
 
@@ -44,10 +45,10 @@ def locked_minutes(name: str) -> int:
 def check(name: str, secret: str, typed: str) -> bool:
   if not secret or not typed:
     return False
-  digest = hashlib.sha256(f"{name}\0{typed}".encode()).hexdigest()
+  digest = hashlib.sha256(f"{name}\0{secret}\0{typed}".encode()).hexdigest()   # 換密碼後舊的判定失效
   cache = st.session_state.setdefault("_pin_guard", {})
   if cache.get(name, (None,))[0] == digest:            # 同一組輸入已經判過
-    return cache[name][1] and not locked_minutes(name)
+    return cache[name][1]
   if locked_minutes(name):
     return False
   ok = hmac.compare_digest(secret.encode(), typed.encode())
