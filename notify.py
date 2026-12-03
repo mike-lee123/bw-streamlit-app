@@ -13,10 +13,11 @@
 
 from __future__ import annotations
 
-import hmac
 
 import requests
 import streamlit as st
+
+import pin_guard
 
 API = "https://api.telegram.org/bot{token}/{method}"
 # 只推「要動作」的訊號；⏳ 等待、⚪ 觀望／放棄／無資料 不推
@@ -40,8 +41,7 @@ def from_secrets() -> bool:
 
 
 def pin_ok() -> bool:
-  pin, typed = _secret("TELEGRAM_PIN"), str(st.session_state.get("tg_pin") or "")
-  return bool(pin) and hmac.compare_digest(pin.encode(), typed.encode())
+  return pin_guard.check("TELEGRAM_PIN", _secret("TELEGRAM_PIN"), str(st.session_state.get("tg_pin") or ""))
 
 
 def config() -> tuple[str, str]:
@@ -106,7 +106,10 @@ def render_settings() -> None:
   if from_secrets():
     st.text_input("推播密碼（使用 Secrets 裡的機器人）", type="password", key="tg_pin",
                   help="Secrets 的 TELEGRAM_PIN。網站是公開的，輸入正確才會推到擁有者的手機。")
-    if pin_ok() and not any(_ui_pair()):
+    wait = pin_guard.locked_minutes("TELEGRAM_PIN")
+    if wait:
+      st.error(f"推播密碼錯太多次，已鎖定，約 {wait} 分鐘後再試。")
+    elif pin_ok() and not any(_ui_pair()):
       st.success("推播密碼正確，使用 Secrets 的機器人（下方不用再填）。")
     elif st.session_state.get("tg_pin") and not pin_ok():
       st.error("推播密碼不正確。")

@@ -13,7 +13,7 @@ AI 沒回應或格式錯誤時不假裝有分析：直接顯示錯誤，不產�
 
 from __future__ import annotations
 
-import hmac
+import threading
 import html
 import json
 import os
@@ -26,6 +26,8 @@ import plotly.graph_objects as go
 import requests
 import streamlit as st
 import yfinance as yf
+
+import pin_guard
 
 GEMINI_MODELS = ("gemini-3.6-flash", "gemini-3.5-flash-lite")   # 主力額度用盡（429）自動換備援
 OLLAMA_URL = "http://localhost:11434"
@@ -48,12 +50,11 @@ def _secrets_ready() -> bool:
 
 
 def _pin_ok() -> bool:
-  pin, typed = _secret("GEMINI_PIN"), str(st.session_state.get("pod_pin") or "")
-  return bool(pin) and hmac.compare_digest(pin.encode(), typed.encode())
+  return pin_guard.check("GEMINI_PIN", _secret("GEMINI_PIN"), str(st.session_state.get("pod_pin") or ""))
 
 
 def gemini_key() -> str:
-  own = str(st.session_state.get("pod_key") or "").strip()
+  own = _own_key()
   if own:
     return own
   if _secret("GEMINI_API_KEY"):
@@ -72,6 +73,14 @@ def ollama_ready() -> bool:
 
 
 # ───────────────────────── 每日額度 ─────────────────────────
+def _own_key() -> str:
+  """訪客自己在網頁填的金鑰（用他自己的額度，不計入擁有者的每日次數）"""
+  return str(st.session_state.get("pod_key") or "").strip()
+
+
+_USAGE_LOCK = threading.Lock()
+
+
 def usage_today() -> int:
   try:
     with open(_USAGE_FILE, encoding="utf-8") as f:
@@ -82,9 +91,15 @@ def usage_today() -> int:
 
 
 def _add_usage() -> None:
+  with _USAGE_LOCK:
+    _write_usage()
+
+
+def _write_usage() -> None:
+  count = usage_today() + 1                      # 先讀；用 "w" 開檔會先清空檔案
   try:
     with open(_USAGE_FILE, "w", encoding="utf-8") as f:
-      json.dump({"date": date.today().isoformat(), "count": usage_today() + 1}, f)
+      json.dump({"date": date.today().isoformat(), "count": count}, f)
   except Exception:  # noqa: BLE001
     pass
 
@@ -274,10 +289,12 @@ def run_pod(f: dict, context: str, use_ollama: bool = False) -> dict:
     key = gemini_key()
     if not key:
       raise RuntimeError("還沒設定 Gemini 金鑰")
-    if usage_today() >= DAILY_LIMIT:
+    owner = not _own_key()                       # 用的是 Secrets／環境變數的擁有者金鑰
+    if owner and usage_today() >= DAILY_LIMIT:
       raise RuntimeError(f"今日 Gemini 額度（{DAILY_LIMIT} 次）已用完")
     text, model = _call_gemini(prompt, key)
-    _add_usage()
+    if owner:
+      _add_usage()
     engine = f"Gemini（{model}）"
   try:
     data = _parse(text)
@@ -398,7 +415,10 @@ def _key_settings() -> None:
   if _secrets_ready():
     st.text_input("研報密碼（使用 Secrets 的 Gemini 金鑰）", type="password", key="pod_pin",
                   help="Secrets 的 GEMINI_PIN。網站是公開的，輸入正確才會使用擁有者的金鑰。")
-    if st.session_state.get("pod_pin"):
+    wait = pin_guard.locked_minutes("GEMINI_PIN")
+    if wait:
+      st.error(f"密碼錯太多次，已鎖定，約 {wait} 分鐘後再試。")
+    elif st.session_state.get("pod_pin"):
       (st.success if _pin_ok() else st.error)("研報密碼正確。" if _pin_ok() else "研報密碼不正確。")
     st.caption("或填自己的金鑰：")
   st.text_input("Gemini API Key", type="password", key="pod_key",
