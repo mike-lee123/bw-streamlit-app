@@ -4849,22 +4849,22 @@
  },
  {
   "date": "2026-12-01",
-  "stock_id": "3704",
-  "name": "合勤控",
-  "close": 35.75,
+  "stock_id": "6706",
+  "name": "惠特",
+  "close": 104,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
   "four_score": 3,
-  "ma13_state": "中性",
-  "tech": "四維黑馬 3/4；13MA 中性",
+  "ma13_state": "多頭",
+  "tech": "四維黑馬 3/4；多頭成立、站上13MA；13MA 多頭",
   "chips": {
-   "inst_5d": -238,
-   "trust_5d": 1,
+   "inst_5d": -308,
+   "trust_5d": 0,
    "data_date": "2026-12-01",
-   "margin_5d": -148,
-   "foreign_5d": -239,
-   "inst_5d_pct": -1.6,
+   "margin_5d": 74,
+   "foreign_5d": -308,
+   "inst_5d_pct": -5.4,
    "trust_streak": 0,
    "foreign_streak": -1
   },
@@ -4878,9 +4878,9 @@
   "retail": {
    "hot": false,
    "bear": 0,
-   "bull": 1,
-   "posts_7d": 1,
-   "heat_ratio": 4.2
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
   },
   "ebc": {
    "count": 0,
@@ -5157,22 +5157,22 @@
  },
  {
   "date": "2026-12-01",
-  "stock_id": "6706",
-  "name": "惠特",
-  "close": 104,
+  "stock_id": "3704",
+  "name": "合勤控",
+  "close": 35.75,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
   "four_score": 3,
-  "ma13_state": "多頭",
-  "tech": "四維黑馬 3/4；多頭成立、站上13MA；13MA 多頭",
+  "ma13_state": "中性",
+  "tech": "四維黑馬 3/4；13MA 中性",
   "chips": {
-   "inst_5d": -308,
-   "trust_5d": 0,
+   "inst_5d": -238,
+   "trust_5d": 1,
    "data_date": "2026-12-01",
-   "margin_5d": 74,
-   "foreign_5d": -308,
-   "inst_5d_pct": -5.4,
+   "margin_5d": -148,
+   "foreign_5d": -239,
+   "inst_5d_pct": -1.6,
    "trust_streak": 0,
    "foreign_streak": -1
   },
@@ -5186,9 +5186,9 @@
   "retail": {
    "hot": false,
    "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
+   "bull": 1,
+   "posts_7d": 1,
+   "heat_ratio": 4.2
   },
   "ebc": {
    "count": 0,
@@ -5202,9 +5202,9 @@
  },
  {
   "date": "2026-12-01",
-  "stock_id": "2303",
-  "name": "聯電",
-  "close": 94.8,
+  "stock_id": "4979",
+  "name": "華星光",
+  "close": 325.5,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
@@ -5212,13 +5212,13 @@
   "ma13_state": "多頭",
   "tech": "多頭成立、站上13MA；13MA 多頭",
   "chips": {
-   "inst_5d": -21919,
-   "trust_5d": 90766,
+   "inst_5d": 309,
+   "trust_5d": -1930,
    "data_date": "2026-12-01",
-   "margin_5d": 1387,
-   "foreign_5d": -112685,
-   "inst_5d_pct": -2.5,
-   "trust_streak": 5,
+   "margin_5d": -362,
+   "foreign_5d": 2239,
+   "inst_5d_pct": 0.9,
+   "trust_streak": 2,
    "foreign_streak": -1
   },
   "brokers": {
@@ -5226,122 +5226,6 @@
    "downs": 0,
    "items": [],
    "trend": "flat",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 8,
-   "titles": [
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oa1BqNXd6WWRqWnZQaTFmSEdVSjR2ZlpCTjI5eUpzOERYNXhRVE5uRnJHZ18wTmx3VGo1VWNVamhXZ0VYd2F6X1RYSk9zMGNfMF8tLXln?oc=5",
-     "title": "台股收漲420點！三大法人買超257億 網驚：散戶又衝了"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96MFpQVE1ycEtwY1lSdUhhV1h3cGFMS3FiSjNNZk54TjFwWno2QUI3eDd3cndNTDFjcXhxNmhzaExKYkl3Qk9CNzJyYks1ZmlnVHJ1OG93?oc=5",
-     "title": "最後一把狂拉！台股收漲1811點、台積電噴百元 原因找到了"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03RFBXcmhVSEF1c3lMR1Vrb3NUb1YxM096UHR5ZTFSZFZHRXJqdW5aUDlNQU9aamREVWxDVk1aRnl4aGJaMVN3ellrcy1UanJ5Mm95YWh3?oc=5",
-     "title": "台股大漲1811點！外資終結連10賣 網嗨喊：多頭歸隊"
-    }
-   ],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-12-01",
-  "stock_id": "1301",
-  "name": "台塑",
-  "close": 63.3,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 2,
-  "ma13_state": "多頭",
-  "tech": "多頭成立；13MA 多頭",
-  "chips": {
-   "inst_5d": 17044,
-   "trust_5d": -3040,
-   "data_date": "2026-12-01",
-   "margin_5d": -99,
-   "foreign_5d": 20084,
-   "inst_5d_pct": 16.8,
-   "trust_streak": -2,
-   "foreign_streak": 5
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "flat",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 3,
-   "titles": [
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JT1ZtVGZlUlBzeFNjR09nZ09ZUEtuOWU1UnpyQnFtT2x4bFNxSlF3QmhFekpyZ0x2WWNnZnN3MVdCdlJtQVNOc1ZtN3BZMnhwT2dJbDl3?oc=5",
-     "title": "台股勁揚1800點！ 台積電漲105元 PCB、被動元件大噴出"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96MFpQVE1ycEtwY1lSdUhhV1h3cGFMS3FiSjNNZk54TjFwWno2QUI3eDd3cndNTDFjcXhxNmhzaExKYkl3Qk9CNzJyYks1ZmlnVHJ1OG93?oc=5",
-     "title": "最後一把狂拉！台股收漲1811點、台積電噴百元 原因找到了"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zS2tBZnBmODJYMGFqcEF3aTU5bXJRbldPNzBYbFZFQjdPXzNsNXNpcjhLeVJwdkUwa0dxOWJ1SHRtSFpQa0wwb1Q1OFhBVV9yLVR0YkdIaG45QQ?oc=5",
-     "title": "檢討處置股制度！ 金管會出手了「最快年底公布」"
-    }
-   ],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-12-01",
-  "stock_id": "3005",
-  "name": "神基",
-  "close": 99.1,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 2,
-  "ma13_state": "中性",
-  "tech": "跌破13MA；13MA 中性",
-  "chips": {
-   "inst_5d": -1181,
-   "trust_5d": -83,
-   "data_date": "2026-12-01",
-   "margin_5d": -119,
-   "foreign_5d": -1098,
-   "inst_5d_pct": -13.3,
-   "trust_streak": -8,
-   "foreign_streak": -2
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
    "consensus": null
   },
   "retail": {
@@ -5409,6 +5293,51 @@
     }
    ],
    "in_title": 1
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-12-01",
+  "stock_id": "6830",
+  "name": "汎銓",
+  "close": 377.5,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 2,
+  "ma13_state": "多頭",
+  "tech": "多頭成立、站上13MA；13MA 多頭",
+  "chips": {
+   "inst_5d": 207,
+   "trust_5d": -174,
+   "data_date": "2026-12-01",
+   "margin_5d": 32,
+   "foreign_5d": 381,
+   "inst_5d_pct": 5.1,
+   "trust_streak": 0,
+   "foreign_streak": -1
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "flat",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
   },
   "ret_5d": null,
   "mkt_ret_5d": null,
@@ -5624,51 +5553,6 @@
  },
  {
   "date": "2026-12-01",
-  "stock_id": "4979",
-  "name": "華星光",
-  "close": 325.5,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 2,
-  "ma13_state": "多頭",
-  "tech": "多頭成立、站上13MA；13MA 多頭",
-  "chips": {
-   "inst_5d": 309,
-   "trust_5d": -1930,
-   "data_date": "2026-12-01",
-   "margin_5d": -362,
-   "foreign_5d": 2239,
-   "inst_5d_pct": 0.9,
-   "trust_streak": 2,
-   "foreign_streak": -1
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "flat",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-12-01",
   "stock_id": "4971",
   "name": "IET-KY",
   "close": 353,
@@ -5687,51 +5571,6 @@
    "inst_5d_pct": -1.4,
    "trust_streak": 0,
    "foreign_streak": -1
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-12-01",
-  "stock_id": "0056",
-  "name": "元大高股息",
-  "close": 48.96,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 2,
-  "ma13_state": "中性",
-  "tech": "站上13MA；13MA 中性",
-  "chips": {
-   "inst_5d": -10713,
-   "trust_5d": 11019,
-   "data_date": "2026-12-01",
-   "margin_5d": 378,
-   "foreign_5d": -21732,
-   "inst_5d_pct": -3.4,
-   "trust_streak": 2,
-   "foreign_streak": -3
   },
   "brokers": {
    "ups": 0,
@@ -5989,51 +5828,6 @@
  },
  {
   "date": "2026-12-01",
-  "stock_id": "6830",
-  "name": "汎銓",
-  "close": 377.5,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 2,
-  "ma13_state": "多頭",
-  "tech": "多頭成立、站上13MA；13MA 多頭",
-  "chips": {
-   "inst_5d": 207,
-   "trust_5d": -174,
-   "data_date": "2026-12-01",
-   "margin_5d": 32,
-   "foreign_5d": 381,
-   "inst_5d_pct": 5.1,
-   "trust_streak": 0,
-   "foreign_streak": -1
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "flat",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-12-01",
   "stock_id": "3081",
   "name": "聯亞",
   "close": 1680,
@@ -6264,43 +6058,31 @@
  },
  {
   "date": "2026-12-01",
-  "stock_id": "3665",
-  "name": "貿聯-KY",
-  "close": 1825,
+  "stock_id": "2303",
+  "name": "聯電",
+  "close": 94.8,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
-  "four_score": 1,
+  "four_score": 2,
   "ma13_state": "多頭",
-  "tech": "飆股標記；13MA 多頭",
+  "tech": "多頭成立、站上13MA；13MA 多頭",
   "chips": {
-   "inst_5d": 108,
-   "trust_5d": 6511,
+   "inst_5d": -21919,
+   "trust_5d": 90766,
    "data_date": "2026-12-01",
-   "margin_5d": -66,
-   "foreign_5d": -6403,
-   "inst_5d_pct": 0.4,
-   "trust_streak": 14,
-   "foreign_streak": -10
+   "margin_5d": 1387,
+   "foreign_5d": -112685,
+   "inst_5d_pct": -2.5,
+   "trust_streak": 5,
+   "foreign_streak": -1
   },
   "brokers": {
    "ups": 0,
-   "downs": 1,
-   "items": [
-    {
-     "date": "2026-11-16",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MQXVUeHlnMGJKQUk1ZmFHdHVMb240dV9vU09WdkoyX1RZRjhZSHdsX3E2QnZVTXUwMGFROWJ5V3F6ajBkTnZLb0c0Ylg?oc=5",
-     "title": "大摩下調貿聯-KY 目標價至 2,500 元，但仍維持優於大盤投資評等",
-     "direction": "down"
-    }
-   ],
-   "trend": "mixed",
-   "consensus": {
-    "date": "2026-11-15",
-    "target": 3080,
-    "direction": "flat",
-    "change_pct": null
-   }
+   "downs": 0,
+   "items": [],
+   "trend": "flat",
+   "consensus": null
   },
   "retail": {
    "hot": false,
@@ -6310,15 +6092,19 @@
    "heat_ratio": 0
   },
   "ebc": {
-   "count": 2,
+   "count": 8,
    "titles": [
     {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81eFN3SUJ5Y1NBb2ZIZkxWeDVmSmlJQ3R5bjV2V3Z2ZV9KajUxS0dQd2NfcWpOM0xkZ0ZwN3g5SGpQb09wWElMWUxlMnc0UmpYTzJCUkVn?oc=5",
-     "title": "台股投資不只看台積電！00407A降低權值股集中度 布局AI供應鏈多元商機"
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oa1BqNXd6WWRqWnZQaTFmSEdVSjR2ZlpCTjI5eUpzOERYNXhRVE5uRnJHZ18wTmx3VGo1VWNVamhXZ0VYd2F6X1RYSk9zMGNfMF8tLXln?oc=5",
+     "title": "台股收漲420點！三大法人買超257億 網驚：散戶又衝了"
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WZW9FeVkyZ3kxWjh4SWVGMkFxNXpwcmlCTG5DcV96VW85V1BGM1A3alQ5VlA3VWx0ZVVaa2drNkFzbXJrU2ZrR0dKY1JONGt5OERYQ0x3?oc=5",
-     "title": "AI行情進入下半場！00407A不只瞄準台積電 鎖定散熱、PCB供應鏈成長商機"
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96MFpQVE1ycEtwY1lSdUhhV1h3cGFMS3FiSjNNZk54TjFwWno2QUI3eDd3cndNTDFjcXhxNmhzaExKYkl3Qk9CNzJyYks1ZmlnVHJ1OG93?oc=5",
+     "title": "最後一把狂拉！台股收漲1811點、台積電噴百元 原因找到了"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03RFBXcmhVSEF1c3lMR1Vrb3NUb1YxM096UHR5ZTFSZFZHRXJqdW5aUDlNQU9aamREVWxDVk1aRnl4aGJaMVN3ellrcy1UanJ5Mm95YWh3?oc=5",
+     "title": "台股大漲1811點！外資終結連10賣 網嗨喊：多頭歸隊"
     }
    ],
    "in_title": 0
@@ -6330,24 +6116,127 @@
  },
  {
   "date": "2026-12-01",
-  "stock_id": "3363",
-  "name": "上詮",
-  "close": 315,
+  "stock_id": "1301",
+  "name": "台塑",
+  "close": 63.3,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
-  "four_score": 1,
+  "four_score": 2,
   "ma13_state": "多頭",
-  "tech": "多頭成立、站上13MA；13MA 多頭",
+  "tech": "多頭成立；13MA 多頭",
   "chips": {
-   "inst_5d": -959,
-   "trust_5d": 0,
+   "inst_5d": 17044,
+   "trust_5d": -3040,
    "data_date": "2026-12-01",
-   "margin_5d": 1229,
-   "foreign_5d": -959,
-   "inst_5d_pct": -15.4,
-   "trust_streak": 0,
-   "foreign_streak": -6
+   "margin_5d": -99,
+   "foreign_5d": 20084,
+   "inst_5d_pct": 16.8,
+   "trust_streak": -2,
+   "foreign_streak": 5
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "flat",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 3,
+   "titles": [
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JT1ZtVGZlUlBzeFNjR09nZ09ZUEtuOWU1UnpyQnFtT2x4bFNxSlF3QmhFekpyZ0x2WWNnZnN3MVdCdlJtQVNOc1ZtN3BZMnhwT2dJbDl3?oc=5",
+     "title": "台股勁揚1800點！ 台積電漲105元 PCB、被動元件大噴出"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96MFpQVE1ycEtwY1lSdUhhV1h3cGFMS3FiSjNNZk54TjFwWno2QUI3eDd3cndNTDFjcXhxNmhzaExKYkl3Qk9CNzJyYks1ZmlnVHJ1OG93?oc=5",
+     "title": "最後一把狂拉！台股收漲1811點、台積電噴百元 原因找到了"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zS2tBZnBmODJYMGFqcEF3aTU5bXJRbldPNzBYbFZFQjdPXzNsNXNpcjhLeVJwdkUwa0dxOWJ1SHRtSFpQa0wwb1Q1OFhBVV9yLVR0YkdIaG45QQ?oc=5",
+     "title": "檢討處置股制度！ 金管會出手了「最快年底公布」"
+    }
+   ],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-12-01",
+  "stock_id": "3005",
+  "name": "神基",
+  "close": 99.1,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 2,
+  "ma13_state": "中性",
+  "tech": "跌破13MA；13MA 中性",
+  "chips": {
+   "inst_5d": -1181,
+   "trust_5d": -83,
+   "data_date": "2026-12-01",
+   "margin_5d": -119,
+   "foreign_5d": -1098,
+   "inst_5d_pct": -13.3,
+   "trust_streak": -8,
+   "foreign_streak": -2
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-12-01",
+  "stock_id": "0056",
+  "name": "元大高股息",
+  "close": 48.96,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 2,
+  "ma13_state": "中性",
+  "tech": "站上13MA；13MA 中性",
+  "chips": {
+   "inst_5d": -10713,
+   "trust_5d": 11019,
+   "data_date": "2026-12-01",
+   "margin_5d": 378,
+   "foreign_5d": -21732,
+   "inst_5d_pct": -3.4,
+   "trust_streak": 2,
+   "foreign_streak": -3
   },
   "brokers": {
    "ups": 0,
@@ -6420,24 +6309,24 @@
  },
  {
   "date": "2026-12-01",
-  "stock_id": "4968",
-  "name": "立積",
-  "close": 73.2,
+  "stock_id": "3363",
+  "name": "上詮",
+  "close": 315,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
   "four_score": 1,
   "ma13_state": "多頭",
-  "tech": "多頭成立；13MA 多頭",
+  "tech": "多頭成立、站上13MA；13MA 多頭",
   "chips": {
-   "inst_5d": 52,
+   "inst_5d": -959,
    "trust_5d": 0,
    "data_date": "2026-12-01",
-   "margin_5d": -86,
-   "foreign_5d": 52,
-   "inst_5d_pct": 2.6,
+   "margin_5d": 1229,
+   "foreign_5d": -959,
+   "inst_5d_pct": -15.4,
    "trust_streak": 0,
-   "foreign_streak": 2
+   "foreign_streak": -6
   },
   "brokers": {
    "ups": 0,
@@ -6465,31 +6354,43 @@
  },
  {
   "date": "2026-12-01",
-  "stock_id": "6451",
-  "name": "訊芯-KY",
-  "close": 233.5,
+  "stock_id": "3665",
+  "name": "貿聯-KY",
+  "close": 1825,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
   "four_score": 1,
   "ma13_state": "多頭",
-  "tech": "多頭成立、站上13MA；13MA 多頭",
+  "tech": "飆股標記；13MA 多頭",
   "chips": {
-   "inst_5d": 32,
-   "trust_5d": 0,
+   "inst_5d": 108,
+   "trust_5d": 6511,
    "data_date": "2026-12-01",
-   "margin_5d": 102,
-   "foreign_5d": 32,
-   "inst_5d_pct": 1,
-   "trust_streak": 0,
-   "foreign_streak": -2
+   "margin_5d": -66,
+   "foreign_5d": -6403,
+   "inst_5d_pct": 0.4,
+   "trust_streak": 14,
+   "foreign_streak": -10
   },
   "brokers": {
    "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
+   "downs": 1,
+   "items": [
+    {
+     "date": "2026-11-16",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MQXVUeHlnMGJKQUk1ZmFHdHVMb240dV9vU09WdkoyX1RZRjhZSHdsX3E2QnZVTXUwMGFROWJ5V3F6ajBkTnZLb0c0Ylg?oc=5",
+     "title": "大摩下調貿聯-KY 目標價至 2,500 元，但仍維持優於大盤投資評等",
+     "direction": "down"
+    }
+   ],
+   "trend": "mixed",
+   "consensus": {
+    "date": "2026-11-15",
+    "target": 3080,
+    "direction": "flat",
+    "change_pct": null
+   }
   },
   "retail": {
    "hot": false,
@@ -6499,8 +6400,17 @@
    "heat_ratio": 0
   },
   "ebc": {
-   "count": 0,
-   "titles": [],
+   "count": 2,
+   "titles": [
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81eFN3SUJ5Y1NBb2ZIZkxWeDVmSmlJQ3R5bjV2V3Z2ZV9KajUxS0dQd2NfcWpOM0xkZ0ZwN3g5SGpQb09wWElMWUxlMnc0UmpYTzJCUkVn?oc=5",
+     "title": "台股投資不只看台積電！00407A降低權值股集中度 布局AI供應鏈多元商機"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WZW9FeVkyZ3kxWjh4SWVGMkFxNXpwcmlCTG5DcV96VW85V1BGM1A3alQ5VlA3VWx0ZVVaa2drNkFzbXJrU2ZrR0dKY1JONGt5OERYQ0x3?oc=5",
+     "title": "AI行情進入下半場！00407A不只瞄準台積電 鎖定散熱、PCB供應鏈成長商機"
+    }
+   ],
    "in_title": 0
   },
   "ret_5d": null,
@@ -6560,6 +6470,51 @@
  },
  {
   "date": "2026-12-01",
+  "stock_id": "6451",
+  "name": "訊芯-KY",
+  "close": 233.5,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 1,
+  "ma13_state": "多頭",
+  "tech": "多頭成立、站上13MA；13MA 多頭",
+  "chips": {
+   "inst_5d": 32,
+   "trust_5d": 0,
+   "data_date": "2026-12-01",
+   "margin_5d": 102,
+   "foreign_5d": 32,
+   "inst_5d_pct": 1,
+   "trust_streak": 0,
+   "foreign_streak": -2
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-12-01",
   "stock_id": "7719",
   "name": "碳基",
   "close": 34.55,
@@ -6578,6 +6533,51 @@
    "inst_5d_pct": -0.4,
    "trust_streak": 0,
    "foreign_streak": 3
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-12-01",
+  "stock_id": "4968",
+  "name": "立積",
+  "close": 73.2,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 1,
+  "ma13_state": "多頭",
+  "tech": "多頭成立；13MA 多頭",
+  "chips": {
+   "inst_5d": 52,
+   "trust_5d": 0,
+   "data_date": "2026-12-01",
+   "margin_5d": -86,
+   "foreign_5d": 52,
+   "inst_5d_pct": 2.6,
+   "trust_streak": 0,
+   "foreign_streak": 2
   },
   "brokers": {
    "ups": 0,
@@ -6721,51 +6721,6 @@
  },
  {
   "date": "2026-12-01",
-  "stock_id": "2630",
-  "name": "亞航",
-  "close": 29.9,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 0,
-  "ma13_state": "多頭",
-  "tech": "多頭成立、站上13MA；13MA 多頭",
-  "chips": {
-   "inst_5d": 76,
-   "trust_5d": 0,
-   "data_date": "2026-12-01",
-   "margin_5d": 20,
-   "foreign_5d": 76,
-   "inst_5d_pct": 2.1,
-   "trust_streak": 0,
-   "foreign_streak": 1
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-12-01",
   "stock_id": "3443",
   "name": "創意",
   "close": 6150,
@@ -6833,6 +6788,96 @@
      "title": "「5星座」熬出頭了！金牛荷包進帳 雙子有貴人相助"
     }
    ],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-12-01",
+  "stock_id": "2630",
+  "name": "亞航",
+  "close": 29.9,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 0,
+  "ma13_state": "多頭",
+  "tech": "多頭成立、站上13MA；13MA 多頭",
+  "chips": {
+   "inst_5d": 76,
+   "trust_5d": 0,
+   "data_date": "2026-12-01",
+   "margin_5d": 20,
+   "foreign_5d": 76,
+   "inst_5d_pct": 2.1,
+   "trust_streak": 0,
+   "foreign_streak": 1
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-30",
+  "stock_id": "2002",
+  "name": "中鋼",
+  "close": 18.45,
+  "signal": "🟢 默默吸籌：站上 13MA、法人連買，但市場還沒注意",
+  "level": 2,
+  "bias": "bull",
+  "four_score": 4,
+  "ma13_state": "中性",
+  "tech": "四維黑馬 4/4；站上13MA；13MA 中性",
+  "chips": {
+   "inst_5d": 23359,
+   "trust_5d": -2984,
+   "data_date": "2026-11-30",
+   "margin_5d": -2582,
+   "foreign_5d": 26343,
+   "inst_5d_pct": 11.4,
+   "trust_streak": 2,
+   "foreign_streak": 3
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "flat",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
    "in_title": 0
   },
   "ret_5d": null,
@@ -6954,23 +6999,133 @@
  },
  {
   "date": "2026-11-30",
-  "stock_id": "2002",
-  "name": "中鋼",
-  "close": 18.45,
+  "stock_id": "3704",
+  "name": "合勤控",
+  "close": 34.9,
   "signal": "🟢 默默吸籌：站上 13MA、法人連買，但市場還沒注意",
   "level": 2,
   "bias": "bull",
-  "four_score": 4,
+  "four_score": 3,
   "ma13_state": "中性",
-  "tech": "四維黑馬 4/4；站上13MA；13MA 中性",
+  "tech": "四維黑馬 3/4；站上13MA；13MA 中性",
   "chips": {
-   "inst_5d": 23359,
-   "trust_5d": -2984,
+   "inst_5d": 326,
+   "trust_5d": 1,
+   "data_date": "2026-11-27",
+   "margin_5d": -166,
+   "foreign_5d": 325,
+   "inst_5d_pct": 2.8,
+   "trust_streak": 1,
+   "foreign_streak": 4
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 1,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-30",
+  "stock_id": "2891",
+  "name": "中信金",
+  "close": 68.8,
+  "signal": "🟠 黑馬但法人倒貨：四維黑馬 3/4，法人連賣",
+  "level": 2,
+  "bias": "bear",
+  "four_score": 3,
+  "ma13_state": "空頭",
+  "tech": "四維黑馬 3/4；13MA 空頭",
+  "chips": {
+   "inst_5d": -9305,
+   "trust_5d": -55265,
    "data_date": "2026-11-30",
-   "margin_5d": -2582,
-   "foreign_5d": 26343,
-   "inst_5d_pct": 11.4,
-   "trust_streak": 2,
+   "margin_5d": 863,
+   "foreign_5d": 45960,
+   "inst_5d_pct": -2.6,
+   "trust_streak": -7,
+   "foreign_streak": 3
+  },
+  "brokers": {
+   "ups": 1,
+   "downs": 0,
+   "items": [
+    {
+     "date": "2026-11-13",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YR1YwMTVhVlpQZjlDUW5QWkkxV2JCSDk2SXJDUVF6T3c1SU02enpvaVhKM3RqaGlld1VEWjA5VzB2cWJONW92aktOTXFacXRnMzBKanIzQ3J0Z9IBX0FVX3lxTE9MMXBJdUJLWE1QdG96NjBPUW5DZkpSczZiUlZ1LU5tR1Fzb1QzOTJaZ2xmcDR4ZmRLZmtRMFpSdHQzZnZ3cFhoeUFKN0NDUW9ESGVMblY3WTBpLXhDN29z?oc=5",
+     "title": "調整後獲利超前有助提升股息發放 法人調升中信金目標價",
+     "direction": "up"
+    }
+   ],
+   "trend": "mixed",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 3,
+   "titles": [
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XVFdQbDVSeUNyUV8xYlB1SnQxeHYzck1WV1FxZVRZZ2R2OXBlNFhhUkFPQ1lkc0JFeElZQy0xY2FaU3RxdU5ISm1Idi03UXlydWNELVlR?oc=5",
+     "title": "155萬股民注意！ 00919配息出爐 連4季創新高"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QemRnSlNHQTE5UmRubmtYSllyLXRCT1hIWGowcG1PYmlCcUdiQUxVb2hFYzE5N0RpczFtYnNoeW5NcnNrM1cyd0s2TDFLRmItLU1KQUlGV0kwQQ?oc=5",
+     "title": "外資續賣296億！ 買正2、反1再砍台積電 網傻眼：真會玩"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03RFBXcmhVSEF1c3lMR1Vrb3NUb1YxM096UHR5ZTFSZFZHRXJqdW5aUDlNQU9aamREVWxDVk1aRnl4aGJaMVN3ellrcy1UanJ5Mm95YWh3?oc=5",
+     "title": "台股大漲1811點！外資終結連10賣 網嗨喊：多頭歸隊"
+    }
+   ],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-30",
+  "stock_id": "6239",
+  "name": "力成",
+  "close": 216.5,
+  "signal": "🟢 默默吸籌：站上 13MA、法人連買，但市場還沒注意",
+  "level": 2,
+  "bias": "bull",
+  "four_score": 3,
+  "ma13_state": "多頭",
+  "tech": "四維黑馬 3/4；多頭成立、站上13MA；13MA 多頭",
+  "chips": {
+   "inst_5d": 1549,
+   "trust_5d": -94,
+   "data_date": "2026-11-30",
+   "margin_5d": -611,
+   "foreign_5d": 1643,
+   "inst_5d_pct": 6.6,
+   "trust_streak": -1,
    "foreign_streak": 3
   },
   "brokers": {
@@ -6979,6 +7134,75 @@
    "items": [],
    "trend": "flat",
    "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-30",
+  "stock_id": "6223",
+  "name": "旺矽",
+  "close": 4320,
+  "signal": "🟢 默默吸籌：站上 13MA、法人連買，但市場還沒注意",
+  "level": 2,
+  "bias": "bull",
+  "four_score": 3,
+  "ma13_state": "多頭",
+  "tech": "四維黑馬 3/4；多頭成立、站上13MA；13MA 多頭",
+  "chips": {
+   "inst_5d": 210,
+   "trust_5d": 678,
+   "data_date": "2026-11-30",
+   "margin_5d": 39,
+   "foreign_5d": -468,
+   "inst_5d_pct": 4.8,
+   "trust_streak": 18,
+   "foreign_streak": 1
+  },
+  "brokers": {
+   "ups": 1,
+   "downs": 2,
+   "items": [
+    {
+     "date": "2026-11-30",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nV0tUOS1RUURReWs5TTdxRXk2UWpkX3NLNHo3Qk5ZdEpvVkdPZWpXSFE4ZWNpeUtMOGlDSnl2djQ1dmNpalowNnMyUm93VFFvcGFpNUVrVXE?oc=5",
+     "title": "旺矽目標價遭花旗下修 砍至5,500元(經濟日報，無內文)",
+     "direction": "down"
+    },
+    {
+     "date": "2026-11-27",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PZ3VGbGlOc29Da0FSRzVIX1ZxM1dBZE5YbUppZ3Q3dk1UUGE5Z0JuTVJUVlR0UURBcWYyUWltckdhcjhRQUlpUVlvQzVZM2VSM3lmYlBaRGRzV0nSAWBBVV95cUxNaGlSN2ItbkpUQzRwSEFFTFpTRmhSaUhCVlRWZ2VsNW5ieldsS3lXR1oxQVZYQmd1eElCVHd3ZW95ZzN3dmNrMHJfb0ttYzVlelM5bnZ4WFAtS1ZyVy1Yb2c?oc=5",
+     "title": "旺矽目標價遭花旗下修 砍至5,500",
+     "direction": "down"
+    },
+    {
+     "date": "2026-11-24",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KSHhnbGlyTFhCZE9Nb1FGUl9tcEVXMGRfWjdDOFNkalNYMDFQLTFMWGVKU3NnRl90LXM2UlhCNXRkaFFwaFpRcmtITHFDWWhwcWpKT2QtWjRrYVXSAWBBVV95cUxPRG1nNEVDM0EybnVtX3E1WkRqcEpLR091MFBkN0NSQ3B2anR4WURDTmxLQzRsTlg2UnZfclBrZUkzalcyVVpxWDBTQXc0bGp0LTRyeDQtNXRNNHpPYmRCSmk?oc=5",
+     "title": "營運展望明確及 CPO 量產添利多 法人調高旺矽投資評等及目標價",
+     "direction": "up"
+    }
+   ],
+   "trend": "down",
+   "consensus": {
+    "date": "2026-11-13",
+    "target": 7677.5,
+    "direction": "down",
+    "change_pct": -6.46
+   }
   },
   "retail": {
    "hot": false,
@@ -7097,230 +7321,6 @@
      "title": "友達華亞廠易主！估處分利益約104億"
     }
    ],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-30",
-  "stock_id": "2891",
-  "name": "中信金",
-  "close": 68.8,
-  "signal": "🟠 黑馬但法人倒貨：四維黑馬 3/4，法人連賣",
-  "level": 2,
-  "bias": "bear",
-  "four_score": 3,
-  "ma13_state": "空頭",
-  "tech": "四維黑馬 3/4；13MA 空頭",
-  "chips": {
-   "inst_5d": -9305,
-   "trust_5d": -55265,
-   "data_date": "2026-11-30",
-   "margin_5d": 863,
-   "foreign_5d": 45960,
-   "inst_5d_pct": -2.6,
-   "trust_streak": -7,
-   "foreign_streak": 3
-  },
-  "brokers": {
-   "ups": 1,
-   "downs": 0,
-   "items": [
-    {
-     "date": "2026-11-13",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YR1YwMTVhVlpQZjlDUW5QWkkxV2JCSDk2SXJDUVF6T3c1SU02enpvaVhKM3RqaGlld1VEWjA5VzB2cWJONW92aktOTXFacXRnMzBKanIzQ3J0Z9IBX0FVX3lxTE9MMXBJdUJLWE1QdG96NjBPUW5DZkpSczZiUlZ1LU5tR1Fzb1QzOTJaZ2xmcDR4ZmRLZmtRMFpSdHQzZnZ3cFhoeUFKN0NDUW9ESGVMblY3WTBpLXhDN29z?oc=5",
-     "title": "調整後獲利超前有助提升股息發放 法人調升中信金目標價",
-     "direction": "up"
-    }
-   ],
-   "trend": "mixed",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 3,
-   "titles": [
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XVFdQbDVSeUNyUV8xYlB1SnQxeHYzck1WV1FxZVRZZ2R2OXBlNFhhUkFPQ1lkc0JFeElZQy0xY2FaU3RxdU5ISm1Idi03UXlydWNELVlR?oc=5",
-     "title": "155萬股民注意！ 00919配息出爐 連4季創新高"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QemRnSlNHQTE5UmRubmtYSllyLXRCT1hIWGowcG1PYmlCcUdiQUxVb2hFYzE5N0RpczFtYnNoeW5NcnNrM1cyd0s2TDFLRmItLU1KQUlGV0kwQQ?oc=5",
-     "title": "外資續賣296億！ 買正2、反1再砍台積電 網傻眼：真會玩"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03RFBXcmhVSEF1c3lMR1Vrb3NUb1YxM096UHR5ZTFSZFZHRXJqdW5aUDlNQU9aamREVWxDVk1aRnl4aGJaMVN3ellrcy1UanJ5Mm95YWh3?oc=5",
-     "title": "台股大漲1811點！外資終結連10賣 網嗨喊：多頭歸隊"
-    }
-   ],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-30",
-  "stock_id": "3704",
-  "name": "合勤控",
-  "close": 34.9,
-  "signal": "🟢 默默吸籌：站上 13MA、法人連買，但市場還沒注意",
-  "level": 2,
-  "bias": "bull",
-  "four_score": 3,
-  "ma13_state": "中性",
-  "tech": "四維黑馬 3/4；站上13MA；13MA 中性",
-  "chips": {
-   "inst_5d": 326,
-   "trust_5d": 1,
-   "data_date": "2026-11-27",
-   "margin_5d": -166,
-   "foreign_5d": 325,
-   "inst_5d_pct": 2.8,
-   "trust_streak": 1,
-   "foreign_streak": 4
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 1,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-30",
-  "stock_id": "6239",
-  "name": "力成",
-  "close": 216.5,
-  "signal": "🟢 默默吸籌：站上 13MA、法人連買，但市場還沒注意",
-  "level": 2,
-  "bias": "bull",
-  "four_score": 3,
-  "ma13_state": "多頭",
-  "tech": "四維黑馬 3/4；多頭成立、站上13MA；13MA 多頭",
-  "chips": {
-   "inst_5d": 1549,
-   "trust_5d": -94,
-   "data_date": "2026-11-30",
-   "margin_5d": -611,
-   "foreign_5d": 1643,
-   "inst_5d_pct": 6.6,
-   "trust_streak": -1,
-   "foreign_streak": 3
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "flat",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-30",
-  "stock_id": "6223",
-  "name": "旺矽",
-  "close": 4320,
-  "signal": "🟢 默默吸籌：站上 13MA、法人連買，但市場還沒注意",
-  "level": 2,
-  "bias": "bull",
-  "four_score": 3,
-  "ma13_state": "多頭",
-  "tech": "四維黑馬 3/4；多頭成立、站上13MA；13MA 多頭",
-  "chips": {
-   "inst_5d": 210,
-   "trust_5d": 678,
-   "data_date": "2026-11-30",
-   "margin_5d": 39,
-   "foreign_5d": -468,
-   "inst_5d_pct": 4.8,
-   "trust_streak": 18,
-   "foreign_streak": 1
-  },
-  "brokers": {
-   "ups": 1,
-   "downs": 2,
-   "items": [
-    {
-     "date": "2026-11-30",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nV0tUOS1RUURReWs5TTdxRXk2UWpkX3NLNHo3Qk5ZdEpvVkdPZWpXSFE4ZWNpeUtMOGlDSnl2djQ1dmNpalowNnMyUm93VFFvcGFpNUVrVXE?oc=5",
-     "title": "旺矽目標價遭花旗下修 砍至5,500元(經濟日報，無內文)",
-     "direction": "down"
-    },
-    {
-     "date": "2026-11-27",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PZ3VGbGlOc29Da0FSRzVIX1ZxM1dBZE5YbUppZ3Q3dk1UUGE5Z0JuTVJUVlR0UURBcWYyUWltckdhcjhRQUlpUVlvQzVZM2VSM3lmYlBaRGRzV0nSAWBBVV95cUxNaGlSN2ItbkpUQzRwSEFFTFpTRmhSaUhCVlRWZ2VsNW5ieldsS3lXR1oxQVZYQmd1eElCVHd3ZW95ZzN3dmNrMHJfb0ttYzVlelM5bnZ4WFAtS1ZyVy1Yb2c?oc=5",
-     "title": "旺矽目標價遭花旗下修 砍至5,500",
-     "direction": "down"
-    },
-    {
-     "date": "2026-11-24",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KSHhnbGlyTFhCZE9Nb1FGUl9tcEVXMGRfWjdDOFNkalNYMDFQLTFMWGVKU3NnRl90LXM2UlhCNXRkaFFwaFpRcmtITHFDWWhwcWpKT2QtWjRrYVXSAWBBVV95cUxPRG1nNEVDM0EybnVtX3E1WkRqcEpLR091MFBkN0NSQ3B2anR4WURDTmxLQzRsTlg2UnZfclBrZUkzalcyVVpxWDBTQXc0bGp0LTRyeDQtNXRNNHpPYmRCSmk?oc=5",
-     "title": "營運展望明確及 CPO 量產添利多 法人調高旺矽投資評等及目標價",
-     "direction": "up"
-    }
-   ],
-   "trend": "down",
-   "consensus": {
-    "date": "2026-11-13",
-    "target": 7677.5,
-    "direction": "down",
-    "change_pct": -6.46
-   }
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
    "in_title": 0
   },
   "ret_5d": null,
@@ -7837,51 +7837,6 @@
  },
  {
   "date": "2026-11-30",
-  "stock_id": "6271",
-  "name": "同欣電",
-  "close": 204,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 4,
-  "ma13_state": "多頭",
-  "tech": "四維黑馬 4/4；多頭成立、站上13MA；13MA 多頭",
-  "chips": {
-   "inst_5d": -634,
-   "trust_5d": 39,
-   "data_date": "2026-11-27",
-   "margin_5d": 231,
-   "foreign_5d": -673,
-   "inst_5d_pct": -3.1,
-   "trust_streak": 0,
-   "foreign_streak": -1
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-30",
   "stock_id": "2454",
   "name": "聯發科",
   "close": 3995,
@@ -7931,6 +7886,51 @@
      "title": "最後一把狂拉！台股收漲1811點、台積電噴百元 原因找到了"
     }
    ],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-30",
+  "stock_id": "5880",
+  "name": "合庫金",
+  "close": 26.9,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 4,
+  "ma13_state": "空頭",
+  "tech": "四維黑馬 4/4；13MA 空頭",
+  "chips": {
+   "inst_5d": 3877,
+   "trust_5d": 575,
+   "data_date": "2026-11-30",
+   "margin_5d": -86,
+   "foreign_5d": 3302,
+   "inst_5d_pct": 3.3,
+   "trust_streak": -1,
+   "foreign_streak": 3
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
    "in_title": 0
   },
   "ret_5d": null,
@@ -8017,24 +8017,24 @@
  },
  {
   "date": "2026-11-30",
-  "stock_id": "5880",
-  "name": "合庫金",
-  "close": 26.9,
+  "stock_id": "6271",
+  "name": "同欣電",
+  "close": 204,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
   "four_score": 4,
-  "ma13_state": "空頭",
-  "tech": "四維黑馬 4/4；13MA 空頭",
+  "ma13_state": "多頭",
+  "tech": "四維黑馬 4/4；多頭成立、站上13MA；13MA 多頭",
   "chips": {
-   "inst_5d": 3877,
-   "trust_5d": 575,
-   "data_date": "2026-11-30",
-   "margin_5d": -86,
-   "foreign_5d": 3302,
-   "inst_5d_pct": 3.3,
-   "trust_streak": -1,
-   "foreign_streak": 3
+   "inst_5d": -634,
+   "trust_5d": 39,
+   "data_date": "2026-11-27",
+   "margin_5d": 231,
+   "foreign_5d": -673,
+   "inst_5d_pct": -3.1,
+   "trust_streak": 0,
+   "foreign_streak": -1
   },
   "brokers": {
    "ups": 0,
@@ -8053,134 +8053,6 @@
   "ebc": {
    "count": 0,
    "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-30",
-  "stock_id": "2330",
-  "name": "台積電",
-  "close": 2280,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 3,
-  "ma13_state": "多頭",
-  "tech": "四維黑馬 3/4；多頭成立、站上13MA；13MA 多頭",
-  "chips": {
-   "inst_5d": -45212,
-   "trust_5d": 9039,
-   "data_date": "2026-11-30",
-   "margin_5d": -1573,
-   "foreign_5d": -54251,
-   "inst_5d_pct": -18.3,
-   "trust_streak": 6,
-   "foreign_streak": 1
-  },
-  "brokers": {
-   "ups": 2,
-   "downs": 1,
-   "items": [
-    {
-     "date": "2026-11-27",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnMWRtcGl2UjMzY3lELWh5bExBT2pGTmtITmJZNjdqc0R1ZnNPSmhhV19mdzdOS05OM3lGNV9fUmJCcXctdzBxM00zM2loQjkyalFsbkNocjh2ZTNQT3VN?oc=5",
-     "title": "台積電、川湖重返年線外資卻不同調！大摩看台積電上3字頭川湖獲利上修目標價卻反降- 日報",
-     "direction": "up"
-    }
-   ],
-   "trend": "mixed",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 1,
-   "posts_7d": 9,
-   "heat_ratio": 0.8
-  },
-  "ebc": {
-   "count": 34,
-   "titles": [
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zczNoVk55amk0YkJaTFRmcGh3aTFyVFcxV2N4d3ZocmpEdHVON0xoOEpzb2xnYTRtMG4wUlh1WU13VTdYeW1ydWRsYUtfcm9LMTczZWpR?oc=5",
-     "title": "「135萬張台積電」外資倒貨誰接走？ 專家揭密：不是公司變差"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96MFpQVE1ycEtwY1lSdUhhV1h3cGFMS3FiSjNNZk54TjFwWno2QUI3eDd3cndNTDFjcXhxNmhzaExKYkl3Qk9CNzJyYks1ZmlnVHJ1OG93?oc=5",
-     "title": "最後一把狂拉！台股收漲1811點、台積電噴百元 原因找到了"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wbWE3TGJLSEM1d3Q4U3B6bndtOXNzN0ZJRVY3UFp6dHZQTHVVSHZKQVBWVmtUZ1U1aUxnZzAzOXNtUjR4NDBRb2kwNTA5UGpUaW8zRWprbmF1Zw?oc=5",
-     "title": "選後台股收復4萬點大關！台積電領軍盤中漲45元"
-    }
-   ],
-   "in_title": 7
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-30",
-  "stock_id": "2882",
-  "name": "國泰金",
-  "close": 104.5,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 3,
-  "ma13_state": "中性",
-  "tech": "四維黑馬 3/4；13MA 中性",
-  "chips": {
-   "inst_5d": 1535,
-   "trust_5d": -86854,
-   "data_date": "2026-11-30",
-   "margin_5d": -753,
-   "foreign_5d": 88389,
-   "inst_5d_pct": 0.5,
-   "trust_streak": -7,
-   "foreign_streak": 7
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "flat",
-   "consensus": {
-    "date": "2026-11-30",
-    "target": 127.1,
-    "direction": "flat",
-    "change_pct": null
-   }
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 5,
-   "titles": [
-    {
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JSzVJaHRpeEI3blo3UFdMSFhodzdKU2pmcXJqUk1PZXJyNjFtT1QtNXNDN085ekFEdjBBdTlTd1RpMDdhaWIzaTZSUk9NQW9tQ3pUYVdZRW1vZw?oc=5",
-     "title": "國泰前10月調整後EPS 16.5元 李長庚：股利不讓投資人失望"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aRlNoMWlmTkw4Q3FhUDZmQ0lHY1ZXRjNiTVFaeE52dU10ZTVJYy1fWUhpZEFUelljdXEtbTROQ1BtVE0xYmg5ZkZ4SmN4dzlmd1F6VHhHcWt0UQ?oc=5",
-     "title": "外資今年提款近3.5兆！ 上週倒貨2818億「3金融」遭砍逾40萬張"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XVFdQbDVSeUNyUV8xYlB1SnQxeHYzck1WV1FxZVRZZ2R2OXBlNFhhUkFPQ1lkc0JFeElZQy0xY2FaU3RxdU5ISm1Idi03UXlydWNELVlR?oc=5",
-     "title": "155萬股民注意！ 00919配息出爐 連4季創新高"
-    }
-   ],
    "in_title": 0
   },
   "ret_5d": null,
@@ -8307,51 +8179,6 @@
     "direction": "down",
     "change_pct": -4.38
    }
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-30",
-  "stock_id": "2314",
-  "name": "台揚",
-  "close": 1.78,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 3,
-  "ma13_state": "空頭",
-  "tech": "四維黑馬 3/4；13MA 空頭",
-  "chips": {
-   "inst_5d": -5,
-   "trust_5d": 0,
-   "data_date": "2026-11-27",
-   "margin_5d": 0,
-   "foreign_5d": -5,
-   "inst_5d_pct": -0.1,
-   "trust_streak": 0,
-   "foreign_streak": -2
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
   },
   "retail": {
    "hot": false,
@@ -8512,24 +8339,197 @@
  },
  {
   "date": "2026-11-30",
-  "stock_id": "8289",
-  "name": "泰藝",
-  "close": 41.1,
+  "stock_id": "2330",
+  "name": "台積電",
+  "close": 2280,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 3,
+  "ma13_state": "多頭",
+  "tech": "四維黑馬 3/4；多頭成立、站上13MA；13MA 多頭",
+  "chips": {
+   "inst_5d": -45212,
+   "trust_5d": 9039,
+   "data_date": "2026-11-30",
+   "margin_5d": -1573,
+   "foreign_5d": -54251,
+   "inst_5d_pct": -18.3,
+   "trust_streak": 6,
+   "foreign_streak": 1
+  },
+  "brokers": {
+   "ups": 2,
+   "downs": 1,
+   "items": [
+    {
+     "date": "2026-11-27",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnMWRtcGl2UjMzY3lELWh5bExBT2pGTmtITmJZNjdqc0R1ZnNPSmhhV19mdzdOS05OM3lGNV9fUmJCcXctdzBxM00zM2loQjkyalFsbkNocjh2ZTNQT3VN?oc=5",
+     "title": "台積電、川湖重返年線外資卻不同調！大摩看台積電上3字頭川湖獲利上修目標價卻反降- 日報",
+     "direction": "up"
+    }
+   ],
+   "trend": "mixed",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 1,
+   "posts_7d": 9,
+   "heat_ratio": 0.8
+  },
+  "ebc": {
+   "count": 34,
+   "titles": [
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zczNoVk55amk0YkJaTFRmcGh3aTFyVFcxV2N4d3ZocmpEdHVON0xoOEpzb2xnYTRtMG4wUlh1WU13VTdYeW1ydWRsYUtfcm9LMTczZWpR?oc=5",
+     "title": "「135萬張台積電」外資倒貨誰接走？ 專家揭密：不是公司變差"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96MFpQVE1ycEtwY1lSdUhhV1h3cGFMS3FiSjNNZk54TjFwWno2QUI3eDd3cndNTDFjcXhxNmhzaExKYkl3Qk9CNzJyYks1ZmlnVHJ1OG93?oc=5",
+     "title": "最後一把狂拉！台股收漲1811點、台積電噴百元 原因找到了"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wbWE3TGJLSEM1d3Q4U3B6bndtOXNzN0ZJRVY3UFp6dHZQTHVVSHZKQVBWVmtUZ1U1aUxnZzAzOXNtUjR4NDBRb2kwNTA5UGpUaW8zRWprbmF1Zw?oc=5",
+     "title": "選後台股收復4萬點大關！台積電領軍盤中漲45元"
+    }
+   ],
+   "in_title": 7
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-30",
+  "stock_id": "2314",
+  "name": "台揚",
+  "close": 1.78,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 3,
+  "ma13_state": "空頭",
+  "tech": "四維黑馬 3/4；13MA 空頭",
+  "chips": {
+   "inst_5d": -5,
+   "trust_5d": 0,
+   "data_date": "2026-11-27",
+   "margin_5d": 0,
+   "foreign_5d": -5,
+   "inst_5d_pct": -0.1,
+   "trust_streak": 0,
+   "foreign_streak": -2
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-30",
+  "stock_id": "2882",
+  "name": "國泰金",
+  "close": 104.5,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 3,
+  "ma13_state": "中性",
+  "tech": "四維黑馬 3/4；13MA 中性",
+  "chips": {
+   "inst_5d": 1535,
+   "trust_5d": -86854,
+   "data_date": "2026-11-30",
+   "margin_5d": -753,
+   "foreign_5d": 88389,
+   "inst_5d_pct": 0.5,
+   "trust_streak": -7,
+   "foreign_streak": 7
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "flat",
+   "consensus": {
+    "date": "2026-11-30",
+    "target": 127.1,
+    "direction": "flat",
+    "change_pct": null
+   }
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 5,
+   "titles": [
+    {
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JSzVJaHRpeEI3blo3UFdMSFhodzdKU2pmcXJqUk1PZXJyNjFtT1QtNXNDN085ekFEdjBBdTlTd1RpMDdhaWIzaTZSUk9NQW9tQ3pUYVdZRW1vZw?oc=5",
+     "title": "國泰前10月調整後EPS 16.5元 李長庚：股利不讓投資人失望"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aRlNoMWlmTkw4Q3FhUDZmQ0lHY1ZXRjNiTVFaeE52dU10ZTVJYy1fWUhpZEFUelljdXEtbTROQ1BtVE0xYmg5ZkZ4SmN4dzlmd1F6VHhHcWt0UQ?oc=5",
+     "title": "外資今年提款近3.5兆！ 上週倒貨2818億「3金融」遭砍逾40萬張"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XVFdQbDVSeUNyUV8xYlB1SnQxeHYzck1WV1FxZVRZZ2R2OXBlNFhhUkFPQ1lkc0JFeElZQy0xY2FaU3RxdU5ISm1Idi03UXlydWNELVlR?oc=5",
+     "title": "155萬股民注意！ 00919配息出爐 連4季創新高"
+    }
+   ],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-30",
+  "stock_id": "3265",
+  "name": "台星科",
+  "close": 128.5,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
   "four_score": 2,
-  "ma13_state": "多頭",
-  "tech": "多頭成立；13MA 多頭",
+  "ma13_state": "中性",
+  "tech": "站上13MA；13MA 中性",
   "chips": {
-   "inst_5d": -128,
-   "trust_5d": 0,
+   "inst_5d": -1180,
+   "trust_5d": 5,
    "data_date": "2026-11-30",
-   "margin_5d": -54,
-   "foreign_5d": -128,
-   "inst_5d_pct": -4.7,
+   "margin_5d": -23,
+   "foreign_5d": -1185,
+   "inst_5d_pct": -19.5,
    "trust_streak": 0,
-   "foreign_streak": -2
+   "foreign_streak": -5
   },
   "brokers": {
    "ups": 0,
@@ -8623,24 +8623,69 @@
  },
  {
   "date": "2026-11-30",
-  "stock_id": "3265",
-  "name": "台星科",
-  "close": 128.5,
+  "stock_id": "3416",
+  "name": "融程電",
+  "close": 137,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
   "four_score": 2,
-  "ma13_state": "中性",
-  "tech": "站上13MA；13MA 中性",
+  "ma13_state": "多頭",
+  "tech": "多頭成立、站上13MA；13MA 多頭",
   "chips": {
-   "inst_5d": -1180,
-   "trust_5d": 5,
+   "inst_5d": -83,
+   "trust_5d": 0,
    "data_date": "2026-11-30",
-   "margin_5d": -23,
-   "foreign_5d": -1185,
-   "inst_5d_pct": -19.5,
+   "margin_5d": -52,
+   "foreign_5d": -83,
+   "inst_5d_pct": -9,
    "trust_streak": 0,
-   "foreign_streak": -5
+   "foreign_streak": 3
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-30",
+  "stock_id": "3042",
+  "name": "晶技",
+  "close": 132,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 2,
+  "ma13_state": "多頭",
+  "tech": "多頭成立、站上13MA；13MA 多頭",
+  "chips": {
+   "inst_5d": -1794,
+   "trust_5d": 346,
+   "data_date": "2026-11-27",
+   "margin_5d": -174,
+   "foreign_5d": -2140,
+   "inst_5d_pct": -8.1,
+   "trust_streak": 1,
+   "foreign_streak": -4
   },
   "brokers": {
    "ups": 0,
@@ -8704,154 +8749,6 @@
   "ebc": {
    "count": 0,
    "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-30",
-  "stock_id": "3416",
-  "name": "融程電",
-  "close": 137,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 2,
-  "ma13_state": "多頭",
-  "tech": "多頭成立、站上13MA；13MA 多頭",
-  "chips": {
-   "inst_5d": -83,
-   "trust_5d": 0,
-   "data_date": "2026-11-30",
-   "margin_5d": -52,
-   "foreign_5d": -83,
-   "inst_5d_pct": -9,
-   "trust_streak": 0,
-   "foreign_streak": 3
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-30",
-  "stock_id": "3005",
-  "name": "神基",
-  "close": 101,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 2,
-  "ma13_state": "多頭",
-  "tech": "多頭成立、站上13MA；13MA 多頭",
-  "chips": {
-   "inst_5d": -1655,
-   "trust_5d": -76,
-   "data_date": "2026-11-30",
-   "margin_5d": -186,
-   "foreign_5d": -1579,
-   "inst_5d_pct": -16.9,
-   "trust_streak": -7,
-   "foreign_streak": -1
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-30",
-  "stock_id": "1303",
-  "name": "南亞",
-  "close": 259,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 2,
-  "ma13_state": "中性",
-  "tech": "站上13MA；13MA 中性",
-  "chips": {
-   "inst_5d": -3342,
-   "trust_5d": 13979,
-   "data_date": "2026-11-30",
-   "margin_5d": 954,
-   "foreign_5d": -17321,
-   "inst_5d_pct": -0.9,
-   "trust_streak": 4,
-   "foreign_streak": 1
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "flat",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 3,
-   "titles": [
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JT1ZtVGZlUlBzeFNjR09nZ09ZUEtuOWU1UnpyQnFtT2x4bFNxSlF3QmhFekpyZ0x2WWNnZnN3MVdCdlJtQVNOc1ZtN3BZMnhwT2dJbDl3?oc=5",
-     "title": "台股勁揚1800點！ 台積電漲105元 PCB、被動元件大噴出"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96MFpQVE1ycEtwY1lSdUhhV1h3cGFMS3FiSjNNZk54TjFwWno2QUI3eDd3cndNTDFjcXhxNmhzaExKYkl3Qk9CNzJyYks1ZmlnVHJ1OG93?oc=5",
-     "title": "最後一把狂拉！台股收漲1811點、台積電噴百元 原因找到了"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qQk00bFMzaDVXWHY0NjFqRkxRb19nWVBNYjZiQWVQODlBeVl1N3pqSUktZHBJaHhkQUpqUGhaekRZMkZfR2JYVF9XUnNFUGp0Z0V2YnZB?oc=5",
-     "title": "台股反彈暴漲！ 他「持股全漲停」笑不出來 網一看秒懂"
-    }
-   ],
    "in_title": 0
   },
   "ret_5d": null,
@@ -8935,9 +8832,9 @@
  },
  {
   "date": "2026-11-30",
-  "stock_id": "2421",
-  "name": "建準",
-  "close": 125,
+  "stock_id": "3005",
+  "name": "神基",
+  "close": 101,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
@@ -8945,14 +8842,14 @@
   "ma13_state": "多頭",
   "tech": "多頭成立、站上13MA；13MA 多頭",
   "chips": {
-   "inst_5d": -317,
-   "trust_5d": -7,
+   "inst_5d": -1655,
+   "trust_5d": -76,
    "data_date": "2026-11-30",
-   "margin_5d": -147,
-   "foreign_5d": -310,
-   "inst_5d_pct": -6.1,
-   "trust_streak": 1,
-   "foreign_streak": -4
+   "margin_5d": -186,
+   "foreign_5d": -1579,
+   "inst_5d_pct": -16.9,
+   "trust_streak": -7,
+   "foreign_streak": -1
   },
   "brokers": {
    "ups": 0,
@@ -9025,30 +8922,30 @@
  },
  {
   "date": "2026-11-30",
-  "stock_id": "3042",
-  "name": "晶技",
-  "close": 132,
+  "stock_id": "1303",
+  "name": "南亞",
+  "close": 259,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
   "four_score": 2,
-  "ma13_state": "多頭",
-  "tech": "多頭成立、站上13MA；13MA 多頭",
+  "ma13_state": "中性",
+  "tech": "站上13MA；13MA 中性",
   "chips": {
-   "inst_5d": -1794,
-   "trust_5d": 346,
-   "data_date": "2026-11-27",
-   "margin_5d": -174,
-   "foreign_5d": -2140,
-   "inst_5d_pct": -8.1,
-   "trust_streak": 1,
-   "foreign_streak": -4
+   "inst_5d": -3342,
+   "trust_5d": 13979,
+   "data_date": "2026-11-30",
+   "margin_5d": 954,
+   "foreign_5d": -17321,
+   "inst_5d_pct": -0.9,
+   "trust_streak": 4,
+   "foreign_streak": 1
   },
   "brokers": {
    "ups": 0,
    "downs": 0,
    "items": [],
-   "trend": "none",
+   "trend": "flat",
    "consensus": null
   },
   "retail": {
@@ -9059,8 +8956,21 @@
    "heat_ratio": 0
   },
   "ebc": {
-   "count": 0,
-   "titles": [],
+   "count": 3,
+   "titles": [
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JT1ZtVGZlUlBzeFNjR09nZ09ZUEtuOWU1UnpyQnFtT2x4bFNxSlF3QmhFekpyZ0x2WWNnZnN3MVdCdlJtQVNOc1ZtN3BZMnhwT2dJbDl3?oc=5",
+     "title": "台股勁揚1800點！ 台積電漲105元 PCB、被動元件大噴出"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96MFpQVE1ycEtwY1lSdUhhV1h3cGFMS3FiSjNNZk54TjFwWno2QUI3eDd3cndNTDFjcXhxNmhzaExKYkl3Qk9CNzJyYks1ZmlnVHJ1OG93?oc=5",
+     "title": "最後一把狂拉！台股收漲1811點、台積電噴百元 原因找到了"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qQk00bFMzaDVXWHY0NjFqRkxRb19nWVBNYjZiQWVQODlBeVl1N3pqSUktZHBJaHhkQUpqUGhaekRZMkZfR2JYVF9XUnNFUGp0Z0V2YnZB?oc=5",
+     "title": "台股反彈暴漲！ 他「持股全漲停」笑不出來 網一看秒懂"
+    }
+   ],
    "in_title": 0
   },
   "ret_5d": null,
@@ -9250,30 +9160,30 @@
  },
  {
   "date": "2026-11-30",
-  "stock_id": "1301",
-  "name": "台塑",
-  "close": 62.5,
+  "stock_id": "8289",
+  "name": "泰藝",
+  "close": 41.1,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
-  "four_score": 1,
-  "ma13_state": "中性",
-  "tech": "站上13MA；13MA 中性",
+  "four_score": 2,
+  "ma13_state": "多頭",
+  "tech": "多頭成立；13MA 多頭",
   "chips": {
-   "inst_5d": -7710,
-   "trust_5d": -3002,
+   "inst_5d": -128,
+   "trust_5d": 0,
    "data_date": "2026-11-30",
-   "margin_5d": 405,
-   "foreign_5d": -4708,
-   "inst_5d_pct": -6,
-   "trust_streak": -1,
-   "foreign_streak": 4
+   "margin_5d": -54,
+   "foreign_5d": -128,
+   "inst_5d_pct": -4.7,
+   "trust_streak": 0,
+   "foreign_streak": -2
   },
   "brokers": {
    "ups": 0,
    "downs": 0,
    "items": [],
-   "trend": "flat",
+   "trend": "none",
    "consensus": null
   },
   "retail": {
@@ -9284,21 +9194,98 @@
    "heat_ratio": 0
   },
   "ebc": {
-   "count": 4,
-   "titles": [
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JT1ZtVGZlUlBzeFNjR09nZ09ZUEtuOWU1UnpyQnFtT2x4bFNxSlF3QmhFekpyZ0x2WWNnZnN3MVdCdlJtQVNOc1ZtN3BZMnhwT2dJbDl3?oc=5",
-     "title": "台股勁揚1800點！ 台積電漲105元 PCB、被動元件大噴出"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96MFpQVE1ycEtwY1lSdUhhV1h3cGFMS3FiSjNNZk54TjFwWno2QUI3eDd3cndNTDFjcXhxNmhzaExKYkl3Qk9CNzJyYks1ZmlnVHJ1OG93?oc=5",
-     "title": "最後一把狂拉！台股收漲1811點、台積電噴百元 原因找到了"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zS2tBZnBmODJYMGFqcEF3aTU5bXJRbldPNzBYbFZFQjdPXzNsNXNpcjhLeVJwdkUwa0dxOWJ1SHRtSFpQa0wwb1Q1OFhBVV9yLVR0YkdIaG45QQ?oc=5",
-     "title": "檢討處置股制度！ 金管會出手了「最快年底公布」"
-    }
-   ],
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-30",
+  "stock_id": "2421",
+  "name": "建準",
+  "close": 125,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 2,
+  "ma13_state": "多頭",
+  "tech": "多頭成立、站上13MA；13MA 多頭",
+  "chips": {
+   "inst_5d": -317,
+   "trust_5d": -7,
+   "data_date": "2026-11-30",
+   "margin_5d": -147,
+   "foreign_5d": -310,
+   "inst_5d_pct": -6.1,
+   "trust_streak": 1,
+   "foreign_streak": -4
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-30",
+  "stock_id": "4968",
+  "name": "立積",
+  "close": 73,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 1,
+  "ma13_state": "中性",
+  "tech": "站上13MA；13MA 中性",
+  "chips": {
+   "inst_5d": -128,
+   "trust_5d": 0,
+   "data_date": "2026-11-27",
+   "margin_5d": -145,
+   "foreign_5d": -128,
+   "inst_5d_pct": -7,
+   "trust_streak": 0,
+   "foreign_streak": -3
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
    "in_title": 0
   },
   "ret_5d": null,
@@ -9366,91 +9353,9 @@
  },
  {
   "date": "2026-11-30",
-  "stock_id": "6515",
-  "name": "穎崴",
-  "close": 3615,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 1,
-  "ma13_state": "多頭",
-  "tech": "多頭成立、站上13MA；13MA 多頭",
-  "chips": {
-   "inst_5d": -48,
-   "trust_5d": 482,
-   "data_date": "2026-11-30",
-   "margin_5d": -23,
-   "foreign_5d": -530,
-   "inst_5d_pct": -1.8,
-   "trust_streak": 4,
-   "foreign_streak": -5
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [
-    {
-     "date": "2026-11-17",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zSWNFbTJHS1ZScU9XR2UtNUw4V1JFRjhEUDlOWWlCTXZWZ21ucnFnSkFfVnoycUxsVFhMb29QQTRXYUtvU3hwd24wRGRvbkkxNHNsbFN6bjBpNnQwSmw1c05MbFN5WFFwUXkzUjhOUGZVcENfcXc?oc=5",
-     "title": "Factset 最新調查：穎崴(6515-TW)EPS預估下修至90.14元，預估目標價為8100元｜新聞快訊｜豐雲學堂",
-     "direction": "down"
-    },
-    {
-     "date": "2026-11-06",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LWGwwWTdWSmpqZmp6OWtsQ1FzbldDazFUSDRxejZfLVNhaVUxVHptQk9sSzFGN0xDT1htMlBoczY1WHE2aEJ4ZHFRWWh6THZEbTU3RFRueW1pX3poLTVuOU1ZT1o?oc=5",
-     "title": "鉅亨速報 - Factset 最新調查：穎崴(6515-TW)EPS預估下修至91.34元，預估目標價為8175元",
-     "direction": "down"
-    },
-    {
-     "date": "2026-11-05",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzYy1kWTV0THBMLWFkbkxyQ2lON0ZnajFDbk9WazVIaHhSQ3BwdUdUalNtX0NrdXZmbldDd2tNcmh0d0duMzNZZXp6aUhJc1VENjhFOVBwdDF1QVVuSVZKdVRLdjlxeDhUaFBsNnZmRnoxblZMdlE?oc=5",
-     "title": "Factset 最新調查：穎崴(6515-TW)目標價調降至8575元，幅度約12.05%｜新聞快訊｜豐雲學堂",
-     "direction": "down"
-    }
-   ],
-   "trend": "down",
-   "consensus": {
-    "date": "2026-11-17",
-    "target": 8100,
-    "direction": "down",
-    "change_pct": -0.9
-   }
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 5,
-   "titles": [
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GdnpFRDRmbGljWnBQMUVQTGRhTi16akszT1pJQ0VQWlFGQWVfRERDeEhReFRxSUZpZnNPMXB2eTFZR05vMm9LQmtEUGVfc285VVc1OGF3?oc=5",
-     "title": "009803上季單次年化配息率16.64% 12月配息受矚目"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5OF93c0JhcjF5X0hCaWI4ZGdseUNBZ2IyQ2FkUENycnhzZi1iQldpNi1GQndYMkRmM2NYQV9xU2VaOFJJemdUVUJ3WHJ5SkV6SVd3ZVpB?oc=5",
-     "title": "個股：技嘉陷AI輸中疑雲重創股價，今緊急記者會稱流程合法合規，亦是受害者"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yU01QTTlZWUgtb3RUeWt2MUFPblFQN05MdHVmN0N5ZmE2enNaQ1dOMWFqY1hjejFENGd0Qnp5VlFiMm1iRU15NU9qNlRwS3YySjhfdkln?oc=5",
-     "title": "個股：第一金(2892)前三季獲利年增26.9%，EPS 1.82元創高，早盤股價漲逾4%"
-    }
-   ],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-30",
-  "stock_id": "6672",
-  "name": "騰輝-KY",
-  "close": 424,
+  "stock_id": "1301",
+  "name": "台塑",
+  "close": 62.5,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
@@ -9458,20 +9363,20 @@
   "ma13_state": "中性",
   "tech": "站上13MA；13MA 中性",
   "chips": {
-   "inst_5d": 188,
-   "trust_5d": 2,
+   "inst_5d": -7710,
+   "trust_5d": -3002,
    "data_date": "2026-11-30",
-   "margin_5d": 17,
-   "foreign_5d": 186,
-   "inst_5d_pct": 0.6,
-   "trust_streak": 0,
-   "foreign_streak": 1
+   "margin_5d": 405,
+   "foreign_5d": -4708,
+   "inst_5d_pct": -6,
+   "trust_streak": -1,
+   "foreign_streak": 4
   },
   "brokers": {
    "ups": 0,
    "downs": 0,
    "items": [],
-   "trend": "none",
+   "trend": "flat",
    "consensus": null
   },
   "retail": {
@@ -9482,58 +9387,21 @@
    "heat_ratio": 0
   },
   "ebc": {
-   "count": 1,
+   "count": 4,
    "titles": [
     {
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kRV9xUzBzeDI0QnN2QzI2N3pSWWhPQldMWnJTNkk2VmpCZXhtU055WDZBLUZYNEE2N3dnYWt1VnY1S3ZGU3ZHQkpKOXZlSzBNT09hWQ?oc=5",
-     "title": "股市要聞：MSCI台股權重三升，今收盤後生效"
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JT1ZtVGZlUlBzeFNjR09nZ09ZUEtuOWU1UnpyQnFtT2x4bFNxSlF3QmhFekpyZ0x2WWNnZnN3MVdCdlJtQVNOc1ZtN3BZMnhwT2dJbDl3?oc=5",
+     "title": "台股勁揚1800點！ 台積電漲105元 PCB、被動元件大噴出"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96MFpQVE1ycEtwY1lSdUhhV1h3cGFMS3FiSjNNZk54TjFwWno2QUI3eDd3cndNTDFjcXhxNmhzaExKYkl3Qk9CNzJyYks1ZmlnVHJ1OG93?oc=5",
+     "title": "最後一把狂拉！台股收漲1811點、台積電噴百元 原因找到了"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zS2tBZnBmODJYMGFqcEF3aTU5bXJRbldPNzBYbFZFQjdPXzNsNXNpcjhLeVJwdkUwa0dxOWJ1SHRtSFpQa0wwb1Q1OFhBVV9yLVR0YkdIaG45QQ?oc=5",
+     "title": "檢討處置股制度！ 金管會出手了「最快年底公布」"
     }
    ],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-30",
-  "stock_id": "6781",
-  "name": "AES-KY",
-  "close": 691,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 1,
-  "ma13_state": "多頭",
-  "tech": "多頭成立、站上13MA；13MA 多頭",
-  "chips": {
-   "inst_5d": 416,
-   "trust_5d": 0,
-   "data_date": "2026-11-30",
-   "margin_5d": -34,
-   "foreign_5d": 416,
-   "inst_5d_pct": 20.2,
-   "trust_streak": 0,
-   "foreign_streak": 1
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
    "in_title": 0
   },
   "ret_5d": null,
@@ -10094,51 +9962,6 @@
  },
  {
   "date": "2026-11-30",
-  "stock_id": "4968",
-  "name": "立積",
-  "close": 73,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 1,
-  "ma13_state": "中性",
-  "tech": "站上13MA；13MA 中性",
-  "chips": {
-   "inst_5d": -128,
-   "trust_5d": 0,
-   "data_date": "2026-11-27",
-   "margin_5d": -145,
-   "foreign_5d": -128,
-   "inst_5d_pct": -7,
-   "trust_streak": 0,
-   "foreign_streak": -3
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-30",
   "stock_id": "6274",
   "name": "台燿",
   "close": 800,
@@ -10201,35 +10024,54 @@
  },
  {
   "date": "2026-11-30",
-  "stock_id": "2360",
-  "name": "致茂",
-  "close": 1175,
+  "stock_id": "6515",
+  "name": "穎崴",
+  "close": 3615,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
-  "four_score": 0,
+  "four_score": 1,
   "ma13_state": "多頭",
   "tech": "多頭成立、站上13MA；13MA 多頭",
   "chips": {
-   "inst_5d": -521,
-   "trust_5d": -29,
+   "inst_5d": -48,
+   "trust_5d": 482,
    "data_date": "2026-11-30",
-   "margin_5d": 63,
-   "foreign_5d": -492,
-   "inst_5d_pct": -2.6,
-   "trust_streak": 1,
-   "foreign_streak": -1
+   "margin_5d": -23,
+   "foreign_5d": -530,
+   "inst_5d_pct": -1.8,
+   "trust_streak": 4,
+   "foreign_streak": -5
   },
   "brokers": {
    "ups": 0,
    "downs": 0,
-   "items": [],
-   "trend": "flat",
+   "items": [
+    {
+     "date": "2026-11-17",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zSWNFbTJHS1ZScU9XR2UtNUw4V1JFRjhEUDlOWWlCTXZWZ21ucnFnSkFfVnoycUxsVFhMb29QQTRXYUtvU3hwd24wRGRvbkkxNHNsbFN6bjBpNnQwSmw1c05MbFN5WFFwUXkzUjhOUGZVcENfcXc?oc=5",
+     "title": "Factset 最新調查：穎崴(6515-TW)EPS預估下修至90.14元，預估目標價為8100元｜新聞快訊｜豐雲學堂",
+     "direction": "down"
+    },
+    {
+     "date": "2026-11-06",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LWGwwWTdWSmpqZmp6OWtsQ1FzbldDazFUSDRxejZfLVNhaVUxVHptQk9sSzFGN0xDT1htMlBoczY1WHE2aEJ4ZHFRWWh6THZEbTU3RFRueW1pX3poLTVuOU1ZT1o?oc=5",
+     "title": "鉅亨速報 - Factset 最新調查：穎崴(6515-TW)EPS預估下修至91.34元，預估目標價為8175元",
+     "direction": "down"
+    },
+    {
+     "date": "2026-11-05",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzYy1kWTV0THBMLWFkbkxyQ2lON0ZnajFDbk9WazVIaHhSQ3BwdUdUalNtX0NrdXZmbldDd2tNcmh0d0duMzNZZXp6aUhJc1VENjhFOVBwdDF1QVVuSVZKdVRLdjlxeDhUaFBsNnZmRnoxblZMdlE?oc=5",
+     "title": "Factset 最新調查：穎崴(6515-TW)目標價調降至8575元，幅度約12.05%｜新聞快訊｜豐雲學堂",
+     "direction": "down"
+    }
+   ],
+   "trend": "down",
    "consensus": {
-    "date": "2026-11-24",
-    "target": 2725,
-    "direction": "flat",
-    "change_pct": null
+    "date": "2026-11-17",
+    "target": 8100,
+    "direction": "down",
+    "change_pct": -0.9
    }
   },
   "retail": {
@@ -10240,8 +10082,21 @@
    "heat_ratio": 0
   },
   "ebc": {
-   "count": 0,
-   "titles": [],
+   "count": 5,
+   "titles": [
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GdnpFRDRmbGljWnBQMUVQTGRhTi16akszT1pJQ0VQWlFGQWVfRERDeEhReFRxSUZpZnNPMXB2eTFZR05vMm9LQmtEUGVfc285VVc1OGF3?oc=5",
+     "title": "009803上季單次年化配息率16.64% 12月配息受矚目"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5OF93c0JhcjF5X0hCaWI4ZGdseUNBZ2IyQ2FkUENycnhzZi1iQldpNi1GQndYMkRmM2NYQV9xU2VaOFJJemdUVUJ3WHJ5SkV6SVd3ZVpB?oc=5",
+     "title": "個股：技嘉陷AI輸中疑雲重創股價，今緊急記者會稱流程合法合規，亦是受害者"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yU01QTTlZWUgtb3RUeWt2MUFPblFQN05MdHVmN0N5ZmE2enNaQ1dOMWFqY1hjejFENGd0Qnp5VlFiMm1iRU15NU9qNlRwS3YySjhfdkln?oc=5",
+     "title": "個股：第一金(2892)前三季獲利年增26.9%，EPS 1.82元創高，早盤股價漲逾4%"
+    }
+   ],
    "in_title": 0
   },
   "ret_5d": null,
@@ -10251,24 +10106,74 @@
  },
  {
   "date": "2026-11-30",
-  "stock_id": "6197",
-  "name": "佳必琪",
-  "close": 215.5,
+  "stock_id": "6672",
+  "name": "騰輝-KY",
+  "close": 424,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
-  "four_score": 0,
+  "four_score": 1,
+  "ma13_state": "中性",
+  "tech": "站上13MA；13MA 中性",
+  "chips": {
+   "inst_5d": 188,
+   "trust_5d": 2,
+   "data_date": "2026-11-30",
+   "margin_5d": 17,
+   "foreign_5d": 186,
+   "inst_5d_pct": 0.6,
+   "trust_streak": 0,
+   "foreign_streak": 1
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 1,
+   "titles": [
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kRV9xUzBzeDI0QnN2QzI2N3pSWWhPQldMWnJTNkk2VmpCZXhtU055WDZBLUZYNEE2N3dnYWt1VnY1S3ZGU3ZHQkpKOXZlSzBNT09hWQ?oc=5",
+     "title": "股市要聞：MSCI台股權重三升，今收盤後生效"
+    }
+   ],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-30",
+  "stock_id": "6781",
+  "name": "AES-KY",
+  "close": 691,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 1,
   "ma13_state": "多頭",
   "tech": "多頭成立、站上13MA；13MA 多頭",
   "chips": {
-   "inst_5d": -268,
-   "trust_5d": 4,
+   "inst_5d": 416,
+   "trust_5d": 0,
    "data_date": "2026-11-30",
-   "margin_5d": -79,
-   "foreign_5d": -272,
-   "inst_5d_pct": -6.2,
+   "margin_5d": -34,
+   "foreign_5d": 416,
+   "inst_5d_pct": 20.2,
    "trust_streak": 0,
-   "foreign_streak": -2
+   "foreign_streak": 1
   },
   "brokers": {
    "ups": 0,
@@ -10340,6 +10245,146 @@
   "mkt_ret_20d": null
  },
  {
+  "date": "2026-11-30",
+  "stock_id": "6197",
+  "name": "佳必琪",
+  "close": 215.5,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 0,
+  "ma13_state": "多頭",
+  "tech": "多頭成立、站上13MA；13MA 多頭",
+  "chips": {
+   "inst_5d": -268,
+   "trust_5d": 4,
+   "data_date": "2026-11-30",
+   "margin_5d": -79,
+   "foreign_5d": -272,
+   "inst_5d_pct": -6.2,
+   "trust_streak": 0,
+   "foreign_streak": -2
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-30",
+  "stock_id": "2360",
+  "name": "致茂",
+  "close": 1175,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 0,
+  "ma13_state": "多頭",
+  "tech": "多頭成立、站上13MA；13MA 多頭",
+  "chips": {
+   "inst_5d": -521,
+   "trust_5d": -29,
+   "data_date": "2026-11-30",
+   "margin_5d": 63,
+   "foreign_5d": -492,
+   "inst_5d_pct": -2.6,
+   "trust_streak": 1,
+   "foreign_streak": -1
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "flat",
+   "consensus": {
+    "date": "2026-11-24",
+    "target": 2725,
+    "direction": "flat",
+    "change_pct": null
+   }
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-27",
+  "stock_id": "3221",
+  "name": "台嘉碩",
+  "close": 36,
+  "signal": "🟠 黑馬但法人倒貨：四維黑馬 3/4，法人連賣",
+  "level": 2,
+  "bias": "bear",
+  "four_score": 3,
+  "ma13_state": "多頭",
+  "tech": "四維黑馬 3/4；多頭成立、站上13MA；13MA 多頭",
+  "chips": {
+   "inst_5d": -343,
+   "trust_5d": 0,
+   "data_date": "2026-11-27",
+   "margin_5d": -251,
+   "foreign_5d": -343,
+   "inst_5d_pct": -5.5,
+   "trust_streak": 0,
+   "foreign_streak": -3
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": 12.36,
+  "mkt_ret_5d": 4.21,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
   "date": "2026-11-27",
   "stock_id": "2330",
   "name": "台積電",
@@ -10399,53 +10444,8 @@
    ],
    "in_title": 11
   },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-27",
-  "stock_id": "3221",
-  "name": "台嘉碩",
-  "close": 36,
-  "signal": "🟠 黑馬但法人倒貨：四維黑馬 3/4，法人連賣",
-  "level": 2,
-  "bias": "bear",
-  "four_score": 3,
-  "ma13_state": "多頭",
-  "tech": "四維黑馬 3/4；多頭成立、站上13MA；13MA 多頭",
-  "chips": {
-   "inst_5d": -343,
-   "trust_5d": 0,
-   "data_date": "2026-11-27",
-   "margin_5d": -251,
-   "foreign_5d": -343,
-   "inst_5d_pct": -5.5,
-   "trust_streak": 0,
-   "foreign_streak": -3
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
+  "ret_5d": 3.67,
+  "mkt_ret_5d": 4.21,
   "ret_20d": null,
   "mkt_ret_20d": null
  },
@@ -10489,37 +10489,37 @@
    "titles": [],
    "in_title": 0
   },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
+  "ret_5d": 9.48,
+  "mkt_ret_5d": 4.21,
   "ret_20d": null,
   "mkt_ret_20d": null
  },
  {
   "date": "2026-11-27",
-  "stock_id": "2313",
-  "name": "華通",
-  "close": 184.5,
+  "stock_id": "2355",
+  "name": "敬鵬",
+  "close": 59.2,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
   "four_score": 4,
-  "ma13_state": "中性",
-  "tech": "四維黑馬 4/4；站上13MA；13MA 中性",
+  "ma13_state": "多頭",
+  "tech": "四維黑馬 4/4；多頭成立；13MA 多頭",
   "chips": {
-   "inst_5d": 8398,
-   "trust_5d": -5236,
+   "inst_5d": -12386,
+   "trust_5d": 0,
    "data_date": "2026-11-27",
-   "margin_5d": -3691,
-   "foreign_5d": 13634,
-   "inst_5d_pct": 5.7,
-   "trust_streak": 1,
-   "foreign_streak": 2
+   "margin_5d": 1556,
+   "foreign_5d": -12386,
+   "inst_5d_pct": -7.1,
+   "trust_streak": 0,
+   "foreign_streak": -1
   },
   "brokers": {
    "ups": 0,
    "downs": 0,
    "items": [],
-   "trend": "flat",
+   "trend": "none",
    "consensus": null
   },
   "retail": {
@@ -10530,22 +10530,14 @@
    "heat_ratio": 0
   },
   "ebc": {
-   "count": 11,
+   "count": 1,
    "titles": [
     {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYa05QdVV4TlZpUWotanVwNUpRem1seUlrdGl3Z3lRRWpjX25HM2FFeFVPYUVrWUt6R0tIX1JIMmpKdGtTNGt5OXNoUUxLaVlzRWEwWXln?oc=5",
-     "title": "焦點股：SpaceX百萬顆衛星計畫加持，華通(2313)跳空開高，盤中攻漲停"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZeHZiWG8yTlcycXFOcmZUQzQzVm1UejRZZWZHc2prdnhUdnhOa1JZd1BVLXhRRU1IU3FqS0pBNUhhS3J3R2JIeWo2QjRaVnBOT3B0cDVBX2kydw?oc=5",
-     "title": "SpaceX獲准擴大部署星系 台廠低軌衛星開轟趴 華通、穩懋攻漲停"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01dTJaekxXV21tbE4teDY0T0lFeUk2cTBNY0MzRDBkdE95cDZvVXlpLXJsbE4tX24xS2wzTi1pbVlYak1ZQklhREhDRXJIWkkwd1hHbURR?oc=5",
-     "title": "打回原形？台股再挫3400點 聯發科、聯電摔跌停"
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1Tjh2NXU2b2hLMFpfaWdmVHo1SXFrZS1wcU1rZVlwMEROUmYxbWFqTm44VFlzZjNNWUhFdnc1a2hfRzJLallVcFFqaXJmcWk0cmpWUld3?oc=5",
+     "title": "台積電尾盤被偷襲！台股收漲956點 被動元件、PCB大噴漲"
     }
    ],
-   "in_title": 2
+   "in_title": 0
   },
   "ret_5d": null,
   "mkt_ret_5d": null,
@@ -10599,6 +10591,51 @@
      "title": "馬斯克、貝佐斯太空大戰開打！ 低軌衛星商機爆發 15家概念股一次看"
     }
    ],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-27",
+  "stock_id": "8289",
+  "name": "泰藝",
+  "close": 37.4,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 4,
+  "ma13_state": "中性",
+  "tech": "四維黑馬 4/4；站上13MA；13MA 中性",
+  "chips": {
+   "inst_5d": 73,
+   "trust_5d": 0,
+   "data_date": "2026-11-27",
+   "margin_5d": -188,
+   "foreign_5d": 73,
+   "inst_5d_pct": 3.8,
+   "trust_streak": 0,
+   "foreign_streak": -1
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
    "in_title": 0
   },
   "ret_5d": null,
@@ -10666,59 +10703,9 @@
  },
  {
   "date": "2026-11-27",
-  "stock_id": "2355",
-  "name": "敬鵬",
-  "close": 59.2,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 4,
-  "ma13_state": "多頭",
-  "tech": "四維黑馬 4/4；多頭成立；13MA 多頭",
-  "chips": {
-   "inst_5d": -12386,
-   "trust_5d": 0,
-   "data_date": "2026-11-27",
-   "margin_5d": 1556,
-   "foreign_5d": -12386,
-   "inst_5d_pct": -7.1,
-   "trust_streak": 0,
-   "foreign_streak": -1
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 1,
-   "titles": [
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1Tjh2NXU2b2hLMFpfaWdmVHo1SXFrZS1wcU1rZVlwMEROUmYxbWFqTm44VFlzZjNNWUhFdnc1a2hfRzJLallVcFFqaXJmcWk0cmpWUld3?oc=5",
-     "title": "台積電尾盤被偷襲！台股收漲956點 被動元件、PCB大噴漲"
-    }
-   ],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-27",
-  "stock_id": "8289",
-  "name": "泰藝",
-  "close": 37.4,
+  "stock_id": "2313",
+  "name": "華通",
+  "close": 184.5,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
@@ -10726,20 +10713,20 @@
   "ma13_state": "中性",
   "tech": "四維黑馬 4/4；站上13MA；13MA 中性",
   "chips": {
-   "inst_5d": 73,
-   "trust_5d": 0,
+   "inst_5d": 8398,
+   "trust_5d": -5236,
    "data_date": "2026-11-27",
-   "margin_5d": -188,
-   "foreign_5d": 73,
-   "inst_5d_pct": 3.8,
-   "trust_streak": 0,
-   "foreign_streak": -1
+   "margin_5d": -3691,
+   "foreign_5d": 13634,
+   "inst_5d_pct": 5.7,
+   "trust_streak": 1,
+   "foreign_streak": 2
   },
   "brokers": {
    "ups": 0,
    "downs": 0,
    "items": [],
-   "trend": "none",
+   "trend": "flat",
    "consensus": null
   },
   "retail": {
@@ -10750,9 +10737,22 @@
    "heat_ratio": 0
   },
   "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
+   "count": 11,
+   "titles": [
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYa05QdVV4TlZpUWotanVwNUpRem1seUlrdGl3Z3lRRWpjX25HM2FFeFVPYUVrWUt6R0tIX1JIMmpKdGtTNGt5OXNoUUxLaVlzRWEwWXln?oc=5",
+     "title": "焦點股：SpaceX百萬顆衛星計畫加持，華通(2313)跳空開高，盤中攻漲停"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZeHZiWG8yTlcycXFOcmZUQzQzVm1UejRZZWZHc2prdnhUdnhOa1JZd1BVLXhRRU1IU3FqS0pBNUhhS3J3R2JIeWo2QjRaVnBOT3B0cDVBX2kydw?oc=5",
+     "title": "SpaceX獲准擴大部署星系 台廠低軌衛星開轟趴 華通、穩懋攻漲停"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01dTJaekxXV21tbE4teDY0T0lFeUk2cTBNY0MzRDBkdE95cDZvVXlpLXJsbE4tX24xS2wzTi1pbVlYak1ZQklhREhDRXJIWkkwd1hHbURR?oc=5",
+     "title": "打回原形？台股再挫3400點 聯發科、聯電摔跌停"
+    }
+   ],
+   "in_title": 2
   },
   "ret_5d": null,
   "mkt_ret_5d": null,
@@ -10885,55 +10885,31 @@
  },
  {
   "date": "2026-11-27",
-  "stock_id": "3661",
-  "name": "世芯-KY",
-  "close": 3595,
+  "stock_id": "2645",
+  "name": "長榮航太",
+  "close": 159.5,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
   "four_score": 2,
-  "ma13_state": "中性",
-  "tech": "跌破13MA；13MA 中性",
+  "ma13_state": "多頭",
+  "tech": "多頭成立；13MA 多頭",
   "chips": {
-   "inst_5d": -234,
-   "trust_5d": 811,
+   "inst_5d": -533,
+   "trust_5d": -12,
    "data_date": "2026-11-27",
-   "margin_5d": -124,
-   "foreign_5d": -1045,
-   "inst_5d_pct": -1.5,
-   "trust_streak": -1,
-   "foreign_streak": -4
+   "margin_5d": -369,
+   "foreign_5d": -521,
+   "inst_5d_pct": -9.6,
+   "trust_streak": 0,
+   "foreign_streak": -3
   },
   "brokers": {
-   "ups": 1,
-   "downs": 1,
-   "items": [
-    {
-     "date": "2026-11-23",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiY0xreHYxQ3QxN1lQNFItWXQ2YXVyWXJqUEsyZU84RmVheXY0SFBhUnlDQTJBdjVMMW9aMldWNE9QbElrT2o0TEdvOGc3THdkQWZ1QWU5WkxHOHdfa2tCZl83b0lzQQ?oc=5",
-     "title": "鉅亨速報- Factset 最新調查：世芯-KY(3661-TW)EPS預估下修至122.91元，預估目標價為5630元",
-     "direction": "down"
-    },
-    {
-     "date": "2026-11-13",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWcWVQb0RPWmxtd0ZGQ3RWY3NZQ0FZQXdrbFZFc1F3cnd0cmZJV2xMZmtZdzl4a2JMNU9yR2xNZGphV0hudUxZaVdpaGpUd3g2RjFiVlk1ekpXbXhFdU5KQ1FzV2E?oc=5",
-     "title": "鉅亨速報- Factset 最新調查：世芯-KY(3661-TW)EPS預估下修至126.7元，預估目標價為5888元",
-     "direction": "down"
-    },
-    {
-     "date": "2026-11-10",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40bF9ENkxiUEN0WUdkNTN6dHdaazFpWHVlc3pVR2w3VzdoZ1JLNkZDUTBwVUlwUGRZV0lWTTZOY1U5d0F6Sm0tdG4zVnpoQkVRNHRZcTNpNld0QdIBX0FVX3lxTE55NE5xSUVBMGJWYnZlM0htZ0NLQ2NvMW5nUFBYVUpLQUcxcmFhNWhweUVGUnhURWxnUmJnUnNBQW9PQ1E1dkVjQ1Azc0laeHRUNEpGWWhiX2QwaXcyMTFn?oc=5",
-     "title": "世芯目標價 花旗降至6,000、維持買進評等",
-     "direction": "down"
-    }
-   ],
-   "trend": "down",
-   "consensus": {
-    "date": "2026-11-23",
-    "target": 5630,
-    "direction": "down",
-    "change_pct": -4.4
-   }
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
   },
   "retail": {
    "hot": false,
@@ -11021,6 +10997,75 @@
      "title": "輝達親兒子違約率飆升！ 郭哲榮喊「華爾街在洗盤」：賣了就輸了"
     }
    ],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-27",
+  "stock_id": "3661",
+  "name": "世芯-KY",
+  "close": 3595,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 2,
+  "ma13_state": "中性",
+  "tech": "跌破13MA；13MA 中性",
+  "chips": {
+   "inst_5d": -234,
+   "trust_5d": 811,
+   "data_date": "2026-11-27",
+   "margin_5d": -124,
+   "foreign_5d": -1045,
+   "inst_5d_pct": -1.5,
+   "trust_streak": -1,
+   "foreign_streak": -4
+  },
+  "brokers": {
+   "ups": 1,
+   "downs": 1,
+   "items": [
+    {
+     "date": "2026-11-23",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiY0xreHYxQ3QxN1lQNFItWXQ2YXVyWXJqUEsyZU84RmVheXY0SFBhUnlDQTJBdjVMMW9aMldWNE9QbElrT2o0TEdvOGc3THdkQWZ1QWU5WkxHOHdfa2tCZl83b0lzQQ?oc=5",
+     "title": "鉅亨速報- Factset 最新調查：世芯-KY(3661-TW)EPS預估下修至122.91元，預估目標價為5630元",
+     "direction": "down"
+    },
+    {
+     "date": "2026-11-13",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWcWVQb0RPWmxtd0ZGQ3RWY3NZQ0FZQXdrbFZFc1F3cnd0cmZJV2xMZmtZdzl4a2JMNU9yR2xNZGphV0hudUxZaVdpaGpUd3g2RjFiVlk1ekpXbXhFdU5KQ1FzV2E?oc=5",
+     "title": "鉅亨速報- Factset 最新調查：世芯-KY(3661-TW)EPS預估下修至126.7元，預估目標價為5888元",
+     "direction": "down"
+    },
+    {
+     "date": "2026-11-10",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40bF9ENkxiUEN0WUdkNTN6dHdaazFpWHVlc3pVR2w3VzdoZ1JLNkZDUTBwVUlwUGRZV0lWTTZOY1U5d0F6Sm0tdG4zVnpoQkVRNHRZcTNpNld0QdIBX0FVX3lxTE55NE5xSUVBMGJWYnZlM0htZ0NLQ2NvMW5nUFBYVUpLQUcxcmFhNWhweUVGUnhURWxnUmJnUnNBQW9PQ1E1dkVjQ1Azc0laeHRUNEpGWWhiX2QwaXcyMTFn?oc=5",
+     "title": "世芯目標價 花旗降至6,000、維持買進評等",
+     "direction": "down"
+    }
+   ],
+   "trend": "down",
+   "consensus": {
+    "date": "2026-11-23",
+    "target": 5630,
+    "direction": "down",
+    "change_pct": -4.4
+   }
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
    "in_title": 0
   },
   "ret_5d": null,
@@ -11173,30 +11218,37 @@
  },
  {
   "date": "2026-11-27",
-  "stock_id": "2645",
-  "name": "長榮航太",
-  "close": 159.5,
+  "stock_id": "2383",
+  "name": "台光電",
+  "close": 3605,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
-  "four_score": 2,
+  "four_score": 1,
   "ma13_state": "多頭",
   "tech": "多頭成立；13MA 多頭",
   "chips": {
-   "inst_5d": -533,
-   "trust_5d": -12,
+   "inst_5d": -2535,
+   "trust_5d": 2487,
    "data_date": "2026-11-27",
-   "margin_5d": -369,
-   "foreign_5d": -521,
-   "inst_5d_pct": -9.6,
-   "trust_streak": 0,
-   "foreign_streak": -3
+   "margin_5d": 159,
+   "foreign_5d": -5022,
+   "inst_5d_pct": -8.2,
+   "trust_streak": 3,
+   "foreign_streak": -5
   },
   "brokers": {
    "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
+   "downs": 1,
+   "items": [
+    {
+     "date": "2026-11-26",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GTGZIeXV6d2VFaFhDX19raVRVYUVNcFVublBxRXhscU1LUncydWluMjk4NE5SV0tBTU1FZ0RRM1VXRlhOeWl4VDdTYW5jWVBiWW53cjdfM1RLemdDUEZCRXBodzhMUFNWZEE?oc=5",
+     "title": "目標價1表看》台光電、富喬、台燿、金居...8檔大點兵PCB女王強推2檔、1檔價評雙砍原因曝- 上市櫃",
+     "direction": "down"
+    }
+   ],
+   "trend": "mixed",
    "consensus": null
   },
   "retail": {
@@ -11207,8 +11259,21 @@
    "heat_ratio": 0
   },
   "ebc": {
-   "count": 0,
-   "titles": [],
+   "count": 3,
+   "titles": [
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mV1ROb3hiY0MzREJTd2M3MFFKc1RxVXM3bkpQVFpURlVxazQ3OWVRTmlUd05EeWw2cllrTkhfN0Zud3RzM1Z6SDRXRldoWk45bWRfM0F3?oc=5",
+     "title": "政院關稅拚15%不疊加！台股漲927點 大立光、國巨攻漲停"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HcG8zdGVoMW14OHR2VTFvT19IcmswT3B0Q2k2dkNmMWhMT2d4a0cyLUltSGpQUExZaGg4ZnAtZ2JUYUNNLUxtRnk1Ti05SUp1WmhsNzk4LUFaQQ?oc=5",
+     "title": "馬斯克、貝佐斯太空大戰開打！ 低軌衛星商機爆發 15家概念股一次看"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5objk0aTg4cFJTZ2RFQlE5Y2FSTno2bVlHU0hKcmR0QWtJSEsxTl9PTHN0bUFKM05Jd3dzZzR5RDlDLXdkUU54Nm9CbjVJaWRRUmwyUGtwZENzdw?oc=5",
+     "title": "82%神級毛利！ 謝金河點名6台廠：不能沒有黃仁勳"
+    }
+   ],
    "in_title": 0
   },
   "ret_5d": null,
@@ -11287,71 +11352,6 @@
     }
    ],
    "in_title": 1
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-27",
-  "stock_id": "2383",
-  "name": "台光電",
-  "close": 3605,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 1,
-  "ma13_state": "多頭",
-  "tech": "多頭成立；13MA 多頭",
-  "chips": {
-   "inst_5d": -2535,
-   "trust_5d": 2487,
-   "data_date": "2026-11-27",
-   "margin_5d": 159,
-   "foreign_5d": -5022,
-   "inst_5d_pct": -8.2,
-   "trust_streak": 3,
-   "foreign_streak": -5
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 1,
-   "items": [
-    {
-     "date": "2026-11-26",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GTGZIeXV6d2VFaFhDX19raVRVYUVNcFVublBxRXhscU1LUncydWluMjk4NE5SV0tBTU1FZ0RRM1VXRlhOeWl4VDdTYW5jWVBiWW53cjdfM1RLemdDUEZCRXBodzhMUFNWZEE?oc=5",
-     "title": "目標價1表看》台光電、富喬、台燿、金居...8檔大點兵PCB女王強推2檔、1檔價評雙砍原因曝- 上市櫃",
-     "direction": "down"
-    }
-   ],
-   "trend": "mixed",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 3,
-   "titles": [
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mV1ROb3hiY0MzREJTd2M3MFFKc1RxVXM3bkpQVFpURlVxazQ3OWVRTmlUd05EeWw2cllrTkhfN0Zud3RzM1Z6SDRXRldoWk45bWRfM0F3?oc=5",
-     "title": "政院關稅拚15%不疊加！台股漲927點 大立光、國巨攻漲停"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HcG8zdGVoMW14OHR2VTFvT19IcmswT3B0Q2k2dkNmMWhMT2d4a0cyLUltSGpQUExZaGg4ZnAtZ2JUYUNNLUxtRnk1Ti05SUp1WmhsNzk4LUFaQQ?oc=5",
-     "title": "馬斯克、貝佐斯太空大戰開打！ 低軌衛星商機爆發 15家概念股一次看"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5objk0aTg4cFJTZ2RFQlE5Y2FSTno2bVlHU0hKcmR0QWtJSEsxTl9PTHN0bUFKM05Jd3dzZzR5RDlDLXdkUU54Nm9CbjVJaWRRUmwyUGtwZENzdw?oc=5",
-     "title": "82%神級毛利！ 謝金河點名6台廠：不能沒有黃仁勳"
-    }
-   ],
-   "in_title": 0
   },
   "ret_5d": null,
   "mkt_ret_5d": null,
@@ -11494,64 +11494,6 @@
  },
  {
   "date": "2026-11-26",
-  "stock_id": "2882",
-  "name": "國泰金",
-  "close": 104.5,
-  "signal": "🟠 黑馬但法人倒貨：四維黑馬 3/4，法人連賣",
-  "level": 2,
-  "bias": "bear",
-  "four_score": 3,
-  "ma13_state": "空頭",
-  "tech": "四維黑馬 3/4；13MA 空頭",
-  "chips": {
-   "inst_5d": -6812,
-   "trust_5d": -64223,
-   "data_date": "2026-11-26",
-   "margin_5d": 165,
-   "foreign_5d": 57411,
-   "inst_5d_pct": -2.6,
-   "trust_streak": -5,
-   "foreign_streak": 5
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 1,
-   "heat_ratio": null
-  },
-  "ebc": {
-   "count": 6,
-   "titles": [
-    {
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EVWM3elcwWVNIS0M0MW0wR2FaV3Bjdm44NGdGcEhETl9iZGdkc1RMUHJYamhCSjdCZnRpemJQakZNdWladTJSUXI0SUZ6ZWZVQ25nalo2LThIZw?oc=5",
-     "title": "黃仁勳回歸！ 李長庚曝供應鏈擔憂暫解 「這件事」仍有變數"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsWFBBM1AwRk9pdWFpM1NvU291VERXS2FJc0p1TnpHOVNhOExmbDh2dXZwQ3RkZ0ppM1R1RTlzOExPVmZzMll3cTRKSHo3Ml95b0xRbjVn?oc=5",
-     "title": "台股重挫1926點！ 網見外資賣超嘆：就是在逃命很急"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NQV9BempFODJRSHlBSERjeU5EOWZUMmktZTJiR2Nqa3NEVGhRRVJYal9uelJpcUYwTUs5RkZlM3JRS0dOLVhhOXd6TW9yRkRVNERXUHUzUWpGQQ?oc=5",
-     "title": "台股狂飆956點「外資繼續砍」 網傻眼：感恩節殺心那麼重"
-    }
-   ],
-   "in_title": 0
-  },
-  "ret_5d": -3.83,
-  "mkt_ret_5d": 7.38,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-26",
   "stock_id": "6223",
   "name": "旺矽",
   "close": 4115,
@@ -11615,6 +11557,64 @@
    "in_title": 0
   },
   "ret_5d": 22.96,
+  "mkt_ret_5d": 7.38,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-26",
+  "stock_id": "2882",
+  "name": "國泰金",
+  "close": 104.5,
+  "signal": "🟠 黑馬但法人倒貨：四維黑馬 3/4，法人連賣",
+  "level": 2,
+  "bias": "bear",
+  "four_score": 3,
+  "ma13_state": "空頭",
+  "tech": "四維黑馬 3/4；13MA 空頭",
+  "chips": {
+   "inst_5d": -6812,
+   "trust_5d": -64223,
+   "data_date": "2026-11-26",
+   "margin_5d": 165,
+   "foreign_5d": 57411,
+   "inst_5d_pct": -2.6,
+   "trust_streak": -5,
+   "foreign_streak": 5
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 1,
+   "heat_ratio": null
+  },
+  "ebc": {
+   "count": 6,
+   "titles": [
+    {
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EVWM3elcwWVNIS0M0MW0wR2FaV3Bjdm44NGdGcEhETl9iZGdkc1RMUHJYamhCSjdCZnRpemJQakZNdWladTJSUXI0SUZ6ZWZVQ25nalo2LThIZw?oc=5",
+     "title": "黃仁勳回歸！ 李長庚曝供應鏈擔憂暫解 「這件事」仍有變數"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsWFBBM1AwRk9pdWFpM1NvU291VERXS2FJc0p1TnpHOVNhOExmbDh2dXZwQ3RkZ0ppM1R1RTlzOExPVmZzMll3cTRKSHo3Ml95b0xRbjVn?oc=5",
+     "title": "台股重挫1926點！ 網見外資賣超嘆：就是在逃命很急"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NQV9BempFODJRSHlBSERjeU5EOWZUMmktZTJiR2Nqa3NEVGhRRVJYal9uelJpcUYwTUs5RkZlM3JRS0dOLVhhOXd6TW9yRkRVNERXUHUzUWpGQQ?oc=5",
+     "title": "台股狂飆956點「外資繼續砍」 網傻眼：感恩節殺心那麼重"
+    }
+   ],
+   "in_title": 0
+  },
+  "ret_5d": -3.83,
   "mkt_ret_5d": 7.38,
   "ret_20d": null,
   "mkt_ret_20d": null
@@ -12032,6 +12032,70 @@
  },
  {
   "date": "2026-11-26",
+  "stock_id": "2345",
+  "name": "智邦",
+  "close": 1620,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 1,
+  "ma13_state": "多頭",
+  "tech": "多頭成立；13MA 多頭",
+  "chips": {
+   "inst_5d": -233,
+   "trust_5d": 3753,
+   "data_date": "2026-11-26",
+   "margin_5d": 246,
+   "foreign_5d": -3986,
+   "inst_5d_pct": -0.8,
+   "trust_streak": 2,
+   "foreign_streak": -8
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 3,
+   "items": [
+    {
+     "date": "2026-11-14",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wSzZxd001UUZPLWxiSENnZEZDcWdTQmltTlRaejJXTzZIcFJ4VXFYeFBjOE5aMlB5THFNTVRRVUdtMHpqeUVUTFdVYlFvWFN3WW5makQ0UGt0UdIBX0FVX3lxTE1DeTFYcVRVamMtWVJBNHJqVXZQRlRNRFM1REtuYl9VdmZkQThKc2hSdXNROFNhT0NtbXRhVGhHVFVrNVpVNl9sbnU4clBlSEo5RkhIOVpBYmtfclRQRzRJ?oc=5",
+     "title": "外資下修智邦目標價 仍看好長線基本面、維持正向評等",
+     "direction": "down"
+    },
+    {
+     "date": "2026-11-14",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTXVfWUhHRlMtci1BY3ZRRlBpTzRiZ3I5aDdrQU11VG9ERmR6UVU2YkRWUHM4NzZFSlB5WjZVRTRZVlpuc0I4eW5ydmFpNFhXaVdxbENoNG5PRUV0cjVpUXpEVERVeFVCeVltS3JlRWNaandGYnZ5NkpKR1VFbk82QU1kbmlwbU9pOXhPRko1YWU?oc=5",
+     "title": "【即時新聞】最新智邦法說會前遭三大外資下修目標價最低至2250元，但維持買進評等",
+     "direction": "down"
+    },
+    {
+     "date": "2026-11-12",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82aGJuREpqM0Y0Uzhub3ViMmlDTnlFc1NBdWs1RFB0RGxndkp5YXRaWm5zckxEb3RRdHZYZlRwTzJ1R3dtNy0zMktYa21weFROc243X2lfbjQ?oc=5",
+     "title": "2345 智邦 - 📝 智邦目標價下修潮，但外資差異化加大- 股市爆料同學會",
+     "direction": "down"
+    }
+   ],
+   "trend": "down",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-26",
   "stock_id": "2383",
   "name": "台光電",
   "close": 3660,
@@ -12132,70 +12196,6 @@
    "downs": 0,
    "items": [],
    "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-26",
-  "stock_id": "2345",
-  "name": "智邦",
-  "close": 1620,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 1,
-  "ma13_state": "多頭",
-  "tech": "多頭成立；13MA 多頭",
-  "chips": {
-   "inst_5d": -233,
-   "trust_5d": 3753,
-   "data_date": "2026-11-26",
-   "margin_5d": 246,
-   "foreign_5d": -3986,
-   "inst_5d_pct": -0.8,
-   "trust_streak": 2,
-   "foreign_streak": -8
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 3,
-   "items": [
-    {
-     "date": "2026-11-14",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wSzZxd001UUZPLWxiSENnZEZDcWdTQmltTlRaejJXTzZIcFJ4VXFYeFBjOE5aMlB5THFNTVRRVUdtMHpqeUVUTFdVYlFvWFN3WW5makQ0UGt0UdIBX0FVX3lxTE1DeTFYcVRVamMtWVJBNHJqVXZQRlRNRFM1REtuYl9VdmZkQThKc2hSdXNROFNhT0NtbXRhVGhHVFVrNVpVNl9sbnU4clBlSEo5RkhIOVpBYmtfclRQRzRJ?oc=5",
-     "title": "外資下修智邦目標價 仍看好長線基本面、維持正向評等",
-     "direction": "down"
-    },
-    {
-     "date": "2026-11-14",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTXVfWUhHRlMtci1BY3ZRRlBpTzRiZ3I5aDdrQU11VG9ERmR6UVU2YkRWUHM4NzZFSlB5WjZVRTRZVlpuc0I4eW5ydmFpNFhXaVdxbENoNG5PRUV0cjVpUXpEVERVeFVCeVltS3JlRWNaandGYnZ5NkpKR1VFbk82QU1kbmlwbU9pOXhPRko1YWU?oc=5",
-     "title": "【即時新聞】最新智邦法說會前遭三大外資下修目標價最低至2250元，但維持買進評等",
-     "direction": "down"
-    },
-    {
-     "date": "2026-11-12",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82aGJuREpqM0Y0Uzhub3ViMmlDTnlFc1NBdWs1RFB0RGxndkp5YXRaWm5zckxEb3RRdHZYZlRwTzJ1R3dtNy0zMktYa21weFROc243X2lfbjQ?oc=5",
-     "title": "2345 智邦 - 📝 智邦目標價下修潮，但外資差異化加大- 股市爆料同學會",
-     "direction": "down"
-    }
-   ],
-   "trend": "down",
    "consensus": null
   },
   "retail": {
@@ -12750,6 +12750,64 @@
  },
  {
   "date": "2026-11-25",
+  "stock_id": "2886",
+  "name": "兆豐金",
+  "close": 49.7,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 2,
+  "ma13_state": "空頭",
+  "tech": "空頭成立、跌破13MA；13MA 空頭",
+  "chips": {
+   "inst_5d": 30340,
+   "trust_5d": 69809,
+   "data_date": "2026-11-25",
+   "margin_5d": 1058,
+   "foreign_5d": -39469,
+   "inst_5d_pct": 8.8,
+   "trust_streak": 4,
+   "foreign_streak": -2
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 1,
+   "heat_ratio": null
+  },
+  "ebc": {
+   "count": 4,
+   "titles": [
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsWFBBM1AwRk9pdWFpM1NvU291VERXS2FJc0p1TnpHOVNhOExmbDh2dXZwQ3RkZ0ppM1R1RTlzOExPVmZzMll3cTRKSHo3Ml95b0xRbjVn?oc=5",
+     "title": "台股重挫1926點！ 網見外資賣超嘆：就是在逃命很急"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTUGhrdHo3Q1dhVl9aUktSSUxoWWJpVVYyc0Q3TnNiemFsOWJJLXhBSVRvMXliSThsOEpPOWFhWlFzeE5MY2N2MTZBYUNwcmlGTFhrODdPQ19mQQ?oc=5",
+     "title": "台股反彈778點！ 法人籌碼曝光網驚呆：又被騙了"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fdERXQmhuajVuQkJxdW1KUGwzMnhSeHZ0R3VROWVLTEc1ZTlyWHBnTm5lOFdvVnJ3c2JRR0pNWmlkUUhPdFFnMTJOWEdzRlhfYmJhTGlB?oc=5",
+     "title": "台股噴漲3310點！外資、自營大倒貨 網嘆：欸不是..."
+    }
+   ],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-25",
   "stock_id": "2618",
   "name": "長榮航",
   "close": 45.7,
@@ -12804,64 +12862,6 @@
   "ebc": {
    "count": 1,
    "titles": [
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fdERXQmhuajVuQkJxdW1KUGwzMnhSeHZ0R3VROWVLTEc1ZTlyWHBnTm5lOFdvVnJ3c2JRR0pNWmlkUUhPdFFnMTJOWEdzRlhfYmJhTGlB?oc=5",
-     "title": "台股噴漲3310點！外資、自營大倒貨 網嘆：欸不是..."
-    }
-   ],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-25",
-  "stock_id": "2886",
-  "name": "兆豐金",
-  "close": 49.7,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 2,
-  "ma13_state": "空頭",
-  "tech": "空頭成立、跌破13MA；13MA 空頭",
-  "chips": {
-   "inst_5d": 30340,
-   "trust_5d": 69809,
-   "data_date": "2026-11-25",
-   "margin_5d": 1058,
-   "foreign_5d": -39469,
-   "inst_5d_pct": 8.8,
-   "trust_streak": 4,
-   "foreign_streak": -2
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 1,
-   "heat_ratio": null
-  },
-  "ebc": {
-   "count": 4,
-   "titles": [
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsWFBBM1AwRk9pdWFpM1NvU291VERXS2FJc0p1TnpHOVNhOExmbDh2dXZwQ3RkZ0ppM1R1RTlzOExPVmZzMll3cTRKSHo3Ml95b0xRbjVn?oc=5",
-     "title": "台股重挫1926點！ 網見外資賣超嘆：就是在逃命很急"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTUGhrdHo3Q1dhVl9aUktSSUxoWWJpVVYyc0Q3TnNiemFsOWJJLXhBSVRvMXliSThsOEpPOWFhWlFzeE5MY2N2MTZBYUNwcmlGTFhrODdPQ19mQQ?oc=5",
-     "title": "台股反彈778點！ 法人籌碼曝光網驚呆：又被騙了"
-    },
     {
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fdERXQmhuajVuQkJxdW1KUGwzMnhSeHZ0R3VROWVLTEc1ZTlyWHBnTm5lOFdvVnJ3c2JRR0pNWmlkUUhPdFFnMTJOWEdzRlhfYmJhTGlB?oc=5",
      "title": "台股噴漲3310點！外資、自營大倒貨 網嘆：欸不是..."
@@ -13075,36 +13075,31 @@
  },
  {
   "date": "2026-11-25",
-  "stock_id": "2303",
-  "name": "聯電",
-  "close": 87.4,
+  "stock_id": "2645",
+  "name": "長榮航太",
+  "close": 148.5,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
   "four_score": 1,
-  "ma13_state": "中性",
-  "tech": "跌破13MA；13MA 中性",
+  "ma13_state": "空頭",
+  "tech": "空頭成立、跌破13MA；13MA 空頭",
   "chips": {
-   "inst_5d": -1341,
-   "trust_5d": -25001,
+   "inst_5d": 326,
+   "trust_5d": -13,
    "data_date": "2026-11-25",
-   "margin_5d": -7939,
-   "foreign_5d": 23660,
-   "inst_5d_pct": -0.1,
-   "trust_streak": 1,
-   "foreign_streak": -2
+   "margin_5d": -493,
+   "foreign_5d": 339,
+   "inst_5d_pct": 4.9,
+   "trust_streak": -1,
+   "foreign_streak": -1
   },
   "brokers": {
    "ups": 0,
    "downs": 0,
    "items": [],
-   "trend": "flat",
-   "consensus": {
-    "date": "2026-10-28",
-    "target": 153,
-    "direction": "flat",
-    "change_pct": null
-   }
+   "trend": "none",
+   "consensus": null
   },
   "retail": {
    "hot": false,
@@ -13114,21 +13109,8 @@
    "heat_ratio": 0
   },
   "ebc": {
-   "count": 26,
-   "titles": [
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01dTJaekxXV21tbE4teDY0T0lFeUk2cTBNY0MzRDBkdE95cDZvVXlpLXJsbE4tX24xS2wzTi1pbVlYak1ZQklhREhDRXJIWkkwd1hHbURR?oc=5",
-     "title": "打回原形？台股再挫3400點 聯發科、聯電摔跌停"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzZlFZRGthaFV6Q2VBOVoyaHZEYUdmdGR5Yk8zVGN4TUd6VnNlUWR3bkNRQkRGLVdEY1RWQWhqMHZ2dHUzVmk5el9ZUWEwYjBOWTdDbzdR?oc=5",
-     "title": "護盤禁空有用了？台股一度衝高上漲562點 聯電亮燈鎖漲停"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RZVI3Vl9qUWJ2SVczUlFRMkJucnVZVUlIVmJrTGRpSm10VlpBRV9oVWlzeXE5NU1xYXdmODVISWwxU1JFTTdmT21uMUQyMnBVVG5ONXZ3?oc=5",
-     "title": "台股噴漲千點！台積電勁揚50元 聯發科、聯電雙亮燈"
-    }
-   ],
+   "count": 0,
+   "titles": [],
    "in_title": 0
   },
   "ret_5d": null,
@@ -13188,31 +13170,36 @@
  },
  {
   "date": "2026-11-25",
-  "stock_id": "2645",
-  "name": "長榮航太",
-  "close": 148.5,
+  "stock_id": "2303",
+  "name": "聯電",
+  "close": 87.4,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
   "four_score": 1,
-  "ma13_state": "空頭",
-  "tech": "空頭成立、跌破13MA；13MA 空頭",
+  "ma13_state": "中性",
+  "tech": "跌破13MA；13MA 中性",
   "chips": {
-   "inst_5d": 326,
-   "trust_5d": -13,
+   "inst_5d": -1341,
+   "trust_5d": -25001,
    "data_date": "2026-11-25",
-   "margin_5d": -493,
-   "foreign_5d": 339,
-   "inst_5d_pct": 4.9,
-   "trust_streak": -1,
-   "foreign_streak": -1
+   "margin_5d": -7939,
+   "foreign_5d": 23660,
+   "inst_5d_pct": -0.1,
+   "trust_streak": 1,
+   "foreign_streak": -2
   },
   "brokers": {
    "ups": 0,
    "downs": 0,
    "items": [],
-   "trend": "none",
-   "consensus": null
+   "trend": "flat",
+   "consensus": {
+    "date": "2026-10-28",
+    "target": 153,
+    "direction": "flat",
+    "change_pct": null
+   }
   },
   "retail": {
    "hot": false,
@@ -13222,8 +13209,21 @@
    "heat_ratio": 0
   },
   "ebc": {
-   "count": 0,
-   "titles": [],
+   "count": 26,
+   "titles": [
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01dTJaekxXV21tbE4teDY0T0lFeUk2cTBNY0MzRDBkdE95cDZvVXlpLXJsbE4tX24xS2wzTi1pbVlYak1ZQklhREhDRXJIWkkwd1hHbURR?oc=5",
+     "title": "打回原形？台股再挫3400點 聯發科、聯電摔跌停"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzZlFZRGthaFV6Q2VBOVoyaHZEYUdmdGR5Yk8zVGN4TUd6VnNlUWR3bkNRQkRGLVdEY1RWQWhqMHZ2dHUzVmk5el9ZUWEwYjBOWTdDbzdR?oc=5",
+     "title": "護盤禁空有用了？台股一度衝高上漲562點 聯電亮燈鎖漲停"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RZVI3Vl9qUWJ2SVczUlFRMkJucnVZVUlIVmJrTGRpSm10VlpBRV9oVWlzeXE5NU1xYXdmODVISWwxU1JFTTdmT21uMUQyMnBVVG5ONXZ3?oc=5",
+     "title": "台股噴漲千點！台積電勁揚50元 聯發科、聯電雙亮燈"
+    }
+   ],
    "in_title": 0
   },
   "ret_5d": null,
@@ -13336,9 +13336,66 @@
  },
  {
   "date": "2026-11-25",
-  "stock_id": "3491",
-  "name": "昇達科",
-  "close": 1255,
+  "stock_id": "6285",
+  "name": "啟碁",
+  "close": 175.5,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 0,
+  "ma13_state": "中性",
+  "tech": "跌破13MA；13MA 中性",
+  "chips": {
+   "inst_5d": -2724,
+   "trust_5d": 4182,
+   "data_date": "2026-11-25",
+   "margin_5d": -785,
+   "foreign_5d": -6906,
+   "inst_5d_pct": -3.1,
+   "trust_streak": 1,
+   "foreign_streak": -1
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [
+    {
+     "date": "2026-11-14",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13cFU0c21WaVhJb3RjMEo3UTdhb0VDQTJnNjJLd3FwV1pKZWNBekZTNjV0bUNxQ2VVLUVHaG1QdWhGTUVuMFc5R2JrbXZzel9uVHhJX0NsbTNTVUdlVU5IcTh5aXE?oc=5",
+     "title": "鉅亨速報 - Factset 最新調查：啟碁(6285-TW)目標價調降至235元，幅度約10.48%",
+     "direction": "down"
+    }
+   ],
+   "trend": "down",
+   "consensus": {
+    "date": "2026-11-14",
+    "target": 235,
+    "direction": "down",
+    "change_pct": -10.48
+   }
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-25",
+  "stock_id": "2421",
+  "name": "建準",
+  "close": 118,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
@@ -13346,20 +13403,20 @@
   "ma13_state": "空頭",
   "tech": "空頭成立、跌破13MA；13MA 空頭",
   "chips": {
-   "inst_5d": 82,
-   "trust_5d": 161,
+   "inst_5d": -512,
+   "trust_5d": 289,
    "data_date": "2026-11-25",
-   "margin_5d": -215,
-   "foreign_5d": -79,
-   "inst_5d_pct": 2.2,
-   "trust_streak": 0,
+   "margin_5d": -563,
+   "foreign_5d": -801,
+   "inst_5d_pct": -5.8,
+   "trust_streak": -1,
    "foreign_streak": -1
   },
   "brokers": {
    "ups": 0,
    "downs": 0,
    "items": [],
-   "trend": "flat",
+   "trend": "none",
    "consensus": null
   },
   "retail": {
@@ -13443,9 +13500,9 @@
  },
  {
   "date": "2026-11-25",
-  "stock_id": "2421",
-  "name": "建準",
-  "close": 118,
+  "stock_id": "3491",
+  "name": "昇達科",
+  "close": 1255,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
@@ -13453,78 +13510,21 @@
   "ma13_state": "空頭",
   "tech": "空頭成立、跌破13MA；13MA 空頭",
   "chips": {
-   "inst_5d": -512,
-   "trust_5d": 289,
+   "inst_5d": 82,
+   "trust_5d": 161,
    "data_date": "2026-11-25",
-   "margin_5d": -563,
-   "foreign_5d": -801,
-   "inst_5d_pct": -5.8,
-   "trust_streak": -1,
+   "margin_5d": -215,
+   "foreign_5d": -79,
+   "inst_5d_pct": 2.2,
+   "trust_streak": 0,
    "foreign_streak": -1
   },
   "brokers": {
    "ups": 0,
    "downs": 0,
    "items": [],
-   "trend": "none",
+   "trend": "flat",
    "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-25",
-  "stock_id": "6285",
-  "name": "啟碁",
-  "close": 175.5,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 0,
-  "ma13_state": "中性",
-  "tech": "跌破13MA；13MA 中性",
-  "chips": {
-   "inst_5d": -2724,
-   "trust_5d": 4182,
-   "data_date": "2026-11-25",
-   "margin_5d": -785,
-   "foreign_5d": -6906,
-   "inst_5d_pct": -3.1,
-   "trust_streak": 1,
-   "foreign_streak": -1
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [
-    {
-     "date": "2026-11-14",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13cFU0c21WaVhJb3RjMEo3UTdhb0VDQTJnNjJLd3FwV1pKZWNBekZTNjV0bUNxQ2VVLUVHaG1QdWhGTUVuMFc5R2JrbXZzel9uVHhJX0NsbTNTVUdlVU5IcTh5aXE?oc=5",
-     "title": "鉅亨速報 - Factset 最新調查：啟碁(6285-TW)目標價調降至235元，幅度約10.48%",
-     "direction": "down"
-    }
-   ],
-   "trend": "down",
-   "consensus": {
-    "date": "2026-11-14",
-    "target": 235,
-    "direction": "down",
-    "change_pct": -10.48
-   }
   },
   "retail": {
    "hot": false,
@@ -13890,6 +13890,125 @@
  },
  {
   "date": "2026-11-24",
+  "stock_id": "6285",
+  "name": "啟碁",
+  "close": 194.5,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 3,
+  "ma13_state": "中性",
+  "tech": "四維黑馬 3/4；站上13MA；13MA 中性",
+  "chips": {
+   "inst_5d": -3996,
+   "trust_5d": 4312,
+   "data_date": "2026-11-24",
+   "margin_5d": -713,
+   "foreign_5d": -8308,
+   "inst_5d_pct": -3.7,
+   "trust_streak": -2,
+   "foreign_streak": 1
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [
+    {
+     "date": "2026-11-14",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13cFU0c21WaVhJb3RjMEo3UTdhb0VDQTJnNjJLd3FwV1pKZWNBekZTNjV0bUNxQ2VVLUVHaG1QdWhGTUVuMFc5R2JrbXZzel9uVHhJX0NsbTNTVUdlVU5IcTh5aXE?oc=5",
+     "title": "鉅亨速報 - Factset 最新調查：啟碁(6285-TW)目標價調降至235元，幅度約10.48%",
+     "direction": "down"
+    }
+   ],
+   "trend": "down",
+   "consensus": {
+    "date": "2026-11-14",
+    "target": 235,
+    "direction": "down",
+    "change_pct": -10.48
+   }
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-24",
+  "stock_id": "3665",
+  "name": "貿聯-KY",
+  "close": 1570,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 3,
+  "ma13_state": "多頭",
+  "tech": "四維黑馬 3/4；多頭成立、站上13MA；13MA 多頭",
+  "chips": {
+   "inst_5d": 1515,
+   "trust_5d": 3645,
+   "data_date": "2026-11-24",
+   "margin_5d": -982,
+   "foreign_5d": -2130,
+   "inst_5d_pct": 7.7,
+   "trust_streak": 9,
+   "foreign_streak": -5
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 1,
+   "items": [
+    {
+     "date": "2026-11-16",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MQXVUeHlnMGJKQUk1ZmFHdHVMb240dV9vU09WdkoyX1RZRjhZSHdsX3E2QnZVTXUwMGFROWJ5V3F6ajBkTnZLb0c0Ylg?oc=5",
+     "title": "大摩下調貿聯-KY 目標價至 2,500 元，但仍維持優於大盤投資評等",
+     "direction": "down"
+    }
+   ],
+   "trend": "mixed",
+   "consensus": {
+    "date": "2026-11-15",
+    "target": 3080,
+    "direction": "flat",
+    "change_pct": null
+   }
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 1,
+   "titles": [
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kQlNkV29kUk5zQ0tXc2RlWnFrWlY2RzFPOFhhTS1wV2Z5ZzgxSExlSnU5N0JJUjF5S1Vpb2o5bG80Q0ZaUUI2NENkVU94SE8wVDVwZ2hB?oc=5",
+     "title": "持股破線別慌！ 法人點名6檔超跌績優股：不要砍在阿呆谷"
+    }
+   ],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-24",
   "stock_id": "1402",
   "name": "遠東新",
   "close": 27.1,
@@ -13996,6 +14115,51 @@
     }
    ],
    "in_title": 1
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-24",
+  "stock_id": "2419",
+  "name": "仲琦",
+  "close": 23.65,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 3,
+  "ma13_state": "空頭",
+  "tech": "四維黑馬 3/4；13MA 空頭",
+  "chips": {
+   "inst_5d": 458,
+   "trust_5d": 0,
+   "data_date": "2026-11-24",
+   "margin_5d": -482,
+   "foreign_5d": 458,
+   "inst_5d_pct": 10.3,
+   "trust_streak": 0,
+   "foreign_streak": -2
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
   },
   "ret_5d": null,
   "mkt_ret_5d": null,
@@ -14117,170 +14281,6 @@
  },
  {
   "date": "2026-11-24",
-  "stock_id": "2419",
-  "name": "仲琦",
-  "close": 23.65,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 3,
-  "ma13_state": "空頭",
-  "tech": "四維黑馬 3/4；13MA 空頭",
-  "chips": {
-   "inst_5d": 458,
-   "trust_5d": 0,
-   "data_date": "2026-11-24",
-   "margin_5d": -482,
-   "foreign_5d": 458,
-   "inst_5d_pct": 10.3,
-   "trust_streak": 0,
-   "foreign_streak": -2
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-24",
-  "stock_id": "6285",
-  "name": "啟碁",
-  "close": 194.5,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 3,
-  "ma13_state": "中性",
-  "tech": "四維黑馬 3/4；站上13MA；13MA 中性",
-  "chips": {
-   "inst_5d": -3996,
-   "trust_5d": 4312,
-   "data_date": "2026-11-24",
-   "margin_5d": -713,
-   "foreign_5d": -8308,
-   "inst_5d_pct": -3.7,
-   "trust_streak": -2,
-   "foreign_streak": 1
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [
-    {
-     "date": "2026-11-14",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13cFU0c21WaVhJb3RjMEo3UTdhb0VDQTJnNjJLd3FwV1pKZWNBekZTNjV0bUNxQ2VVLUVHaG1QdWhGTUVuMFc5R2JrbXZzel9uVHhJX0NsbTNTVUdlVU5IcTh5aXE?oc=5",
-     "title": "鉅亨速報 - Factset 最新調查：啟碁(6285-TW)目標價調降至235元，幅度約10.48%",
-     "direction": "down"
-    }
-   ],
-   "trend": "down",
-   "consensus": {
-    "date": "2026-11-14",
-    "target": 235,
-    "direction": "down",
-    "change_pct": -10.48
-   }
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-24",
-  "stock_id": "3665",
-  "name": "貿聯-KY",
-  "close": 1570,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 3,
-  "ma13_state": "多頭",
-  "tech": "四維黑馬 3/4；多頭成立、站上13MA；13MA 多頭",
-  "chips": {
-   "inst_5d": 1515,
-   "trust_5d": 3645,
-   "data_date": "2026-11-24",
-   "margin_5d": -982,
-   "foreign_5d": -2130,
-   "inst_5d_pct": 7.7,
-   "trust_streak": 9,
-   "foreign_streak": -5
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 1,
-   "items": [
-    {
-     "date": "2026-11-16",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MQXVUeHlnMGJKQUk1ZmFHdHVMb240dV9vU09WdkoyX1RZRjhZSHdsX3E2QnZVTXUwMGFROWJ5V3F6ajBkTnZLb0c0Ylg?oc=5",
-     "title": "大摩下調貿聯-KY 目標價至 2,500 元，但仍維持優於大盤投資評等",
-     "direction": "down"
-    }
-   ],
-   "trend": "mixed",
-   "consensus": {
-    "date": "2026-11-15",
-    "target": 3080,
-    "direction": "flat",
-    "change_pct": null
-   }
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 1,
-   "titles": [
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kQlNkV29kUk5zQ0tXc2RlWnFrWlY2RzFPOFhhTS1wV2Z5ZzgxSExlSnU5N0JJUjF5S1Vpb2o5bG80Q0ZaUUI2NENkVU94SE8wVDVwZ2hB?oc=5",
-     "title": "持股破線別慌！ 法人點名6檔超跌績優股：不要砍在阿呆谷"
-    }
-   ],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-24",
   "stock_id": "2886",
   "name": "兆豐金",
   "close": 55,
@@ -14384,72 +14384,9 @@
  },
  {
   "date": "2026-11-24",
-  "stock_id": "2454",
-  "name": "聯發科",
-  "close": 4050,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 2,
-  "ma13_state": "多頭",
-  "tech": "多頭成立、站上13MA；13MA 多頭",
-  "chips": {
-   "inst_5d": -5121,
-   "trust_5d": 1091,
-   "data_date": "2026-11-24",
-   "margin_5d": 520,
-   "foreign_5d": -6212,
-   "inst_5d_pct": -6.8,
-   "trust_streak": -1,
-   "foreign_streak": -7
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "flat",
-   "consensus": {
-    "date": "2026-11-02",
-    "target": 5800,
-    "direction": "flat",
-    "change_pct": null
-   }
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 1,
-   "heat_ratio": 0.4
-  },
-  "ebc": {
-   "count": 10,
-   "titles": [
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56MFVweHJoT25CLTZ2Smg1LWdhUVpQTmhIYUxiT0hzUnRsNHoyZFdfWDZDYnM1dGRHS2ZKc3Jhb1dNUlAzVEsyNGRkTTZQVVFQcEx1TmRn?oc=5",
-     "title": "台股爆漲3300點！台積電、聯發科、鴻海全亮燈 近600家飆漲停"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RZVI3Vl9qUWJ2SVczUlFRMkJucnVZVUlIVmJrTGRpSm10VlpBRV9oVWlzeXE5NU1xYXdmODVISWwxU1JFTTdmT21uMUQyMnBVVG5ONXZ3?oc=5",
-     "title": "台股噴漲千點！台積電勁揚50元 聯發科、聯電雙亮燈"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kTFl5VW5oa2VqZEQ5Zm1wMElQeWFzcjUtbWpmRWdGZTQyeDFucl93X1o1bkVwZy1fdGYybXhpT1VxY3VGa2tMU3BaZFNZdlkwRmJRRWdn?oc=5",
-     "title": "國安護體！台股強彈778點 「記憶體+PCB」11檔收漲停"
-    }
-   ],
-   "in_title": 2
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-24",
-  "stock_id": "3231",
-  "name": "緯創",
-  "close": 163,
+  "stock_id": "2303",
+  "name": "聯電",
+  "close": 97.1,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
@@ -14457,36 +14394,23 @@
   "ma13_state": "中性",
   "tech": "站上13MA；13MA 中性",
   "chips": {
-   "inst_5d": -1950,
-   "trust_5d": 5683,
+   "inst_5d": 36016,
+   "trust_5d": -43854,
    "data_date": "2026-11-24",
-   "margin_5d": 936,
-   "foreign_5d": -7633,
-   "inst_5d_pct": -1.5,
-   "trust_streak": 3,
+   "margin_5d": -15810,
+   "foreign_5d": 79870,
+   "inst_5d_pct": 4.4,
+   "trust_streak": -1,
    "foreign_streak": -1
   },
   "brokers": {
    "ups": 0,
-   "downs": 2,
-   "items": [
-    {
-     "date": "2026-11-15",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wcE04cGxVcHA5WHRfV2ZacVlCZFIxVzhTVUI5cGFBSFVLdlhIeHp0LXNhaHdlSWh1cy1DVXc3WU1WSGg1cl90dEU3SFREOXN4QVZ4Tk9yMmVod9IBX0FVX3lxTE0zUW9BYnlhWVBDOUdzcnQ5VWdFZnEzVlBhMlRLQ29kMm5MM1ZIYnllMUxjNUdNanhVcVVkN1FZekxOczlWTzVvTjJWSWxPMzJHRzBqeFF3Vl9HX3pfRGFB?oc=5",
-     "title": "市場氣氛轉弱 外資調降廣達、鴻海及緯創等 AI 伺服器概念股目標價",
-     "direction": "down"
-    },
-    {
-     "date": "2026-11-13",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWFRDZXhvZnlfbnBGQmRGdENxenNvM2ZyYlQ5N0VPbFFMMjV6eXJvVlpSOUE2UGZyYktxR05KcDJtLVh0bGVXclEtOUMybFNKV0wyRkQ0RERRSWVwRUc2NkFQSkstRnJOb3NMbDIzbTJjaS1Rb0VkUW13MWxFc2VwX3Y2SmdIVU9f?oc=5",
-     "title": "《電週邊》緯創AI動能延續 美系外資上調EPS預估、下修目標價",
-     "direction": "down"
-    }
-   ],
-   "trend": "down",
+   "downs": 0,
+   "items": [],
+   "trend": "flat",
    "consensus": {
-    "date": "2026-11-12",
-    "target": 289.5,
+    "date": "2026-10-28",
+    "target": 153,
     "direction": "flat",
     "change_pct": null
    }
@@ -14495,26 +14419,26 @@
    "hot": false,
    "bear": 0,
    "bull": 0,
-   "posts_7d": 1,
-   "heat_ratio": null
+   "posts_7d": 0,
+   "heat_ratio": 0
   },
   "ebc": {
-   "count": 4,
+   "count": 10,
    "titles": [
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEZXdmdWpCOGtoM09Fd3ItY1lySFlTM2tEdEZxbjdXTWJTNVZjSzZMV2oydmFKYjdHRUtpeFg0bF9fMEtmMUhGUlpuX3oyLWxfSGd4SU1R?oc=5",
-     "title": "個股：AI教父回歸，AI大廠股價獲救，廣達/緯創/緯穎PE跌破10倍直接鎖漲停"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56MFVweHJoT25CLTZ2Smg1LWdhUVpQTmhIYUxiT0hzUnRsNHoyZFdfWDZDYnM1dGRHS2ZKc3Jhb1dNUlAzVEsyNGRkTTZQVVFQcEx1TmRn?oc=5",
-     "title": "台股爆漲3300點！台積電、聯發科、鴻海全亮燈 近600家飆漲停"
-    },
     {
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RZVI3Vl9qUWJ2SVczUlFRMkJucnVZVUlIVmJrTGRpSm10VlpBRV9oVWlzeXE5NU1xYXdmODVISWwxU1JFTTdmT21uMUQyMnBVVG5ONXZ3?oc=5",
      "title": "台股噴漲千點！台積電勁揚50元 聯發科、聯電雙亮燈"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzZlFZRGthaFV6Q2VBOVoyaHZEYUdmdGR5Yk8zVGN4TUd6VnNlUWR3bkNRQkRGLVdEY1RWQWhqMHZ2dHUzVmk5el9ZUWEwYjBOWTdDbzdR?oc=5",
+     "title": "護盤禁空有用了？台股一度衝高上漲562點 聯電亮燈鎖漲停"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qMkJ4NzVuUzcwcFJ5bkU0ZURPR3h2VFFaQ3h6OFZkdzhzVTFXUk11MGJMcVNHMk9MTlZTRGpPRmE0Qzk2alhUT05HR2hXa2tKYWVjQ1NR?oc=5",
+     "title": "今年提款逾3兆！ 外資上週大砍2186億 「這檔買超王」今天衝漲停"
     }
    ],
-   "in_title": 1
+   "in_title": 0
   },
   "ret_5d": null,
   "mkt_ret_5d": null,
@@ -14613,9 +14537,9 @@
  },
  {
   "date": "2026-11-24",
-  "stock_id": "2303",
-  "name": "聯電",
-  "close": 97.1,
+  "stock_id": "3231",
+  "name": "緯創",
+  "close": 163,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
@@ -14623,23 +14547,36 @@
   "ma13_state": "中性",
   "tech": "站上13MA；13MA 中性",
   "chips": {
-   "inst_5d": 36016,
-   "trust_5d": -43854,
+   "inst_5d": -1950,
+   "trust_5d": 5683,
    "data_date": "2026-11-24",
-   "margin_5d": -15810,
-   "foreign_5d": 79870,
-   "inst_5d_pct": 4.4,
-   "trust_streak": -1,
+   "margin_5d": 936,
+   "foreign_5d": -7633,
+   "inst_5d_pct": -1.5,
+   "trust_streak": 3,
    "foreign_streak": -1
   },
   "brokers": {
    "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "flat",
+   "downs": 2,
+   "items": [
+    {
+     "date": "2026-11-15",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wcE04cGxVcHA5WHRfV2ZacVlCZFIxVzhTVUI5cGFBSFVLdlhIeHp0LXNhaHdlSWh1cy1DVXc3WU1WSGg1cl90dEU3SFREOXN4QVZ4Tk9yMmVod9IBX0FVX3lxTE0zUW9BYnlhWVBDOUdzcnQ5VWdFZnEzVlBhMlRLQ29kMm5MM1ZIYnllMUxjNUdNanhVcVVkN1FZekxOczlWTzVvTjJWSWxPMzJHRzBqeFF3Vl9HX3pfRGFB?oc=5",
+     "title": "市場氣氛轉弱 外資調降廣達、鴻海及緯創等 AI 伺服器概念股目標價",
+     "direction": "down"
+    },
+    {
+     "date": "2026-11-13",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWFRDZXhvZnlfbnBGQmRGdENxenNvM2ZyYlQ5N0VPbFFMMjV6eXJvVlpSOUE2UGZyYktxR05KcDJtLVh0bGVXclEtOUMybFNKV0wyRkQ0RERRSWVwRUc2NkFQSkstRnJOb3NMbDIzbTJjaS1Rb0VkUW13MWxFc2VwX3Y2SmdIVU9f?oc=5",
+     "title": "《電週邊》緯創AI動能延續 美系外資上調EPS預估、下修目標價",
+     "direction": "down"
+    }
+   ],
+   "trend": "down",
    "consensus": {
-    "date": "2026-10-28",
-    "target": 153,
+    "date": "2026-11-12",
+    "target": 289.5,
     "direction": "flat",
     "change_pct": null
    }
@@ -14648,26 +14585,89 @@
    "hot": false,
    "bear": 0,
    "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
+   "posts_7d": 1,
+   "heat_ratio": null
+  },
+  "ebc": {
+   "count": 4,
+   "titles": [
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEZXdmdWpCOGtoM09Fd3ItY1lySFlTM2tEdEZxbjdXTWJTNVZjSzZMV2oydmFKYjdHRUtpeFg0bF9fMEtmMUhGUlpuX3oyLWxfSGd4SU1R?oc=5",
+     "title": "個股：AI教父回歸，AI大廠股價獲救，廣達/緯創/緯穎PE跌破10倍直接鎖漲停"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56MFVweHJoT25CLTZ2Smg1LWdhUVpQTmhIYUxiT0hzUnRsNHoyZFdfWDZDYnM1dGRHS2ZKc3Jhb1dNUlAzVEsyNGRkTTZQVVFQcEx1TmRn?oc=5",
+     "title": "台股爆漲3300點！台積電、聯發科、鴻海全亮燈 近600家飆漲停"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RZVI3Vl9qUWJ2SVczUlFRMkJucnVZVUlIVmJrTGRpSm10VlpBRV9oVWlzeXE5NU1xYXdmODVISWwxU1JFTTdmT21uMUQyMnBVVG5ONXZ3?oc=5",
+     "title": "台股噴漲千點！台積電勁揚50元 聯發科、聯電雙亮燈"
+    }
+   ],
+   "in_title": 1
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-24",
+  "stock_id": "2454",
+  "name": "聯發科",
+  "close": 4050,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 2,
+  "ma13_state": "多頭",
+  "tech": "多頭成立、站上13MA；13MA 多頭",
+  "chips": {
+   "inst_5d": -5121,
+   "trust_5d": 1091,
+   "data_date": "2026-11-24",
+   "margin_5d": 520,
+   "foreign_5d": -6212,
+   "inst_5d_pct": -6.8,
+   "trust_streak": -1,
+   "foreign_streak": -7
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "flat",
+   "consensus": {
+    "date": "2026-11-02",
+    "target": 5800,
+    "direction": "flat",
+    "change_pct": null
+   }
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 1,
+   "heat_ratio": 0.4
   },
   "ebc": {
    "count": 10,
    "titles": [
     {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56MFVweHJoT25CLTZ2Smg1LWdhUVpQTmhIYUxiT0hzUnRsNHoyZFdfWDZDYnM1dGRHS2ZKc3Jhb1dNUlAzVEsyNGRkTTZQVVFQcEx1TmRn?oc=5",
+     "title": "台股爆漲3300點！台積電、聯發科、鴻海全亮燈 近600家飆漲停"
+    },
+    {
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RZVI3Vl9qUWJ2SVczUlFRMkJucnVZVUlIVmJrTGRpSm10VlpBRV9oVWlzeXE5NU1xYXdmODVISWwxU1JFTTdmT21uMUQyMnBVVG5ONXZ3?oc=5",
      "title": "台股噴漲千點！台積電勁揚50元 聯發科、聯電雙亮燈"
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzZlFZRGthaFV6Q2VBOVoyaHZEYUdmdGR5Yk8zVGN4TUd6VnNlUWR3bkNRQkRGLVdEY1RWQWhqMHZ2dHUzVmk5el9ZUWEwYjBOWTdDbzdR?oc=5",
-     "title": "護盤禁空有用了？台股一度衝高上漲562點 聯電亮燈鎖漲停"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qMkJ4NzVuUzcwcFJ5bkU0ZURPR3h2VFFaQ3h6OFZkdzhzVTFXUk11MGJMcVNHMk9MTlZTRGpPRmE0Qzk2alhUT05HR2hXa2tKYWVjQ1NR?oc=5",
-     "title": "今年提款逾3兆！ 外資上週大砍2186億 「這檔買超王」今天衝漲停"
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kTFl5VW5oa2VqZEQ5Zm1wMElQeWFzcjUtbWpmRWdGZTQyeDFucl93X1o1bkVwZy1fdGYybXhpT1VxY3VGa2tMU3BaZFNZdlkwRmJRRWdn?oc=5",
+     "title": "國安護體！台股強彈778點 「記憶體+PCB」11檔收漲停"
     }
    ],
-   "in_title": 0
+   "in_title": 2
   },
   "ret_5d": null,
   "mkt_ret_5d": null,
@@ -15321,6 +15321,172 @@
  },
  {
   "date": "2026-11-19",
+  "stock_id": "2645",
+  "name": "長榮航太",
+  "close": 153.5,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 2,
+  "ma13_state": "中性",
+  "tech": "跌破13MA；13MA 中性",
+  "chips": {
+   "inst_5d": 69,
+   "trust_5d": -25,
+   "data_date": "2026-11-19",
+   "margin_5d": -279,
+   "foreign_5d": 94,
+   "inst_5d_pct": 1.8,
+   "trust_streak": -2,
+   "foreign_streak": 1
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-19",
+  "stock_id": "2603",
+  "name": "長榮",
+  "close": 247,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 2,
+  "ma13_state": "空頭",
+  "tech": "空頭成立；13MA 空頭",
+  "chips": {
+   "inst_5d": 1359,
+   "trust_5d": 6797,
+   "data_date": "2026-11-19",
+   "margin_5d": -573,
+   "foreign_5d": -5438,
+   "inst_5d_pct": 2.5,
+   "trust_streak": -2,
+   "foreign_streak": -1
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "flat",
+   "consensus": {
+    "date": "2026-11-17",
+    "target": 271.5,
+    "direction": "flat",
+    "change_pct": null
+   }
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 4,
+   "titles": [
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlbTkzSjFIV1lDMmlpTGV4Z2dYQ0ZaSHhkUVJ0bld6dFhtdVZZaGttODBvejN3d3R0NXZRX0prUmlmMEw1b21VX25Fa1ZiMWpac2FpcXNn?oc=5",
+     "title": "台股收跌947點！ 網見三大法人買賣驚：以為賣千億"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xMy1HRzRFeWJWNVR0ak05cmJXOUFoeVhnTjVzbElPRFJRME5ydW95SXdzR0d3dUhJemtRUjRzOXQ5UVFRZVVUUkE0U1pxb3NQSTFSWjVaUG1LUQ?oc=5",
+     "title": "快訊／台股開盤重挫！大跌逾千點失守4萬大關"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBySllxMWtPWWxWbXVJQTNCQ01TWXpQVUNFZ1BPRlFsbTk1Z1J4NTUxSEtaR2ZfQ2tyaHBwRm5pa3Bsa2t6ZkREMklnWXg3bUNVSzRkdktB?oc=5",
+     "title": "個股：中化生營運轉型見效，前三季EPS 2.01元，2027年營收拚雙位數成長"
+    }
+   ],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-19",
+  "stock_id": "2892",
+  "name": "第一金",
+  "close": 40.15,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 2,
+  "ma13_state": "空頭",
+  "tech": "空頭成立；13MA 空頭",
+  "chips": {
+   "inst_5d": 9247,
+   "trust_5d": -20872,
+   "data_date": "2026-11-19",
+   "margin_5d": 87,
+   "foreign_5d": 30119,
+   "inst_5d_pct": 5.6,
+   "trust_streak": -8,
+   "foreign_streak": 10
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 3,
+   "titles": [
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlbTkzSjFIV1lDMmlpTGV4Z2dYQ0ZaSHhkUVJ0bld6dFhtdVZZaGttODBvejN3d3R0NXZRX0prUmlmMEw1b21VX25Fa1ZiMWpac2FpcXNn?oc=5",
+     "title": "台股收跌947點！ 網見三大法人買賣驚：以為賣千億"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrZWI2OFB5OVN1V25XR0RSOHRscE1vT3BTWTc0Wjh0cDY2TjFOS1dzYnNGaHd2M1dfaXlkd1BCTFQ2ektDdGN3bE5rNkhxV2hXSmhfSzhB?oc=5",
+     "title": "台股尾盤急拉翻紅！ 網見外資操作嘆：鐵了心要走"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wOTlNY0JpbWZRUkxrZWFKaWMxRTVaQUk0SVJvYlQ1TlpneUlxRDNnQTQxckM1NFp1dTZydVpKVHdNelJmMU1BdGxsYzM4UGdZV01pU2owUjhLdw?oc=5",
+     "title": "產業：國泰世華銀行引進KKR私募股權策略，助高資產客戶多元配置"
+    }
+   ],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-19",
   "stock_id": "2454",
   "name": "聯發科",
   "close": 3720,
@@ -15447,30 +15613,30 @@
  },
  {
   "date": "2026-11-19",
-  "stock_id": "2645",
-  "name": "長榮航太",
-  "close": 153.5,
+  "stock_id": "2615",
+  "name": "萬海",
+  "close": 103.5,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
   "four_score": 2,
-  "ma13_state": "中性",
-  "tech": "跌破13MA；13MA 中性",
+  "ma13_state": "空頭",
+  "tech": "空頭成立、跌破13MA；13MA 空頭",
   "chips": {
-   "inst_5d": 69,
-   "trust_5d": -25,
+   "inst_5d": 3589,
+   "trust_5d": -4231,
    "data_date": "2026-11-19",
-   "margin_5d": -279,
-   "foreign_5d": 94,
-   "inst_5d_pct": 1.8,
-   "trust_streak": -2,
-   "foreign_streak": 1
+   "margin_5d": -1777,
+   "foreign_5d": 7820,
+   "inst_5d_pct": 5.2,
+   "trust_streak": -3,
+   "foreign_streak": 2
   },
   "brokers": {
    "ups": 0,
    "downs": 0,
    "items": [],
-   "trend": "none",
+   "trend": "flat",
    "consensus": null
   },
   "retail": {
@@ -15516,172 +15682,6 @@
    "downs": 0,
    "items": [],
    "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-19",
-  "stock_id": "2892",
-  "name": "第一金",
-  "close": 40.15,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 2,
-  "ma13_state": "空頭",
-  "tech": "空頭成立；13MA 空頭",
-  "chips": {
-   "inst_5d": 9247,
-   "trust_5d": -20872,
-   "data_date": "2026-11-19",
-   "margin_5d": 87,
-   "foreign_5d": 30119,
-   "inst_5d_pct": 5.6,
-   "trust_streak": -8,
-   "foreign_streak": 10
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 3,
-   "titles": [
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlbTkzSjFIV1lDMmlpTGV4Z2dYQ0ZaSHhkUVJ0bld6dFhtdVZZaGttODBvejN3d3R0NXZRX0prUmlmMEw1b21VX25Fa1ZiMWpac2FpcXNn?oc=5",
-     "title": "台股收跌947點！ 網見三大法人買賣驚：以為賣千億"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrZWI2OFB5OVN1V25XR0RSOHRscE1vT3BTWTc0Wjh0cDY2TjFOS1dzYnNGaHd2M1dfaXlkd1BCTFQ2ektDdGN3bE5rNkhxV2hXSmhfSzhB?oc=5",
-     "title": "台股尾盤急拉翻紅！ 網見外資操作嘆：鐵了心要走"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wOTlNY0JpbWZRUkxrZWFKaWMxRTVaQUk0SVJvYlQ1TlpneUlxRDNnQTQxckM1NFp1dTZydVpKVHdNelJmMU1BdGxsYzM4UGdZV01pU2owUjhLdw?oc=5",
-     "title": "產業：國泰世華銀行引進KKR私募股權策略，助高資產客戶多元配置"
-    }
-   ],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-19",
-  "stock_id": "2603",
-  "name": "長榮",
-  "close": 247,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 2,
-  "ma13_state": "空頭",
-  "tech": "空頭成立；13MA 空頭",
-  "chips": {
-   "inst_5d": 1359,
-   "trust_5d": 6797,
-   "data_date": "2026-11-19",
-   "margin_5d": -573,
-   "foreign_5d": -5438,
-   "inst_5d_pct": 2.5,
-   "trust_streak": -2,
-   "foreign_streak": -1
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "flat",
-   "consensus": {
-    "date": "2026-11-17",
-    "target": 271.5,
-    "direction": "flat",
-    "change_pct": null
-   }
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 4,
-   "titles": [
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlbTkzSjFIV1lDMmlpTGV4Z2dYQ0ZaSHhkUVJ0bld6dFhtdVZZaGttODBvejN3d3R0NXZRX0prUmlmMEw1b21VX25Fa1ZiMWpac2FpcXNn?oc=5",
-     "title": "台股收跌947點！ 網見三大法人買賣驚：以為賣千億"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xMy1HRzRFeWJWNVR0ak05cmJXOUFoeVhnTjVzbElPRFJRME5ydW95SXdzR0d3dUhJemtRUjRzOXQ5UVFRZVVUUkE0U1pxb3NQSTFSWjVaUG1LUQ?oc=5",
-     "title": "快訊／台股開盤重挫！大跌逾千點失守4萬大關"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBySllxMWtPWWxWbXVJQTNCQ01TWXpQVUNFZ1BPRlFsbTk1Z1J4NTUxSEtaR2ZfQ2tyaHBwRm5pa3Bsa2t6ZkREMklnWXg3bUNVSzRkdktB?oc=5",
-     "title": "個股：中化生營運轉型見效，前三季EPS 2.01元，2027年營收拚雙位數成長"
-    }
-   ],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-19",
-  "stock_id": "2615",
-  "name": "萬海",
-  "close": 103.5,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 2,
-  "ma13_state": "空頭",
-  "tech": "空頭成立、跌破13MA；13MA 空頭",
-  "chips": {
-   "inst_5d": 3589,
-   "trust_5d": -4231,
-   "data_date": "2026-11-19",
-   "margin_5d": -1777,
-   "foreign_5d": 7820,
-   "inst_5d_pct": 5.2,
-   "trust_streak": -3,
-   "foreign_streak": 2
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "flat",
    "consensus": null
   },
   "retail": {
@@ -15761,393 +15761,6 @@
     }
    ],
    "in_title": 1
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-19",
-  "stock_id": "3131",
-  "name": "弘塑",
-  "close": 1460,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 1,
-  "ma13_state": "空頭",
-  "tech": "空頭成立；13MA 空頭",
-  "chips": {
-   "inst_5d": -109,
-   "trust_5d": -113,
-   "data_date": "2026-11-19",
-   "margin_5d": -26,
-   "foreign_5d": 4,
-   "inst_5d_pct": -6.4,
-   "trust_streak": -4,
-   "foreign_streak": -2
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "flat",
-   "consensus": {
-    "date": "2026-11-03",
-    "target": 3710,
-    "direction": "flat",
-    "change_pct": null
-   }
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 2,
-   "titles": [
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WdEdKN2l6OEg4akdkaU10cjlBWFMza28zUnRZUGJTbU5lcTRHVzFtU09ub1VDUGVVWENBWnVCOU5pQWxoemtjb0JwOENyUGhhaXRFTQ?oc=5",
-     "title": "興櫃：名超(4548)登興櫃，AI與先進封裝擴產帶動，前3季營收獲利超越去年全年"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yM1YtZHgwdWd2TnZXQzl1WUJjWlFrYlZmUlExNFNyZDNDSXh2eXZXZ1dwT05kN1Jpb1dic25EbEIwWVowLXdSblpFb2NVb3Y0dmNtS3hB?oc=5",
-     "title": "台股暴跌1500點！ 他喊「乾脆別護盤」網搖頭：選完就知道"
-    }
-   ],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-19",
-  "stock_id": "3704",
-  "name": "合勤控",
-  "close": 33.85,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 1,
-  "ma13_state": "中性",
-  "tech": "跌破13MA；13MA 中性",
-  "chips": {
-   "inst_5d": -1609,
-   "trust_5d": 0,
-   "data_date": "2026-11-19",
-   "margin_5d": 380,
-   "foreign_5d": -1609,
-   "inst_5d_pct": -4.7,
-   "trust_streak": 0,
-   "foreign_streak": 1
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-19",
-  "stock_id": "3138",
-  "name": "耀登",
-  "close": 72.3,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 1,
-  "ma13_state": "空頭",
-  "tech": "空頭成立、跌破13MA；13MA 空頭",
-  "chips": {
-   "inst_5d": -320,
-   "trust_5d": 0,
-   "data_date": "2026-11-19",
-   "margin_5d": -25,
-   "foreign_5d": -320,
-   "inst_5d_pct": -14.4,
-   "trust_streak": 0,
-   "foreign_streak": -1
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-19",
-  "stock_id": "3228",
-  "name": "金麗科",
-  "close": 106,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 1,
-  "ma13_state": "空頭",
-  "tech": "空頭成立；13MA 空頭",
-  "chips": {
-   "inst_5d": -216,
-   "trust_5d": -32,
-   "data_date": "2026-11-19",
-   "margin_5d": 0,
-   "foreign_5d": -184,
-   "inst_5d_pct": -10.8,
-   "trust_streak": 0,
-   "foreign_streak": 1
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-19",
-  "stock_id": "7717",
-  "name": "萊德光電-KY",
-  "close": 513,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 1,
-  "ma13_state": "多頭",
-  "tech": "飆股標記；13MA 多頭",
-  "chips": {
-   "inst_5d": 349,
-   "trust_5d": 0,
-   "data_date": "2026-11-19",
-   "margin_5d": 174,
-   "foreign_5d": 349,
-   "inst_5d_pct": 4.4,
-   "trust_streak": 0,
-   "foreign_streak": -2
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-19",
-  "stock_id": "6588",
-  "name": "東典光電",
-  "close": 64.5,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 1,
-  "ma13_state": "空頭",
-  "tech": "空頭成立；13MA 空頭",
-  "chips": {
-   "inst_5d": 23,
-   "trust_5d": 0,
-   "data_date": "2026-11-19",
-   "margin_5d": -40,
-   "foreign_5d": 23,
-   "inst_5d_pct": 1.4,
-   "trust_streak": 0,
-   "foreign_streak": -1
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-19",
-  "stock_id": "0050",
-  "name": "元大台灣50",
-  "close": 90.2,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 1,
-  "ma13_state": "空頭",
-  "tech": "空頭成立；13MA 空頭",
-  "chips": {
-   "inst_5d": -215889,
-   "trust_5d": 21671,
-   "data_date": "2026-11-19",
-   "margin_5d": 22849,
-   "foreign_5d": -237560,
-   "inst_5d_pct": -13,
-   "trust_streak": 12,
-   "foreign_streak": -4
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 3,
-   "heat_ratio": 0.6
-  },
-  "ebc": {
-   "count": 5,
-   "titles": [
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qUndzQzRMRjBpQzhscGZEWnBxUUtqRDVPcmVvZXZpWVZLakVtS3JKSkJGRnl2NlBwMjBzcHVRNUVoSnZRVXJCeVZ0S044alp3QkxtUUJn?oc=5",
-     "title": "外資又賣台積電「5天大砍4.5萬張」 網見買賣超傻眼：又要砸盤了"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlbTkzSjFIV1lDMmlpTGV4Z2dYQ0ZaSHhkUVJ0bld6dFhtdVZZaGttODBvejN3d3R0NXZRX0prUmlmMEw1b21VX25Fa1ZiMWpac2FpcXNn?oc=5",
-     "title": "台股收跌947點！ 網見三大法人買賣驚：以為賣千億"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrZWI2OFB5OVN1V25XR0RSOHRscE1vT3BTWTc0Wjh0cDY2TjFOS1dzYnNGaHd2M1dfaXlkd1BCTFQ2ektDdGN3bE5rNkhxV2hXSmhfSzhB?oc=5",
-     "title": "台股尾盤急拉翻紅！ 網見外資操作嘆：鐵了心要走"
-    }
-   ],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-19",
-  "stock_id": "2419",
-  "name": "仲琦",
-  "close": 22.5,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 1,
-  "ma13_state": "空頭",
-  "tech": "空頭成立；13MA 空頭",
-  "chips": {
-   "inst_5d": 439,
-   "trust_5d": 0,
-   "data_date": "2026-11-19",
-   "margin_5d": -71,
-   "foreign_5d": 439,
-   "inst_5d_pct": 13.1,
-   "trust_streak": 0,
-   "foreign_streak": 2
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
   },
   "ret_5d": null,
   "mkt_ret_5d": null,
@@ -16280,48 +15893,35 @@
  },
  {
   "date": "2026-11-19",
-  "stock_id": "6223",
-  "name": "旺矽",
-  "close": 3955,
+  "stock_id": "3131",
+  "name": "弘塑",
+  "close": 1460,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
-  "four_score": 0,
-  "ma13_state": "中性",
-  "tech": "跌破13MA；13MA 中性",
+  "four_score": 1,
+  "ma13_state": "空頭",
+  "tech": "空頭成立；13MA 空頭",
   "chips": {
-   "inst_5d": 260,
-   "trust_5d": 640,
+   "inst_5d": -109,
+   "trust_5d": -113,
    "data_date": "2026-11-19",
-   "margin_5d": -145,
-   "foreign_5d": -380,
-   "inst_5d_pct": 3.7,
-   "trust_streak": 11,
-   "foreign_streak": -3
+   "margin_5d": -26,
+   "foreign_5d": 4,
+   "inst_5d_pct": -6.4,
+   "trust_streak": -4,
+   "foreign_streak": -2
   },
   "brokers": {
    "ups": 0,
    "downs": 0,
-   "items": [
-    {
-     "date": "2026-11-16",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0THZnZ2R4WlRfSHJFRXlzOHZUcFVEMTREdFlOczkwa0U0bW1uUHRORGZISlgwNUx0b3IzcXMwZnJfNjBmY3UwWm5Ua0VZdm1JZVZ6QWVRa2RYS0E0UGtXWFNKM0R2cl94eFVTQlB0YlUybHZiWVE?oc=5",
-     "title": "Factset 最新調查：旺矽(6223-TW)EPS預估上修至66.27元，預估目標價為7300元｜新聞快訊｜豐雲學堂",
-     "direction": "down"
-    },
-    {
-     "date": "2026-11-14",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FMHFkbVdIb1F1MGt1TEJ6LUZtNGZ1NV9ZRVFURVJUR1NMVUo2M09wNlBWWHVicDRwQnNSUlZtYjBCQWg1SUx1NFpMT0VqaWVDZ0xqa25sOGJLVlluWUJ5Mm94Tmk?oc=5",
-     "title": "鉅亨速報 - Factset 最新調查：旺矽(6223-TW)目標價調降至7677.5元，幅度約6.46%",
-     "direction": "down"
-    }
-   ],
-   "trend": "down",
+   "items": [],
+   "trend": "flat",
    "consensus": {
-    "date": "2026-11-16",
-    "target": 7300,
-    "direction": "down",
-    "change_pct": -4.9
+    "date": "2026-11-03",
+    "target": 3710,
+    "direction": "flat",
+    "change_pct": null
    }
   },
   "retail": {
@@ -16332,22 +15932,391 @@
    "heat_ratio": 0
   },
   "ebc": {
+   "count": 2,
+   "titles": [
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WdEdKN2l6OEg4akdkaU10cjlBWFMza28zUnRZUGJTbU5lcTRHVzFtU09ub1VDUGVVWENBWnVCOU5pQWxoemtjb0JwOENyUGhhaXRFTQ?oc=5",
+     "title": "興櫃：名超(4548)登興櫃，AI與先進封裝擴產帶動，前3季營收獲利超越去年全年"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yM1YtZHgwdWd2TnZXQzl1WUJjWlFrYlZmUlExNFNyZDNDSXh2eXZXZ1dwT05kN1Jpb1dic25EbEIwWVowLXdSblpFb2NVb3Y0dmNtS3hB?oc=5",
+     "title": "台股暴跌1500點！ 他喊「乾脆別護盤」網搖頭：選完就知道"
+    }
+   ],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-19",
+  "stock_id": "7717",
+  "name": "萊德光電-KY",
+  "close": 513,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 1,
+  "ma13_state": "多頭",
+  "tech": "飆股標記；13MA 多頭",
+  "chips": {
+   "inst_5d": 349,
+   "trust_5d": 0,
+   "data_date": "2026-11-19",
+   "margin_5d": 174,
+   "foreign_5d": 349,
+   "inst_5d_pct": 4.4,
+   "trust_streak": 0,
+   "foreign_streak": -2
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-19",
+  "stock_id": "6588",
+  "name": "東典光電",
+  "close": 64.5,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 1,
+  "ma13_state": "空頭",
+  "tech": "空頭成立；13MA 空頭",
+  "chips": {
+   "inst_5d": 23,
+   "trust_5d": 0,
+   "data_date": "2026-11-19",
+   "margin_5d": -40,
+   "foreign_5d": 23,
+   "inst_5d_pct": 1.4,
+   "trust_streak": 0,
+   "foreign_streak": -1
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-19",
+  "stock_id": "3704",
+  "name": "合勤控",
+  "close": 33.85,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 1,
+  "ma13_state": "中性",
+  "tech": "跌破13MA；13MA 中性",
+  "chips": {
+   "inst_5d": -1609,
+   "trust_5d": 0,
+   "data_date": "2026-11-19",
+   "margin_5d": 380,
+   "foreign_5d": -1609,
+   "inst_5d_pct": -4.7,
+   "trust_streak": 0,
+   "foreign_streak": 1
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-19",
+  "stock_id": "3228",
+  "name": "金麗科",
+  "close": 106,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 1,
+  "ma13_state": "空頭",
+  "tech": "空頭成立；13MA 空頭",
+  "chips": {
+   "inst_5d": -216,
+   "trust_5d": -32,
+   "data_date": "2026-11-19",
+   "margin_5d": 0,
+   "foreign_5d": -184,
+   "inst_5d_pct": -10.8,
+   "trust_streak": 0,
+   "foreign_streak": 1
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-19",
+  "stock_id": "0050",
+  "name": "元大台灣50",
+  "close": 90.2,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 1,
+  "ma13_state": "空頭",
+  "tech": "空頭成立；13MA 空頭",
+  "chips": {
+   "inst_5d": -215889,
+   "trust_5d": 21671,
+   "data_date": "2026-11-19",
+   "margin_5d": 22849,
+   "foreign_5d": -237560,
+   "inst_5d_pct": -13,
+   "trust_streak": 12,
+   "foreign_streak": -4
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 3,
+   "heat_ratio": 0.6
+  },
+  "ebc": {
    "count": 5,
    "titles": [
     {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14cmFydzhublpNa1BqV2xyUHdTQmZsbU9XQkpBMnJXVDk4eGhZTWZnZGNXVFZuczRPRTVENHd0QXFmN3dLUUhqMGhfdFlmaHBjY1VJUm53?oc=5",
-     "title": "旺矽、穩懋、創意單日漲近一成 00418A成分股輪流發動"
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qUndzQzRMRjBpQzhscGZEWnBxUUtqRDVPcmVvZXZpWVZLakVtS3JKSkJGRnl2NlBwMjBzcHVRNUVoSnZRVXJCeVZ0S044alp3QkxtUUJn?oc=5",
+     "title": "外資又賣台積電「5天大砍4.5萬張」 網見買賣超傻眼：又要砸盤了"
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYQXo0QmFpdUhITXRxSFZmaTBGbDZEWEJEUFBKZVJGbVJPWkJmdHZfQnZPN2VRdDhxTmc0RzEtWmdYZkZ3UWptQWdpNmt0eHpnYkJHcmp3?oc=5",
-     "title": "央行總裁出面喊話 台灣AI供應鏈地位不變！00418A更是鎖定下一批AI贏家"
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlbTkzSjFIV1lDMmlpTGV4Z2dYQ0ZaSHhkUVJ0bld6dFhtdVZZaGttODBvejN3d3R0NXZRX0prUmlmMEw1b21VX25Fa1ZiMWpac2FpcXNn?oc=5",
+     "title": "台股收跌947點！ 網見三大法人買賣驚：以為賣千億"
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1URXhIUE1hcGFtNWx5Sldack1oZmFDaFc1cU5KNkozODIwNXA2b0ZZd3BXMEY5V0RLdk1abjdQMUR1Z2NSWnhVbGtXa1ZocklsWTR5VzVn?oc=5",
-     "title": "台股千點震盪「堅守4萬點」 法人：最恐慌時間已過了"
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrZWI2OFB5OVN1V25XR0RSOHRscE1vT3BTWTc0Wjh0cDY2TjFOS1dzYnNGaHd2M1dfaXlkd1BCTFQ2ektDdGN3bE5rNkhxV2hXSmhfSzhB?oc=5",
+     "title": "台股尾盤急拉翻紅！ 網見外資操作嘆：鐵了心要走"
     }
    ],
-   "in_title": 1
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-19",
+  "stock_id": "2419",
+  "name": "仲琦",
+  "close": 22.5,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 1,
+  "ma13_state": "空頭",
+  "tech": "空頭成立；13MA 空頭",
+  "chips": {
+   "inst_5d": 439,
+   "trust_5d": 0,
+   "data_date": "2026-11-19",
+   "margin_5d": -71,
+   "foreign_5d": 439,
+   "inst_5d_pct": 13.1,
+   "trust_streak": 0,
+   "foreign_streak": 2
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-19",
+  "stock_id": "3138",
+  "name": "耀登",
+  "close": 72.3,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 1,
+  "ma13_state": "空頭",
+  "tech": "空頭成立、跌破13MA；13MA 空頭",
+  "chips": {
+   "inst_5d": -320,
+   "trust_5d": 0,
+   "data_date": "2026-11-19",
+   "margin_5d": -25,
+   "foreign_5d": -320,
+   "inst_5d_pct": -14.4,
+   "trust_streak": 0,
+   "foreign_streak": -1
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-19",
+  "stock_id": "6271",
+  "name": "同欣電",
+  "close": 177,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 0,
+  "ma13_state": "空頭",
+  "tech": "空頭成立；13MA 空頭",
+  "chips": {
+   "inst_5d": -2272,
+   "trust_5d": 1333,
+   "data_date": "2026-11-19",
+   "margin_5d": -17,
+   "foreign_5d": -3605,
+   "inst_5d_pct": -10.1,
+   "trust_streak": 9,
+   "foreign_streak": -7
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
   },
   "ret_5d": null,
   "mkt_ret_5d": null,
@@ -16694,31 +16663,49 @@
  },
  {
   "date": "2026-11-19",
-  "stock_id": "6271",
-  "name": "同欣電",
-  "close": 177,
+  "stock_id": "6223",
+  "name": "旺矽",
+  "close": 3955,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
   "four_score": 0,
-  "ma13_state": "空頭",
-  "tech": "空頭成立；13MA 空頭",
+  "ma13_state": "中性",
+  "tech": "跌破13MA；13MA 中性",
   "chips": {
-   "inst_5d": -2272,
-   "trust_5d": 1333,
+   "inst_5d": 260,
+   "trust_5d": 640,
    "data_date": "2026-11-19",
-   "margin_5d": -17,
-   "foreign_5d": -3605,
-   "inst_5d_pct": -10.1,
-   "trust_streak": 9,
-   "foreign_streak": -7
+   "margin_5d": -145,
+   "foreign_5d": -380,
+   "inst_5d_pct": 3.7,
+   "trust_streak": 11,
+   "foreign_streak": -3
   },
   "brokers": {
    "ups": 0,
    "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
+   "items": [
+    {
+     "date": "2026-11-16",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0THZnZ2R4WlRfSHJFRXlzOHZUcFVEMTREdFlOczkwa0U0bW1uUHRORGZISlgwNUx0b3IzcXMwZnJfNjBmY3UwWm5Ua0VZdm1JZVZ6QWVRa2RYS0E0UGtXWFNKM0R2cl94eFVTQlB0YlUybHZiWVE?oc=5",
+     "title": "Factset 最新調查：旺矽(6223-TW)EPS預估上修至66.27元，預估目標價為7300元｜新聞快訊｜豐雲學堂",
+     "direction": "down"
+    },
+    {
+     "date": "2026-11-14",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FMHFkbVdIb1F1MGt1TEJ6LUZtNGZ1NV9ZRVFURVJUR1NMVUo2M09wNlBWWHVicDRwQnNSUlZtYjBCQWg1SUx1NFpMT0VqaWVDZ0xqa25sOGJLVlluWUJ5Mm94Tmk?oc=5",
+     "title": "鉅亨速報 - Factset 最新調查：旺矽(6223-TW)目標價調降至7677.5元，幅度約6.46%",
+     "direction": "down"
+    }
+   ],
+   "trend": "down",
+   "consensus": {
+    "date": "2026-11-16",
+    "target": 7300,
+    "direction": "down",
+    "change_pct": -4.9
+   }
   },
   "retail": {
    "hot": false,
@@ -16728,9 +16715,22 @@
    "heat_ratio": 0
   },
   "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
+   "count": 5,
+   "titles": [
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14cmFydzhublpNa1BqV2xyUHdTQmZsbU9XQkpBMnJXVDk4eGhZTWZnZGNXVFZuczRPRTVENHd0QXFmN3dLUUhqMGhfdFlmaHBjY1VJUm53?oc=5",
+     "title": "旺矽、穩懋、創意單日漲近一成 00418A成分股輪流發動"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYQXo0QmFpdUhITXRxSFZmaTBGbDZEWEJEUFBKZVJGbVJPWkJmdHZfQnZPN2VRdDhxTmc0RzEtWmdYZkZ3UWptQWdpNmt0eHpnYkJHcmp3?oc=5",
+     "title": "央行總裁出面喊話 台灣AI供應鏈地位不變！00418A更是鎖定下一批AI贏家"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1URXhIUE1hcGFtNWx5Sldack1oZmFDaFc1cU5KNkozODIwNXA2b0ZZd3BXMEY5V0RLdk1abjdQMUR1Z2NSWnhVbGtXa1ZocklsWTR5VzVn?oc=5",
+     "title": "台股千點震盪「堅守4萬點」 法人：最恐慌時間已過了"
+    }
+   ],
+   "in_title": 1
   },
   "ret_5d": null,
   "mkt_ret_5d": null,
@@ -17113,6 +17113,96 @@
  },
  {
   "date": "2026-11-18",
+  "stock_id": "3704",
+  "name": "合勤控",
+  "close": 36,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 3,
+  "ma13_state": "多頭",
+  "tech": "四維黑馬 3/4；13MA 多頭",
+  "chips": {
+   "inst_5d": -3287,
+   "trust_5d": 0,
+   "data_date": "2026-11-18",
+   "margin_5d": 681,
+   "foreign_5d": -3287,
+   "inst_5d_pct": -11.6,
+   "trust_streak": 0,
+   "foreign_streak": -1
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-18",
+  "stock_id": "6588",
+  "name": "東典光電",
+  "close": 71.6,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 3,
+  "ma13_state": "中性",
+  "tech": "四維黑馬 3/4；13MA 中性",
+  "chips": {
+   "inst_5d": 129,
+   "trust_5d": 0,
+   "data_date": "2026-11-18",
+   "margin_5d": -8,
+   "foreign_5d": 129,
+   "inst_5d_pct": 7.9,
+   "trust_streak": 0,
+   "foreign_streak": 2
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-18",
   "stock_id": "2454",
   "name": "聯發科",
   "close": 3940,
@@ -17171,51 +17261,6 @@
  },
  {
   "date": "2026-11-18",
-  "stock_id": "6588",
-  "name": "東典光電",
-  "close": 71.6,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 3,
-  "ma13_state": "中性",
-  "tech": "四維黑馬 3/4；13MA 中性",
-  "chips": {
-   "inst_5d": 129,
-   "trust_5d": 0,
-   "data_date": "2026-11-18",
-   "margin_5d": -8,
-   "foreign_5d": 129,
-   "inst_5d_pct": 7.9,
-   "trust_streak": 0,
-   "foreign_streak": 2
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-18",
   "stock_id": "6442",
   "name": "光盛",
   "close": 1065,
@@ -17233,51 +17278,6 @@
    "foreign_5d": 160,
    "inst_5d_pct": 0.9,
    "trust_streak": -2,
-   "foreign_streak": -1
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-18",
-  "stock_id": "3704",
-  "name": "合勤控",
-  "close": 36,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 3,
-  "ma13_state": "多頭",
-  "tech": "四維黑馬 3/4；13MA 多頭",
-  "chips": {
-   "inst_5d": -3287,
-   "trust_5d": 0,
-   "data_date": "2026-11-18",
-   "margin_5d": 681,
-   "foreign_5d": -3287,
-   "inst_5d_pct": -11.6,
-   "trust_streak": 0,
    "foreign_streak": -1
   },
   "brokers": {
@@ -17374,151 +17374,6 @@
     }
    ],
    "in_title": 3
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-18",
-  "stock_id": "2880",
-  "name": "華南金",
-  "close": 48.2,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 2,
-  "ma13_state": "中性",
-  "tech": "跌破13MA；13MA 中性",
-  "chips": {
-   "inst_5d": -6568,
-   "trust_5d": -3665,
-   "data_date": "2026-11-18",
-   "margin_5d": -145,
-   "foreign_5d": -2903,
-   "inst_5d_pct": -8.2,
-   "trust_streak": 2,
-   "foreign_streak": -1
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-18",
-  "stock_id": "0056",
-  "name": "元大高股息",
-  "close": 49.48,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 2,
-  "ma13_state": "空頭",
-  "tech": "空頭成立；13MA 空頭",
-  "chips": {
-   "inst_5d": -19027,
-   "trust_5d": 3089,
-   "data_date": "2026-11-18",
-   "margin_5d": 71,
-   "foreign_5d": -22116,
-   "inst_5d_pct": -5.8,
-   "trust_streak": 3,
-   "foreign_streak": 1
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-18",
-  "stock_id": "6510",
-  "name": "精測",
-  "close": 2915,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 2,
-  "ma13_state": "多頭",
-  "tech": "多頭成立、站上13MA；13MA 多頭",
-  "chips": {
-   "inst_5d": 930,
-   "trust_5d": 814,
-   "data_date": "2026-11-18",
-   "margin_5d": -139,
-   "foreign_5d": 116,
-   "inst_5d_pct": 16.9,
-   "trust_streak": 2,
-   "foreign_streak": -1
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "flat",
-   "consensus": {
-    "date": "2026-10-28",
-    "target": 4187.5,
-    "direction": "flat",
-    "change_pct": null
-   }
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 1,
-   "titles": [
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yTklPV2tsd0pIaXJlNy15WFlMSnV0RC03elhHMGFvTWNMSkktLU52U2hueDlIa0NNLVRrUlFacUMtUXJubXZFRkQ3NHRBVnp2dlRscA?oc=5",
-     "title": "基金：兆豐00913成分股調整3進3出今收盤後生效，納入南亞科、全新、精材"
-    }
-   ],
-   "in_title": 0
   },
   "ret_5d": null,
   "mkt_ret_5d": null,
@@ -17642,6 +17497,106 @@
  },
  {
   "date": "2026-11-18",
+  "stock_id": "6510",
+  "name": "精測",
+  "close": 2915,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 2,
+  "ma13_state": "多頭",
+  "tech": "多頭成立、站上13MA；13MA 多頭",
+  "chips": {
+   "inst_5d": 930,
+   "trust_5d": 814,
+   "data_date": "2026-11-18",
+   "margin_5d": -139,
+   "foreign_5d": 116,
+   "inst_5d_pct": 16.9,
+   "trust_streak": 2,
+   "foreign_streak": -1
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "flat",
+   "consensus": {
+    "date": "2026-10-28",
+    "target": 4187.5,
+    "direction": "flat",
+    "change_pct": null
+   }
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 1,
+   "titles": [
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yTklPV2tsd0pIaXJlNy15WFlMSnV0RC03elhHMGFvTWNMSkktLU52U2hueDlIa0NNLVRrUlFacUMtUXJubXZFRkQ3NHRBVnp2dlRscA?oc=5",
+     "title": "基金：兆豐00913成分股調整3進3出今收盤後生效，納入南亞科、全新、精材"
+    }
+   ],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-18",
+  "stock_id": "0056",
+  "name": "元大高股息",
+  "close": 49.48,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 2,
+  "ma13_state": "空頭",
+  "tech": "空頭成立；13MA 空頭",
+  "chips": {
+   "inst_5d": -19027,
+   "trust_5d": 3089,
+   "data_date": "2026-11-18",
+   "margin_5d": 71,
+   "foreign_5d": -22116,
+   "inst_5d_pct": -5.8,
+   "trust_streak": 3,
+   "foreign_streak": 1
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-18",
   "stock_id": "2886",
   "name": "兆豐金",
   "close": 52.6,
@@ -17700,24 +17655,24 @@
  },
  {
   "date": "2026-11-18",
-  "stock_id": "3138",
-  "name": "耀登",
-  "close": 80.3,
+  "stock_id": "2880",
+  "name": "華南金",
+  "close": 48.2,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
   "four_score": 2,
   "ma13_state": "中性",
-  "tech": "站上13MA；13MA 中性",
+  "tech": "跌破13MA；13MA 中性",
   "chips": {
-   "inst_5d": 327,
-   "trust_5d": 0,
+   "inst_5d": -6568,
+   "trust_5d": -3665,
    "data_date": "2026-11-18",
-   "margin_5d": -59,
-   "foreign_5d": 327,
-   "inst_5d_pct": 9.1,
-   "trust_streak": 0,
-   "foreign_streak": 2
+   "margin_5d": -145,
+   "foreign_5d": -2903,
+   "inst_5d_pct": -8.2,
+   "trust_streak": 2,
+   "foreign_streak": -1
   },
   "brokers": {
    "ups": 0,
@@ -17745,221 +17700,24 @@
  },
  {
   "date": "2026-11-18",
-  "stock_id": "3105",
-  "name": "穩懋",
-  "close": 462.5,
+  "stock_id": "3138",
+  "name": "耀登",
+  "close": 80.3,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
-  "four_score": 1,
-  "ma13_state": "空頭",
-  "tech": "空頭成立；13MA 空頭",
+  "four_score": 2,
+  "ma13_state": "中性",
+  "tech": "站上13MA；13MA 中性",
   "chips": {
-   "inst_5d": 3293,
-   "trust_5d": 2157,
-   "data_date": "2026-11-17",
-   "margin_5d": 1333,
-   "foreign_5d": 1136,
-   "inst_5d_pct": 1.8,
-   "trust_streak": 7,
-   "foreign_streak": -1
-  },
-  "brokers": {
-   "ups": 2,
-   "downs": 0,
-   "items": [
-    {
-     "date": "2026-11-01",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xeUw1STJnVXd3V2Z2YTg1SE9jZkhaR251Y195WnVvUXhNa0o5bG5RUEZkWlk0NFpINlZZdktpamJucU53TmhFcEE1ZGZiMVVYS2tMazV3aEMyWlo4VC1RSXhGQjFjTkJBMUxmTVBLNlp1Z2QwY2pPTmVxU2VRQQ?oc=5",
-     "title": "鉅亨速報 - Factset 最新調查：穩懋(3105-TW)EPS預估上修至11.7元，預估目標價為675元",
-     "direction": "up"
-    },
-    {
-     "date": "2026-10-30",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwcGtWcVBWZFd6UlFfVU40V2I4eWktZ25aenFWVXJ1eEN4MWhueDlMX01jVXA2RFRaaHlKZWxjR3M2Y1VGYVgzd0t2RDMzVG1YeXN0ZDFTX1prZVnSAWBBVV95cUxNOGFhd3Z5TFBWaFdUWC1CU1ZxMWl2NmZ4bUdlSkoyNk5fTnJSaHBuVGNxakllUXRzU24xVEVRb25ONVlTRkNQRE5RQUN0TXNuSG1jYXlRcE1pdnh4djVidmc?oc=5",
-     "title": "財報亮麗、展望佳 法人調高穩懋獲利預估值及目標價",
-     "direction": "up"
-    },
-    {
-     "date": "2026-10-29",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DQ1pqZWtVaE80QXRYcUN1czZuX2ZUR0NERjRMRTlGREhYb2ZxQVd2V3BXU1VuR3lJcWNpWFJsSTViZDVINi02UXRoMldPeHc?oc=5",
-     "title": "鉅亨速報 - Factset 最新調查：穩懋(3105-TW)目標價調升至474.5元，幅度約6.75%",
-     "direction": "up"
-    }
-   ],
-   "trend": "up",
-   "consensus": {
-    "date": "2026-11-01",
-    "target": 675,
-    "direction": "up",
-    "change_pct": 42.3
-   }
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 3,
-   "titles": [
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14cmFydzhublpNa1BqV2xyUHdTQmZsbU9XQkpBMnJXVDk4eGhZTWZnZGNXVFZuczRPRTVENHd0QXFmN3dLUUhqMGhfdFlmaHBjY1VJUm53?oc=5",
-     "title": "旺矽、穩懋、創意單日漲近一成 00418A成分股輪流發動"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QTUVfNGcwbjhGQzE5TmpwbnNUQ0tNOTBjOFBJYi1lUFRTUk5iTmx4bDFXLUlHZ09SRGhIS3JpbXJnMXdXbDcyRkxwSktXTTR5WTFtT0xB?oc=5",
-     "title": "千點殺盤撿便宜！00418A加碼5檔 隔天站回10元搶先反彈"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPNjRzYzZjWFRQWDQ2MW9wbG1QUjVuelp4aXhnNkNKQ3VnTFlSUWhFQ3o0eHlDSnpLUzJVQWxhMEs0ckxtSVVxaHY3RlNJa3dmeFhpRThEZkFNUQ?oc=5",
-     "title": "國內財經：櫃買中心推半導體生態圈精選30指數， 信驊、旺矽、群聯入列前十大"
-    }
-   ],
-   "in_title": 1
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-18",
-  "stock_id": "1303",
-  "name": "南亞",
-  "close": 253.5,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 1,
-  "ma13_state": "空頭",
-  "tech": "空頭成立；13MA 空頭",
-  "chips": {
-   "inst_5d": -38909,
-   "trust_5d": 14307,
-   "data_date": "2026-11-18",
-   "margin_5d": 1729,
-   "foreign_5d": -53216,
-   "inst_5d_pct": -6.6,
-   "trust_streak": 1,
-   "foreign_streak": -6
-  },
-  "brokers": {
-   "ups": 1,
-   "downs": 0,
-   "items": [
-    {
-     "date": "2026-10-29",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQZktVaTZxYkhuTDZQSUxoT21QV2ljVDZURVlHenhFRE1qUWloNjVETEVvTDBidlpQWml3ZHUxcmtnaDhDd1h2RU05SzhKU3dHSjdyaHpPRWh2UdIBX0FVX3lxTE4zRklnWE9yQ2ZFSDcwM01mN0pBeWRkdWpDYjhaaFVwTi1uQ0doYmhtRnVfUUQzbjhDTXpwamZWRmZjVUh6aEt1UDZpVkdxMHpoalROWnYxdmo0ajFKdDZJ?oc=5",
-     "title": "本業、業外皆美 法人調高南亞獲利預估值及目標價",
-     "direction": "up"
-    }
-   ],
-   "trend": "mixed",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 1,
-   "heat_ratio": 0.7
-  },
-  "ebc": {
-   "count": 39,
-   "titles": [
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yTklPV2tsd0pIaXJlNy15WFlMSnV0RC03elhHMGFvTWNMSkktLU52U2hueDlIa0NNLVRrUlFacUMtUXJubXZFRkQ3NHRBVnp2dlRscA?oc=5",
-     "title": "基金：兆豐00913成分股調整3進3出今收盤後生效，納入南亞科、全新、精材"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QTUVfNGcwbjhGQzE5TmpwbnNUQ0tNOTBjOFBJYi1lUFRTUk5iTmx4bDFXLUlHZ09SRGhIS3JpbXJnMXdXbDcyRkxwSktXTTR5WTFtT0xB?oc=5",
-     "title": "千點殺盤撿便宜！00418A加碼5檔 隔天站回10元搶先反彈"
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNcjd2WmFyVVNxcmMwZG1ZQ1VqMnFscUNTaTd5eWMzZldtcHVDY05ldzZVd050ejN3Q2JLa095XzVwWndDa0tmeG1IT3gzSFFMM1VTemRB?oc=5",
-     "title": "台股跌832點！ 資安股狂奔 「這3檔」逆勢攻漲停"
-    }
-   ],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-18",
-  "stock_id": "00878",
-  "name": "國泰永續高股息",
-  "close": 30.65,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 1,
-  "ma13_state": "空頭",
-  "tech": "空頭成立；13MA 空頭",
-  "chips": {
-   "inst_5d": -15123,
-   "trust_5d": 2000,
-   "data_date": "2026-11-18",
-   "margin_5d": 4322,
-   "foreign_5d": -17123,
-   "inst_5d_pct": -2.6,
-   "trust_streak": 0,
-   "foreign_streak": -1
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null
-  },
-  "retail": {
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "posts_7d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "count": 1,
-   "titles": [
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FbUxNbk1rVGRYWEl4VmZTLWxYZ05jUXdDZDFLRGFPbzBkQXNGTkRxcXA2S0lCUjQ3dGRIWm0zMENlY2VHUV9EUzNsaWI1NzdVcXRSRw?oc=5",
-     "title": "基金：27檔台股ETF本周迎除息潮，00878受益人數上周再增2.6萬人今最後買進日"
-    }
-   ],
-   "in_title": 0
-  },
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
-  "date": "2026-11-18",
-  "stock_id": "7717",
-  "name": "萊德光電-KY",
-  "close": 570,
-  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
-  "level": 0,
-  "bias": "none",
-  "four_score": 1,
-  "ma13_state": "多頭",
-  "tech": "飆股標記；13MA 多頭",
-  "chips": {
-   "inst_5d": 436,
+   "inst_5d": 327,
    "trust_5d": 0,
    "data_date": "2026-11-18",
-   "margin_5d": 105,
-   "foreign_5d": 436,
-   "inst_5d_pct": 4.7,
+   "margin_5d": -59,
+   "foreign_5d": 327,
+   "inst_5d_pct": 9.1,
    "trust_streak": 0,
-   "foreign_streak": -1
+   "foreign_streak": 2
   },
   "brokers": {
    "ups": 0,
@@ -18050,6 +17808,96 @@
  },
  {
   "date": "2026-11-18",
+  "stock_id": "2313",
+  "name": "華通",
+  "close": 187.5,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 1,
+  "ma13_state": "多頭",
+  "tech": "多頭成立、站上13MA；13MA 多頭",
+  "chips": {
+   "inst_5d": -296,
+   "trust_5d": -39,
+   "data_date": "2026-11-18",
+   "margin_5d": 3256,
+   "foreign_5d": -257,
+   "inst_5d_pct": -0.1,
+   "trust_streak": 1,
+   "foreign_streak": -4
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "flat",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-18",
+  "stock_id": "7717",
+  "name": "萊德光電-KY",
+  "close": 570,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 1,
+  "ma13_state": "多頭",
+  "tech": "飆股標記；13MA 多頭",
+  "chips": {
+   "inst_5d": 436,
+   "trust_5d": 0,
+   "data_date": "2026-11-18",
+   "margin_5d": 105,
+   "foreign_5d": 436,
+   "inst_5d_pct": 4.7,
+   "trust_streak": 0,
+   "foreign_streak": -1
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-18",
   "stock_id": "5880",
   "name": "合庫金",
   "close": 27.5,
@@ -18100,30 +17948,30 @@
  },
  {
   "date": "2026-11-18",
-  "stock_id": "2313",
-  "name": "華通",
-  "close": 187.5,
+  "stock_id": "00878",
+  "name": "國泰永續高股息",
+  "close": 30.65,
   "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
   "level": 0,
   "bias": "none",
   "four_score": 1,
-  "ma13_state": "多頭",
-  "tech": "多頭成立、站上13MA；13MA 多頭",
+  "ma13_state": "空頭",
+  "tech": "空頭成立；13MA 空頭",
   "chips": {
-   "inst_5d": -296,
-   "trust_5d": -39,
+   "inst_5d": -15123,
+   "trust_5d": 2000,
    "data_date": "2026-11-18",
-   "margin_5d": 3256,
-   "foreign_5d": -257,
-   "inst_5d_pct": -0.1,
-   "trust_streak": 1,
-   "foreign_streak": -4
+   "margin_5d": 4322,
+   "foreign_5d": -17123,
+   "inst_5d_pct": -2.6,
+   "trust_streak": 0,
+   "foreign_streak": -1
   },
   "brokers": {
    "ups": 0,
    "downs": 0,
    "items": [],
-   "trend": "flat",
+   "trend": "none",
    "consensus": null
   },
   "retail": {
@@ -18134,9 +17982,161 @@
    "heat_ratio": 0
   },
   "ebc": {
-   "count": 0,
-   "titles": [],
+   "count": 1,
+   "titles": [
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FbUxNbk1rVGRYWEl4VmZTLWxYZ05jUXdDZDFLRGFPbzBkQXNGTkRxcXA2S0lCUjQ3dGRIWm0zMENlY2VHUV9EUzNsaWI1NzdVcXRSRw?oc=5",
+     "title": "基金：27檔台股ETF本周迎除息潮，00878受益人數上周再增2.6萬人今最後買進日"
+    }
+   ],
    "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-18",
+  "stock_id": "1303",
+  "name": "南亞",
+  "close": 253.5,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 1,
+  "ma13_state": "空頭",
+  "tech": "空頭成立；13MA 空頭",
+  "chips": {
+   "inst_5d": -38909,
+   "trust_5d": 14307,
+   "data_date": "2026-11-18",
+   "margin_5d": 1729,
+   "foreign_5d": -53216,
+   "inst_5d_pct": -6.6,
+   "trust_streak": 1,
+   "foreign_streak": -6
+  },
+  "brokers": {
+   "ups": 1,
+   "downs": 0,
+   "items": [
+    {
+     "date": "2026-10-29",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQZktVaTZxYkhuTDZQSUxoT21QV2ljVDZURVlHenhFRE1qUWloNjVETEVvTDBidlpQWml3ZHUxcmtnaDhDd1h2RU05SzhKU3dHSjdyaHpPRWh2UdIBX0FVX3lxTE4zRklnWE9yQ2ZFSDcwM01mN0pBeWRkdWpDYjhaaFVwTi1uQ0doYmhtRnVfUUQzbjhDTXpwamZWRmZjVUh6aEt1UDZpVkdxMHpoalROWnYxdmo0ajFKdDZJ?oc=5",
+     "title": "本業、業外皆美 法人調高南亞獲利預估值及目標價",
+     "direction": "up"
+    }
+   ],
+   "trend": "mixed",
+   "consensus": null
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 1,
+   "heat_ratio": 0.7
+  },
+  "ebc": {
+   "count": 39,
+   "titles": [
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yTklPV2tsd0pIaXJlNy15WFlMSnV0RC03elhHMGFvTWNMSkktLU52U2hueDlIa0NNLVRrUlFacUMtUXJubXZFRkQ3NHRBVnp2dlRscA?oc=5",
+     "title": "基金：兆豐00913成分股調整3進3出今收盤後生效，納入南亞科、全新、精材"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QTUVfNGcwbjhGQzE5TmpwbnNUQ0tNOTBjOFBJYi1lUFRTUk5iTmx4bDFXLUlHZ09SRGhIS3JpbXJnMXdXbDcyRkxwSktXTTR5WTFtT0xB?oc=5",
+     "title": "千點殺盤撿便宜！00418A加碼5檔 隔天站回10元搶先反彈"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNcjd2WmFyVVNxcmMwZG1ZQ1VqMnFscUNTaTd5eWMzZldtcHVDY05ldzZVd050ejN3Q2JLa095XzVwWndDa0tmeG1IT3gzSFFMM1VTemRB?oc=5",
+     "title": "台股跌832點！ 資安股狂奔 「這3檔」逆勢攻漲停"
+    }
+   ],
+   "in_title": 0
+  },
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "date": "2026-11-18",
+  "stock_id": "3105",
+  "name": "穩懋",
+  "close": 462.5,
+  "signal": "🟡 只有技術訊號，籌碼與情緒沒有明顯配合",
+  "level": 0,
+  "bias": "none",
+  "four_score": 1,
+  "ma13_state": "空頭",
+  "tech": "空頭成立；13MA 空頭",
+  "chips": {
+   "inst_5d": 3293,
+   "trust_5d": 2157,
+   "data_date": "2026-11-17",
+   "margin_5d": 1333,
+   "foreign_5d": 1136,
+   "inst_5d_pct": 1.8,
+   "trust_streak": 7,
+   "foreign_streak": -1
+  },
+  "brokers": {
+   "ups": 2,
+   "downs": 0,
+   "items": [
+    {
+     "date": "2026-11-01",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xeUw1STJnVXd3V2Z2YTg1SE9jZkhaR251Y195WnVvUXhNa0o5bG5RUEZkWlk0NFpINlZZdktpamJucU53TmhFcEE1ZGZiMVVYS2tMazV3aEMyWlo4VC1RSXhGQjFjTkJBMUxmTVBLNlp1Z2QwY2pPTmVxU2VRQQ?oc=5",
+     "title": "鉅亨速報 - Factset 最新調查：穩懋(3105-TW)EPS預估上修至11.7元，預估目標價為675元",
+     "direction": "up"
+    },
+    {
+     "date": "2026-10-30",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwcGtWcVBWZFd6UlFfVU40V2I4eWktZ25aenFWVXJ1eEN4MWhueDlMX01jVXA2RFRaaHlKZWxjR3M2Y1VGYVgzd0t2RDMzVG1YeXN0ZDFTX1prZVnSAWBBVV95cUxNOGFhd3Z5TFBWaFdUWC1CU1ZxMWl2NmZ4bUdlSkoyNk5fTnJSaHBuVGNxakllUXRzU24xVEVRb25ONVlTRkNQRE5RQUN0TXNuSG1jYXlRcE1pdnh4djVidmc?oc=5",
+     "title": "財報亮麗、展望佳 法人調高穩懋獲利預估值及目標價",
+     "direction": "up"
+    },
+    {
+     "date": "2026-10-29",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DQ1pqZWtVaE80QXRYcUN1czZuX2ZUR0NERjRMRTlGREhYb2ZxQVd2V3BXU1VuR3lJcWNpWFJsSTViZDVINi02UXRoMldPeHc?oc=5",
+     "title": "鉅亨速報 - Factset 最新調查：穩懋(3105-TW)目標價調升至474.5元，幅度約6.75%",
+     "direction": "up"
+    }
+   ],
+   "trend": "up",
+   "consensus": {
+    "date": "2026-11-01",
+    "target": 675,
+    "direction": "up",
+    "change_pct": 42.3
+   }
+  },
+  "retail": {
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "posts_7d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "count": 3,
+   "titles": [
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14cmFydzhublpNa1BqV2xyUHdTQmZsbU9XQkpBMnJXVDk4eGhZTWZnZGNXVFZuczRPRTVENHd0QXFmN3dLUUhqMGhfdFlmaHBjY1VJUm53?oc=5",
+     "title": "旺矽、穩懋、創意單日漲近一成 00418A成分股輪流發動"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QTUVfNGcwbjhGQzE5TmpwbnNUQ0tNOTBjOFBJYi1lUFRTUk5iTmx4bDFXLUlHZ09SRGhIS3JpbXJnMXdXbDcyRkxwSktXTTR5WTFtT0xB?oc=5",
+     "title": "千點殺盤撿便宜！00418A加碼5檔 隔天站回10元搶先反彈"
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPNjRzYzZjWFRQWDQ2MW9wbG1QUjVuelp4aXhnNkNKQ3VnTFlSUWhFQ3o0eHlDSnpLUzJVQWxhMEs0ckxtSVVxaHY3RlNJa3dmeFhpRThEZkFNUQ?oc=5",
+     "title": "國內財經：櫃買中心推半導體生態圈精選30指數， 信驊、旺矽、群聯入列前十大"
+    }
+   ],
+   "in_title": 1
   },
   "ret_5d": null,
   "mkt_ret_5d": null,
