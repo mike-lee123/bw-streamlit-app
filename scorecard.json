@@ -155,7 +155,7 @@
    "n_20d": 14,
    "avg_excess_20d": 7.31,
    "hit_rate_20d": 71,
-   "n_total": 17
+   "n_total": 18
   },
   {
    "broker": "法人",
@@ -187,7 +187,7 @@
    "n_20d": 3,
    "avg_excess_20d": -0.74,
    "hit_rate_20d": 67,
-   "n_total": 10
+   "n_total": 11
   },
   {
    "broker": "外資",
@@ -238,10 +238,18 @@
    "n_total": 2
   },
   {
-   "broker": "花旗",
-   "direction": "up",
+   "broker": "高盛",
+   "direction": "down",
    "n_20d": 1,
-   "avg_excess_20d": 3.0,
+   "avg_excess_20d": -0.92,
+   "hit_rate_20d": 100,
+   "n_total": 1
+  },
+  {
+   "broker": "小摩",
+   "direction": "down",
+   "n_20d": 1,
+   "avg_excess_20d": -13.15,
    "hit_rate_20d": 100,
    "n_total": 1
   },
@@ -254,11 +262,11 @@
    "n_total": 1
   },
   {
-   "broker": "日系外資",
+   "broker": "花旗",
    "direction": "up",
    "n_20d": 1,
-   "avg_excess_20d": -6.2,
-   "hit_rate_20d": 0,
+   "avg_excess_20d": 3.0,
+   "hit_rate_20d": 100,
    "n_total": 1
   },
   {
@@ -270,6 +278,14 @@
    "n_total": 1
   },
   {
+   "broker": "日系外資",
+   "direction": "up",
+   "n_20d": 1,
+   "avg_excess_20d": -6.2,
+   "hit_rate_20d": 0,
+   "n_total": 1
+  },
+  {
    "broker": "歐系外資",
    "direction": "up",
    "n_20d": 1,
@@ -278,28 +294,12 @@
    "n_total": 1
   },
   {
-   "broker": "小摩",
-   "direction": "down",
-   "n_20d": 1,
-   "avg_excess_20d": -13.15,
-   "hit_rate_20d": 100,
-   "n_total": 1
-  },
-  {
-   "broker": "高盛",
-   "direction": "down",
-   "n_20d": 1,
-   "avg_excess_20d": -0.92,
-   "hit_rate_20d": 100,
-   "n_total": 1
-  },
-  {
-   "broker": "大和",
+   "broker": "花旗",
    "direction": "down",
    "n_20d": 0,
    "avg_excess_20d": null,
    "hit_rate_20d": null,
-   "n_total": 1
+   "n_total": 2
   },
   {
    "broker": "美系外資",
@@ -320,6 +320,14 @@
   {
    "broker": "富邦",
    "direction": "up",
+   "n_20d": 0,
+   "avg_excess_20d": null,
+   "hit_rate_20d": null,
+   "n_total": 1
+  },
+  {
+   "broker": "大和",
+   "direction": "down",
    "n_20d": 0,
    "avg_excess_20d": null,
    "hit_rate_20d": null,
