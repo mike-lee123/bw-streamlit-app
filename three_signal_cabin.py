@@ -35,7 +35,10 @@
         加碼量 ≤ 首筆，虧損中的部位絕不加碼。
   減碼警訊：爆量（≥ 5 日均量 2 倍）長上影線，或 MACD 柱狀體連 2 根縮短。
 
-五、掃描頁的「卡關」與「接近度」（只用來排序觀察名單，不是進場訊號）
+五、掃描範圍與「卡關」「接近度」（只用來排序觀察名單，不是進場訊號）
+  掃描清單：全部上市櫃（可選市場與類別：股票、創新板、ETF、ETN、特別股、TDR；預設股票＋創新板＋ETF），
+    用 yfinance 每批 100 檔下載近一年日 K，同一天只下載一次；最後交易日比全體早 7 天以上（停牌、下市）略過。
+    也可選戰略分組或自訂代號（逐檔抓近兩年日 K）。
   今天卡在哪一關：每個條件今天有幾檔通過，點出通過最少的兩項。
   接近度 0～100：每個開啟的條件各給 0～1 分，條件平均佔 80%，有開啟的濾網通過比例佔 20%。
     C1 剛翻正還沒滿 2 根 0.75；翻正後縮回 0.4；翻正超過 5 天 0.3；仍為負但連 2 根回升 0.4、回升 1 根 0.2。
@@ -525,7 +528,7 @@ def snapshot(code: str, d: pd.DataFrame, p: Params) -> dict:
   mark = lambda x: "✅" if bool(x) else "❌"
   score, gaps = closeness(d, p)
   hits = sig[sig].index
-  last_sig = str(hits[-1].date()) if len(hits) else "近兩年無"
+  last_sig = str(hits[-1].date()) if len(hits) else "期間內無"
   ago = int(len(d) - 1 - d.index.get_loc(hits[-1])) if len(hits) else None
   return {
       "狀態": status, "代號": code, "收盤": float(last["Close"]),
@@ -688,7 +691,9 @@ def _prepare(df: pd.DataFrame, p: Params, market: pd.DataFrame) -> pd.DataFrame:
   return attach_market(add_indicators(df, p), market)
 
 
-def render_three_signal_cabin(fetch: Callable, groups: Dict[str, List[str]], names: Dict[str, str]):
+def render_three_signal_cabin(fetch: Callable, groups: Dict[str, List[str]], names: Dict[str, str],
+                              universe: Optional[Callable] = None):
+  """universe：回傳 {代號: {name, market, suffix, type}} 的全市場代號表（app.py 的 stock_table）。"""
   st.subheader("🎯 MACD×布林×20MA 三條件艙")
   st.caption("MACD 柱狀體翻正不縮回 × 布林低檔開口向上 × 站上上彎 20MA 帶量，再加不追高、KD > 20、5／10／20MA 黃金交叉與三道濾網。"
              "規則見「📖 規則」分頁。教學與研究用途，不構成投資建議。")
@@ -697,7 +702,7 @@ def render_three_signal_cabin(fetch: Callable, groups: Dict[str, List[str]], nam
       ["🔎 選股掃描", "📈 單檔訊號圖", "🧪 回測", "📏 部位計算", "📖 規則"])
 
   with tab_scan:
-    _scan_tab(fetch, groups, names, p)
+    _scan_tab(fetch, groups, names, p, universe)
   with tab_chart:
     _chart_tab(fetch, names, p)
   with tab_bt:
@@ -708,51 +713,181 @@ def render_three_signal_cabin(fetch: Callable, groups: Dict[str, List[str]], nam
     st.markdown("```text\n" + (__doc__ or "").strip() + "\n```")
 
 
-def _scan_tab(fetch, groups, names, p: Params):
-  g_names = list(groups.keys())
+ALL_MARKET = "🌏 全部上市櫃（股票＋ETF）"
+DEFAULT_KINDS = ["股票", "創新板", "ETF"]
+
+
+def _universe_frame(universe: Optional[Callable]) -> pd.DataFrame:
+  """全市場代號表 → DataFrame（代號、名稱、市場、類別、yahoo）。"""
+  if universe is None:
+    return pd.DataFrame()
+  try:
+    tbl = universe() or {}
+  except Exception:
+    return pd.DataFrame()
+  rows = [{"代號": c, "名稱": v.get("name", ""), "市場": v.get("market", ""),
+           "類別": v.get("type", ""), "yahoo": c + v.get("suffix", ".TW")} for c, v in tbl.items()]
+  return pd.DataFrame(rows)
+
+
+@st.cache_resource(show_spinner=False)
+def _price_store() -> dict:
+  """全市場日 K 的記憶體快取：{"day": 交易日字串, "period": 期間, "prices": {yahoo 代號: OHLCV}}。
+  換日自動清空；所有使用者共用，同一天只下載一次。"""
+  return {"day": None, "period": None, "prices": {}}
+
+
+def _batch_download(symbols: List[str], period: str, day: str) -> Dict[str, pd.DataFrame]:
+  """yfinance 每批 100 檔下載日 K，只補抓今天還沒抓過的代號。回傳 {yahoo 代號: OHLCV}。"""
+  import logging
+  import time as _time
+  import yfinance as yf
+  logging.getLogger("yfinance").setLevel(logging.CRITICAL)   # 下市／無資料代號的 404 訊息太多
+  store = _price_store()
+  if store["day"] != day or store["period"] != period:
+    store.update(day=day, period=period, prices={})
+  prices = store["prices"]
+  missing = [x for x in symbols if x not in prices]
+  if missing:
+    bar = st.progress(0.0, text="下載日 K…")
+    for i in range(0, len(missing), 100):
+      batch = missing[i:i + 100]
+      data = None
+      for attempt in range(3):
+        try:
+          data = yf.download(batch, period=period, interval="1d", group_by="ticker",
+                             auto_adjust=False, threads=True, progress=False)
+          break
+        except Exception:
+          _time.sleep(3 * (attempt + 1))
+      for sym in batch:
+        frame = pd.DataFrame()
+        if data is not None and not data.empty:
+          try:
+            h = data[sym] if isinstance(data.columns, pd.MultiIndex) else data
+            h = h[["Open", "High", "Low", "Close", "Volume"]].dropna(subset=["Close"]).astype(float)
+            h.index = pd.to_datetime(h.index).tz_localize(None).normalize()
+            frame = h[~h.index.duplicated(keep="last")]
+          except KeyError:
+            pass
+        prices[sym] = frame          # 沒資料也記下來，同一天不重抓
+      done = min(i + 100, len(missing))
+      bar.progress(done / len(missing), text=f"下載日 K… {done:,}/{len(missing):,}")
+    bar.empty()
+  return {x: prices[x] for x in symbols if x in prices and len(prices[x]) >= 80}
+
+
+def _scan_tab(fetch, groups, names, p: Params, universe: Optional[Callable] = None):
+  uni = _universe_frame(universe)
+  g_names = ([ALL_MARKET] if not uni.empty else []) + list(groups.keys())
   default = next((i for i, g in enumerate(g_names) if "半導體" in g), 0)
   c1, c2 = st.columns([2, 3])
   grp = c1.selectbox("掃描清單", g_names + ["✍️ 自訂代號"], index=default, key="ts_scan_grp")
-  if grp == "✍️ 自訂代號":
+  meta = pd.DataFrame()
+  if grp == ALL_MARKET:
+    a, b = c2.columns(2)
+    markets = a.multiselect("市場", ["上市", "上櫃"], default=["上市", "上櫃"], key="ts_all_mkt")
+    kinds_all = sorted(uni["類別"].unique())
+    kinds = b.multiselect("類別", kinds_all, default=[k for k in DEFAULT_KINDS if k in kinds_all], key="ts_all_kind")
+    meta = uni[uni["市場"].isin(markets) & uni["類別"].isin(kinds)].reset_index(drop=True)
+    codes = meta["代號"].tolist()
+    st.caption(f"共 {len(codes):,} 檔（" + "、".join(f"{k} {n:,}" for k, n in meta["類別"].value_counts().items())
+               + f"）。用 yfinance 每批 100 檔下載近一年日 K，約 {max(1, round(len(codes) / 100 * 15 / 60))} 分鐘；"
+               "同一天再掃描會用快取，幾十秒就好。")
+  elif grp == "✍️ 自訂代號":
     codes = parse_codes(c2.text_input("代號（逗號或空白分隔）", "2330 2454 2317 3231 2382", key="ts_scan_codes"))
   else:
     codes = groups[grp]
     c2.caption(f"共 {len(codes)} 檔。全軍掃描約需 1～2 分鐘（Yahoo 日 K，快取 1 小時）。")
-  if not st.button("🚀 開始掃描", type="primary", key="ts_scan_go"):
+
+  if st.button("🚀 開始掃描", type="primary", key="ts_scan_go", disabled=not codes):
+    _run_scan(fetch, names, p, grp, codes, meta)
+
+  saved = st.session_state.get("ts_scan_saved")
+  if not saved:
     st.info("選好清單後按「開始掃描」。")
     return
+  if saved["params"] != vars(p):
+    st.warning("參數已經改過，下面是用舊參數掃描的結果。要套用新參數請再按一次「開始掃描」。")
+  _show_scan(saved, p)
+
+
+def _run_scan(fetch, names, p: Params, grp: str, codes: List[str], meta: pd.DataFrame):
   market = _market(fetch, "2y")
-  if market.empty and p.use_market:
-    st.warning("抓不到加權指數，大盤濾網暫時視為通過。")
-  data = load_many(fetch, codes, "2y")
+  if grp == ALL_MARKET:
+    day = pd.Timestamp.now(tz="Asia/Taipei").strftime("%Y-%m-%d")
+    raw = _batch_download(meta["yahoo"].tolist(), "1y", day)
+    ymap = dict(zip(meta["yahoo"], meta["代號"]))
+    data = {ymap[k]: v for k, v in raw.items() if k in ymap}
+    info = meta.set_index("代號")
+  else:
+    data = load_many(fetch, codes, "2y")
+    info = None
   if not data:
     st.error("全部讀取失敗，可能是 Yahoo 限流，稍等幾分鐘再試。")
     return
+  # 停牌、下市：最後交易日比全體最新日早 7 天以上就略過
+  newest = max(df.index[-1] for df in data.values())
+  stale = [c for c, df in data.items() if df.index[-1] < newest - pd.Timedelta(days=7)]
   rows = []
-  for code, df in data.items():
+  bar = st.progress(0.0, text="分析中…")
+  items = [(c, df) for c, df in data.items() if c not in stale]
+  for i, (code, df) in enumerate(items, 1):
     try:
       row = snapshot(code, _prepare(df, p, market), p)
-      row["名稱"] = names.get(code, "")
-      rows.append(row)
     except Exception:
       continue
+    if info is not None and code in info.index:
+      row["名稱"] = info.at[code, "名稱"]
+      row["市場"] = info.at[code, "市場"]
+      row["類別"] = info.at[code, "類別"]
+    else:
+      row["名稱"] = names.get(code, "")
+    rows.append(row)
+    if i % 100 == 0 or i == len(items):
+      bar.progress(i / len(items), text=f"分析中… {i:,}/{len(items):,}")
+  bar.empty()
   res = pd.DataFrame(rows)
   res["_o"] = res["狀態"].map(STATUS_ORDER)
   res = res.sort_values(["_o", "接近度"], ascending=[True, False]).drop(columns="_o")
-  cols = ["狀態", "代號", "名稱"] + [c for c in res.columns if c not in ("狀態", "代號", "名稱")]
-  res = res[cols]
+  front = [c for c in ("狀態", "代號", "名稱", "市場", "類別") if c in res.columns]
+  res = res[front + [c for c in res.columns if c not in front]].reset_index(drop=True)
+  st.session_state["ts_scan_saved"] = {
+      "res": res, "params": dict(vars(p)), "group": grp, "asked": len(codes), "got": len(data),
+      "stale": len(stale), "time": pd.Timestamp.now(tz="Asia/Taipei").strftime("%Y-%m-%d %H:%M"),
+      "data_date": str(newest.date()),
+      "market": None if market.empty else (float(market["Close"].iloc[-1]),
+                                           float(market["Close"].rolling(20).mean().iloc[-1])),
+  }
 
-  if not market.empty:
-    m = market["Close"]
-    bull = m.iloc[-1] > m.rolling(20).mean().iloc[-1]
-    st.markdown(f"**大盤**：加權 {m.iloc[-1]:.0f}，{'🔴 在 20MA 之上（可開新倉）' if bull else '🟢 在 20MA 之下（不開新倉或部位減半）'}")
+
+def _show_scan(saved: dict, p: Params):
+  res = saved["res"]
+  st.caption(f"清單：{saved['group']}　｜　掃描時間 {saved['time']}　｜　資料日期 {saved['data_date']}")
+  if saved["market"]:
+    last, ma = saved["market"]
+    st.markdown(f"**大盤**：加權 {last:.0f}，{'🔴 在 20MA 之上（可開新倉）' if last > ma else '🟢 在 20MA 之下（不開新倉或部位減半）'}")
+  elif p.use_market:
+    st.warning("抓不到加權指數，大盤濾網暫時視為通過。")
   k = st.columns(4)
   for col, s in zip(k, ["🟢 今日訊號", "🔵 近 5 日有訊號", "🟡 差一個條件", "⚪ 未成立"]):
     col.metric(s, int((res["狀態"] == s).sum()))
   _pass_stats(res, p)
-  _closest(res)
+  _closest(res, top=20 if len(res) > 300 else 10)
+
   st.markdown("**全部結果**（依狀態、接近度排序）")
-  st.dataframe(res, width="stretch", hide_index=True, column_config={
+  view = res
+  f1, f2, f3 = st.columns([2, 2, 2])
+  status_pick = f1.multiselect("狀態", list(STATUS_ORDER), default=list(STATUS_ORDER), key="ts_view_status")
+  view = view[view["狀態"].isin(status_pick)]
+  if "類別" in res.columns:
+    kind_pick = f2.multiselect("類別", sorted(res["類別"].dropna().unique()),
+                               default=sorted(res["類別"].dropna().unique()), key="ts_view_kind")
+    view = view[view["類別"].isin(kind_pick)]
+  q = f3.text_input("搜尋代號／名稱", "", key="ts_view_q").strip()
+  if q:
+    view = view[view["代號"].str.contains(q, case=False) | view["名稱"].astype(str).str.contains(q, case=False)]
+  st.dataframe(view, width="stretch", hide_index=True, column_config={
       "接近度": st.column_config.ProgressColumn(format="%.0f", min_value=0, max_value=100),
       "收盤": st.column_config.NumberColumn(format="%.2f"),
       "乖離%": st.column_config.NumberColumn(format="%.1f"),
@@ -761,8 +896,11 @@ def _scan_tab(fetch, groups, names, p: Params):
       "%B": st.column_config.NumberColumn(format="%.2f"),
       "停損價": st.column_config.NumberColumn(format="%.2f"),
   })
-  st.caption(f"成功讀取 {len(data)}／{len(codes)} 檔。帶寬分位越低＝通道越窄；停損價＝收盤 −{p.stop_pct * 100:.1f}%。"
-             "處置股、除權息、財報日請自行排除。")
+  st.download_button("⬇️ 下載掃描結果 CSV", res.to_csv(index=False).encode("utf-8-sig"),
+                     "three_signal_scan.csv", "text/csv", key="ts_scan_dl")
+  extra = f"，略過停牌／久未交易 {saved['stale']} 檔" if saved["stale"] else ""
+  st.caption(f"成功讀取 {saved['got']:,}／{saved['asked']:,} 檔{extra}，顯示 {len(view):,} 檔。"
+             f"帶寬分位越低＝通道越窄；停損價＝收盤 −{p.stop_pct * 100:.1f}%。處置股、除權息、財報日請自行排除。")
 
 
 PASS_COLS = [("C1 MACD翻正", "C1 MACD 翻正不縮回", None), ("C2 布林開口", "C2 布林低檔開口向上", None),

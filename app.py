@@ -6687,4 +6687,4 @@ elif col_sel == "🦅 選擇權大師艙（四重共振）":
 
 elif col_sel == "🎯 MACD×布林×20MA 三條件艙":
   from three_signal_cabin import render_three_signal_cabin
-  render_three_signal_cabin(fetch_from_yahoo_chart_api, STRATEGIC_GROUPS, ZHTW_MAP)
+  render_three_signal_cabin(fetch_from_yahoo_chart_api, STRATEGIC_GROUPS, ZHTW_MAP, universe=stock_table)
