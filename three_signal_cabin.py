@@ -9,13 +9,16 @@
   F3 流動性：20 日平均成交值 > 5,000 萬元，且股價 > 20 元。
   （處置股、全額交割、財報／法說／除權息前後 3 天：公開資料抓不到，請自行排除。）
 
-二、進場四條件（同一天全部成立才算訊號）
+二、進場六條件（同一天全部成立才算訊號；C5、C6 可在參數關閉）
   C1 MACD 翻正不縮回：MACD(12,26,9) 柱狀體 2～5 天前由負轉正，之後一直 > 0，
      且最近 2 根連續遞增（今天 > 昨天 > 前天）。
   C2 布林低檔開口向上：BB(20,2) 帶寬＝(上軌−下軌)/中軌。過去 10 天內帶寬曾落在
      近 120 日最低的 20%（剛壓縮過）；今天帶寬 > 昨天；上軌往上、下軌往下；%B > 0.8。
   C3 趨勢＋量能：收盤 > 20MA；20MA 今天 > 5 天前；成交量 ≥ 前 5 日均量 × 1.5。
   C4 不追高：收盤與 20MA 的乖離 < 6%。
+  C5 KD > 20：KD(9,3,3) 的 K 與 D 都 > 20（不在超賣區）。
+  C6 均線黃金交叉：5MA > 10MA > 20MA（多頭排列），而且排列是近 5 天內才形成的
+     （近 5 天內出現過 5MA↑10MA、5MA↑20MA 或 10MA↑20MA 任一黃金交叉）。
 
 三、出場（回測照這個順序判斷）
   進場：訊號日的隔天開盤價買進（全部部位）。
@@ -32,7 +35,18 @@
         加碼量 ≤ 首筆，虧損中的部位絕不加碼。
   減碼警訊：爆量（≥ 5 日均量 2 倍）長上影線，或 MACD 柱狀體連 2 根縮短。
 
-五、資金控管
+五、掃描頁的「卡關」與「接近度」（只用來排序觀察名單，不是進場訊號）
+  今天卡在哪一關：每個條件今天有幾檔通過，點出通過最少的兩項。
+  接近度 0～100：每個開啟的條件各給 0～1 分，條件平均佔 80%，有開啟的濾網通過比例佔 20%。
+    C1 剛翻正還沒滿 2 根 0.75；翻正後縮回 0.4；翻正超過 5 天 0.3；仍為負但連 2 根回升 0.4、回升 1 根 0.2。
+    C2 壓縮 0.5（沒壓縮時依近 10 天最低帶寬分位離 20% 多遠給部分分數）＋通道上下張開 0.25＋%B 達 0.8 的比例 × 0.25。
+    C3 站上 20MA、20MA 上彎、量比達 1.5 倍的比例，各 1/3。
+    C4 乖離超過 6% 時，每多 1 個百分點扣約 1/6。
+    C5 K、D 較小者 ÷ 20。
+    C6 多頭排列但交叉已超過 5 天 0.5；未排列時依 5>10、10>20、5>20 成立幾組 × 0.2。
+  另列每檔「上次訊號」日期與距今幾個交易日。
+
+六、資金控管
   每筆固定風險：部位金額 = 總資金 × 風險% ÷ 停損距離。連虧 3 筆暫停一週檢查規則。
 
 教學與研究用途，不構成投資建議。
@@ -73,6 +87,12 @@ class Params:
   vol_ratio: float = 1.5
   # C4
   max_bias: float = 0.06
+  # C5
+  use_kd: bool = True
+  kd_min: float = 20.0
+  # C6
+  use_ma_cross: bool = True
+  ma_cross_days: int = 5
   # 濾網
   use_market: bool = True
   use_weekly: bool = True
@@ -163,11 +183,24 @@ def add_indicators(df: pd.DataFrame, p: Params) -> pd.DataFrame:
   # ---- C4：不追高
   d["C4"] = d["BIAS"] < p.max_bias
 
+  # ---- C5：KD > 20
+  d["C5"] = (d["K"] > p.kd_min) & (d["D"] > p.kd_min)
+
+  # ---- C6：5／10／20MA 多頭排列，且近 N 天內出現過黃金交叉
+  def gc(a, b):
+    return (d[a] > d[b]) & (d[a].shift(1) <= d[b].shift(1))
+  any_gc = gc("MA5", "MA10") | gc("MA5", "MA20") | gc("MA10", "MA20")
+  d["MA_ALIGNED"] = (d["MA5"] > d["MA10"]) & (d["MA10"] > d["MA20"])
+  d["MA_GC_RECENT"] = any_gc.astype(float).rolling(p.ma_cross_days, min_periods=1).max() > 0
+  d["C6"] = d["MA_ALIGNED"] & d["MA_GC_RECENT"]
+
   # ---- F2：週線
   wk = c.resample("W-FRI").last().dropna()
   wk_ok = (wk > wk.rolling(20).mean())
   # 週一～週四沿用上週五（已收完）的結果；週五用當週收盤＝當天收盤，不會偷看未來
   d["F2"] = wk_ok.astype(float).reindex(d.index, method="ffill").fillna(0).astype(bool)
+  d["W_GAP"] = (wk / wk.rolling(20).mean() - 1).reindex(d.index, method="ffill")   # 週收盤離週 20MA 幾 %
+  d["BW_RANK_MIN"] = d["BW_RANK"].rolling(p.squeeze_lookback, min_periods=1).min()
 
   # ---- F3：流動性
   d["F3"] = (d["TURNOVER20"] > p.min_turnover) & (c > p.min_price)
@@ -197,6 +230,10 @@ def attach_market(d: pd.DataFrame, market: Optional[pd.DataFrame]) -> pd.DataFra
 
 def final_signal(d: pd.DataFrame, p: Params) -> pd.Series:
   sig = d["C1"] & d["C2"] & d["C3"] & d["C4"]
+  if p.use_kd:
+    sig &= d["C5"]
+  if p.use_ma_cross:
+    sig &= d["C6"]
   if p.use_market:
     sig &= d["F1"]
   if p.use_weekly:
@@ -344,12 +381,128 @@ def equity_curve(trades: List[Trade], position: float = 0.2) -> pd.Series:
 # 掃描
 # ==============================================================================
 
+def closeness(d: pd.DataFrame, p: Params):
+  """最新一天離訊號多近：每個開啟的條件各給 0～1 分（部分達成給部分分數），濾網各 0/1。
+  接近度＝條件平均 × 80% ＋ 有開啟的濾網通過比例 × 20%，換成 0～100。
+  回傳 (接近度, 卡關說明清單)。"""
+  last, prev, prev2 = d.iloc[-1], d.iloc[-2], d.iloc[-3]
+  gaps: List[str] = []
+  f = lambda x, default=0.0: float(x) if pd.notna(x) else default
+
+  # C1
+  hist, h1, h2 = f(last["HIST"]), f(prev["HIST"]), f(prev2["HIST"])
+  ds = last["DAYS_SINCE_CROSS"]
+  if bool(last["C1"]):
+    s1 = 1.0
+  elif hist > 0 and pd.notna(ds) and ds < p.cross_min:
+    s1 = 0.75
+    gaps.append("C1：剛翻正，等柱體再長 %d 根" % int(p.cross_min - ds))
+  elif hist > 0 and pd.notna(ds) and ds <= p.cross_max:
+    s1 = 0.4
+    gaps.append("C1：翻正後柱體縮回")
+  elif hist > 0:
+    s1 = 0.3
+    gaps.append("C1：翻正已超過 %d 天（不是剛發動）" % p.cross_max)
+  elif hist > h1 > h2:
+    s1 = 0.4
+    gaps.append("C1：柱體仍為負但連 2 根回升")
+  elif hist > h1:
+    s1 = 0.2
+    gaps.append("C1：柱體仍為負，剛開始回升")
+  else:
+    s1 = 0.0
+    gaps.append("C1：柱體為負且還在擴大")
+
+  # C2：壓縮 0.5＋開口方向 0.25＋%B 0.25
+  if bool(last["C2"]):
+    s2 = 1.0
+  else:
+    rmin = f(last["BW_RANK_MIN"], 1.0)
+    if bool(last["SQUEEZED"]):
+      sq = 0.5
+    else:
+      sq = 0.5 * max(0.0, 1 - (rmin - p.squeeze_pct) / (1 - p.squeeze_pct))
+      gaps.append("C2：近 %d 天帶寬分位最低 %.2f（需 ≤ %.2f，通道太寬）" % (p.squeeze_lookback, rmin, p.squeeze_pct))
+    widening = f(last["BW"]) > f(prev["BW"])
+    both = widening and f(last["BB_UP"]) > f(prev["BB_UP"]) and f(last["BB_LO"]) < f(prev["BB_LO"])
+    op = 0.25 if both else (0.12 if widening else 0.0)
+    if not both:
+      gaps.append("C2：通道今天沒有上下張開")
+    pctb = f(last["PCTB"])
+    pb = 0.25 * min(1.0, max(0.0, pctb) / p.pctb_min)
+    if pctb <= p.pctb_min:
+      gaps.append("C2：%%B %.2f（需 > %.2f）" % (pctb, p.pctb_min))
+    s2 = sq + op + pb
+
+  # C3：站上 1/3＋上彎 1/3＋量 1/3
+  above = f(last["Close"]) > f(last["MA20"], np.inf)
+  rising = f(last["MA20"]) > f(d["MA20"].iloc[-1 - p.ma_slope_days], np.inf)
+  vr = f(last["VOL_RATIO"])
+  s3 = (above + rising + min(1.0, vr / p.vol_ratio)) / 3
+  if not above:
+    gaps.append("C3：收盤在 20MA 之下（%.1f%%）" % (f(last["BIAS"]) * 100))
+  if not rising:
+    gaps.append("C3：20MA 還在下彎")
+  if vr < p.vol_ratio:
+    gaps.append("C3：量比 %.2f（需 ≥ %.1f）" % (vr, p.vol_ratio))
+
+  # C4
+  bias = f(last["BIAS"])
+  if bias < p.max_bias:
+    s4 = 1.0
+  else:
+    s4 = max(0.0, 1 - (bias - p.max_bias) / p.max_bias)
+    gaps.append("C4：乖離 %.1f%%（需 < %.0f%%，等拉回）" % (bias * 100, p.max_bias * 100))
+
+  parts = [s1, s2, s3, s4]
+
+  # C5
+  if p.use_kd:
+    kmin = min(f(last["K"], 50), f(last["D"], 50))
+    if bool(last["C5"]):
+      parts.append(1.0)
+    else:
+      parts.append(max(0.0, kmin / p.kd_min))
+      gaps.append("C5：K %.0f／D %.0f（需都 > %.0f）" % (f(last["K"]), f(last["D"]), p.kd_min))
+
+  # C6
+  if p.use_ma_cross:
+    m5, m10, m20 = f(last["MA5"]), f(last["MA10"]), f(last["MA20"])
+    if bool(last["C6"]):
+      parts.append(1.0)
+    elif bool(last["MA_ALIGNED"]):
+      parts.append(0.5)
+      gaps.append("C6：多頭排列已超過 %d 天（不是剛交叉）" % p.ma_cross_days)
+    else:
+      ok = int(m5 > m10) + int(m10 > m20) + int(m5 > m20)
+      parts.append(0.2 * ok)
+      miss = [t for t, c in (("5MA<10MA", m5 <= m10), ("10MA<20MA", m10 <= m20), ("5MA<20MA", m5 <= m20)) if c]
+      gaps.append("C6：均線未多頭排列（" + "、".join(miss) + "）")
+
+  core = sum(parts) / len(parts)
+  fl = []
+  if p.use_market:
+    fl.append(bool(last["F1"]))
+    if not last["F1"]:
+      gaps.append("大盤：加權在 20MA 之下")
+  if p.use_weekly:
+    fl.append(bool(last["F2"]))
+    if not last["F2"]:
+      gaps.append("週線：週收盤離週 20MA %.1f%%" % (f(last["W_GAP"]) * 100))
+  if p.use_liquidity:
+    fl.append(bool(last["F3"]))
+    if not last["F3"]:
+      gaps.append("流動性：20 日均成交值 %.0f 萬" % (f(last["TURNOVER20"]) / 1e4))
+  score = core * 0.8 + (sum(fl) / len(fl)) * 0.2 if fl else core
+  return round(score * 100, 1), gaps
+
+
 def snapshot(code: str, d: pd.DataFrame, p: Params) -> dict:
   """最新一天的條件狀態。"""
   last = d.iloc[-1]
   sig = final_signal(d, p)
   recent = sig.iloc[-5:]
-  conds = ["C1", "C2", "C3", "C4"]
+  conds = ["C1", "C2", "C3", "C4"] + (["C5"] if p.use_kd else []) + (["C6"] if p.use_ma_cross else [])
   n_ok = int(sum(bool(last[x]) for x in conds))
   filters_ok = all([
       bool(last["F1"]) or not p.use_market,
@@ -360,7 +513,7 @@ def snapshot(code: str, d: pd.DataFrame, p: Params) -> dict:
     status = "🟢 今日訊號"
   elif recent.any():
     status = "🔵 近 5 日有訊號"
-  elif n_ok == 3 and filters_ok:
+  elif n_ok == len(conds) - 1 and filters_ok:
     status = "🟡 差一個條件"
   else:
     status = "⚪ 未成立"
@@ -370,12 +523,18 @@ def snapshot(code: str, d: pd.DataFrame, p: Params) -> dict:
   if bool(last["WARN_HIST"]):
     warns.append("柱體連 2 縮")
   mark = lambda x: "✅" if bool(x) else "❌"
+  score, gaps = closeness(d, p)
+  hits = sig[sig].index
+  last_sig = str(hits[-1].date()) if len(hits) else "近兩年無"
+  ago = int(len(d) - 1 - d.index.get_loc(hits[-1])) if len(hits) else None
   return {
       "狀態": status, "代號": code, "收盤": float(last["Close"]),
       "C1 MACD翻正": mark(last["C1"]), "C2 布林開口": mark(last["C2"]),
       "C3 趨勢量能": mark(last["C3"]), "C4 不追高": mark(last["C4"]),
+      "C5 KD>20": mark(last["C5"]), "C6 均線金叉": mark(last["C6"]),
       "大盤": mark(last["F1"]), "週線": mark(last["F2"]), "流動性": mark(last["F3"]),
-      "條件數": n_ok,
+      "條件數": f"{n_ok}/{len(conds)}", "接近度": score, "卡關": "；".join(gaps),
+      "上次訊號": last_sig, "距今(交易日)": ago,
       "乖離%": float(last["BIAS"]) * 100 if pd.notna(last["BIAS"]) else np.nan,
       "量比": float(last["VOL_RATIO"]) if pd.notna(last["VOL_RATIO"]) else np.nan,
       "帶寬分位": float(last["BW_RANK"]) if pd.notna(last["BW_RANK"]) else np.nan,
@@ -401,12 +560,13 @@ def chart(d: pd.DataFrame, p: Params, trades: List[Trade], title: str) -> go.Fig
   fig.add_trace(go.Candlestick(x=d.index, open=d["Open"], high=d["High"], low=d["Low"], close=d["Close"],
                                increasing_line_color=UP, decreasing_line_color=DN, name="K 線"), 1, 1)
   for col, color, dash, name in [("BB_UP", "#74c0fc", "dot", "布林上軌"), ("MA20", "#fab005", "solid", "20MA（布林中軌）"),
-                                 ("BB_LO", "#74c0fc", "dot", "布林下軌"), ("MA10", "#be4bdb", "dash", "10MA")]:
+                                 ("BB_LO", "#74c0fc", "dot", "布林下軌"), ("MA10", "#be4bdb", "dash", "10MA"),
+                                 ("MA5", "#ff8787", "dash", "5MA")]:
     fig.add_trace(go.Scatter(x=d.index, y=d[col], line=dict(color=color, width=1.2, dash=dash), name=name), 1, 1)
 
   sig = final_signal(d, p)
   s = d[sig]
-  fig.add_trace(go.Scatter(x=s.index, y=s["Low"] * 0.97, mode="markers", name="三條件訊號",
+  fig.add_trace(go.Scatter(x=s.index, y=s["Low"] * 0.97, mode="markers", name="進場訊號",
                            marker=dict(symbol="triangle-up", size=13, color="#fcc419",
                                        line=dict(color="#000", width=1))), 1, 1)
   tr = [t for t in trades if t.entry_date >= start]
@@ -430,6 +590,7 @@ def chart(d: pd.DataFrame, p: Params, trades: List[Trade], title: str) -> go.Fig
   fig.add_trace(go.Scatter(x=d.index, y=d["K"], line=dict(color="#fab005", width=1.2), name="K", showlegend=False), 4, 1)
   fig.add_trace(go.Scatter(x=d.index, y=d["D"], line=dict(color="#4dabf7", width=1.2), name="D", showlegend=False), 4, 1)
   fig.add_hline(y=50, line=dict(color="#868e96", width=1, dash="dot"), row=4, col=1)
+  fig.add_hline(y=p.kd_min, line=dict(color="#e03131", width=1, dash="dot"), row=4, col=1)
 
   # 非交易日不留空白
   all_days = pd.date_range(d.index[0], d.index[-1])
@@ -506,6 +667,10 @@ def _params_ui() -> Params:
       p.pctb_min = st.slider("%B 下限", 0.5, 1.0, 0.8, 0.05, key="ts_pctb")
       p.vol_ratio = st.slider("量比下限（÷ 前 5 日均量）", 1.0, 3.0, 1.5, 0.1, key="ts_vr")
       p.max_bias = st.slider("乖離上限 %", 2, 15, 6, 1, key="ts_bias") / 100
+      p.use_kd = st.checkbox("C5 KD > 20", value=True, key="ts_c5")
+      p.kd_min = st.slider("KD 下限", 0, 50, 20, 5, key="ts_kdmin", disabled=not p.use_kd)
+      p.use_ma_cross = st.checkbox("C6 5／10／20MA 黃金交叉", value=True, key="ts_c6")
+      p.ma_cross_days = st.slider("黃金交叉需在近幾天內", 1, 20, 5, 1, key="ts_macd", disabled=not p.use_ma_cross)
     with c:
       st.markdown("**出場與成本**")
       p.stop_pct = st.slider("停損 %", 1.0, 8.0, 3.0, 0.5, key="ts_stop") / 100
@@ -525,7 +690,7 @@ def _prepare(df: pd.DataFrame, p: Params, market: pd.DataFrame) -> pd.DataFrame:
 
 def render_three_signal_cabin(fetch: Callable, groups: Dict[str, List[str]], names: Dict[str, str]):
   st.subheader("🎯 MACD×布林×20MA 三條件艙")
-  st.caption("MACD 柱狀體翻正不縮回 × 布林低檔開口向上 × 站上上彎 20MA 帶量，再加不追高與三道濾網。"
+  st.caption("MACD 柱狀體翻正不縮回 × 布林低檔開口向上 × 站上上彎 20MA 帶量，再加不追高、KD > 20、5／10／20MA 黃金交叉與三道濾網。"
              "規則見「📖 規則」分頁。教學與研究用途，不構成投資建議。")
   p = _params_ui()
   tab_scan, tab_chart, tab_bt, tab_size, tab_rules = st.tabs(
@@ -573,7 +738,7 @@ def _scan_tab(fetch, groups, names, p: Params):
       continue
   res = pd.DataFrame(rows)
   res["_o"] = res["狀態"].map(STATUS_ORDER)
-  res = res.sort_values(["_o", "條件數", "量比"], ascending=[True, False, False]).drop(columns="_o")
+  res = res.sort_values(["_o", "接近度"], ascending=[True, False]).drop(columns="_o")
   cols = ["狀態", "代號", "名稱"] + [c for c in res.columns if c not in ("狀態", "代號", "名稱")]
   res = res[cols]
 
@@ -584,7 +749,11 @@ def _scan_tab(fetch, groups, names, p: Params):
   k = st.columns(4)
   for col, s in zip(k, ["🟢 今日訊號", "🔵 近 5 日有訊號", "🟡 差一個條件", "⚪ 未成立"]):
     col.metric(s, int((res["狀態"] == s).sum()))
+  _pass_stats(res, p)
+  _closest(res)
+  st.markdown("**全部結果**（依狀態、接近度排序）")
   st.dataframe(res, width="stretch", hide_index=True, column_config={
+      "接近度": st.column_config.ProgressColumn(format="%.0f", min_value=0, max_value=100),
       "收盤": st.column_config.NumberColumn(format="%.2f"),
       "乖離%": st.column_config.NumberColumn(format="%.1f"),
       "量比": st.column_config.NumberColumn(format="%.2f"),
@@ -594,6 +763,51 @@ def _scan_tab(fetch, groups, names, p: Params):
   })
   st.caption(f"成功讀取 {len(data)}／{len(codes)} 檔。帶寬分位越低＝通道越窄；停損價＝收盤 −{p.stop_pct * 100:.1f}%。"
              "處置股、除權息、財報日請自行排除。")
+
+
+PASS_COLS = [("C1 MACD翻正", "C1 MACD 翻正不縮回", None), ("C2 布林開口", "C2 布林低檔開口向上", None),
+             ("C3 趨勢量能", "C3 站上上彎 20MA＋量", None), ("C4 不追高", "C4 乖離 < 6%", None),
+             ("C5 KD>20", "C5 KD > 20", "use_kd"), ("C6 均線金叉", "C6 5／10／20MA 黃金交叉", "use_ma_cross"),
+             ("大盤", "F1 大盤 > 20MA", "use_market"), ("週線", "F2 週線 > 週 20MA", "use_weekly"),
+             ("流動性", "F3 流動性", "use_liquidity")]
+
+
+def _pass_stats(res: pd.DataFrame, p: Params):
+  """今天每個條件有幾檔通過，點出卡關最嚴重的兩項。"""
+  n = len(res)
+  rows = []
+  for col, label, flag in PASS_COLS:
+    on = flag is None or getattr(p, flag)
+    k = int((res[col] == "✅").sum())
+    rows.append({"條件": label + ("" if on else "（已關閉）"), "通過檔數": k, "通過比例": k / n if n else 0.0, "_on": on})
+  stat = pd.DataFrame(rows)
+  core2 = int(sum((res[c] == "✅") for c in ["C1 MACD翻正", "C2 布林開口", "C3 趨勢量能"]).ge(2).sum())
+  worst = stat[stat["_on"]].nsmallest(2, "通過檔數")
+  st.markdown("**📊 今天卡在哪一關**")
+  lines = ["主要卡關：" + "、".join(f"**{r['條件']}**（{r['通過檔數']} 檔）" for _, r in worst.iterrows()),
+           f"C1～C3 同時有 2 項以上通過：**{core2}** 檔。"]
+  med = res["帶寬分位"].median()
+  if pd.notna(med):
+    lines.append(f"帶寬分位中位數 **{med:.2f}**" + ("：多數股票通道偏寬，還沒整理完，C2 不容易成立。" if med > 0.5 else "。"))
+  st.markdown("　".join(lines))
+  st.dataframe(stat.drop(columns="_on"), hide_index=True, height=(len(stat) + 1) * 35 + 3, column_config={
+      "條件": st.column_config.TextColumn(width="medium"),
+      "通過檔數": st.column_config.NumberColumn(width="small"),
+      "通過比例": st.column_config.ProgressColumn(format="percent", min_value=0, max_value=1, width="medium")})
+
+
+def _closest(res: pd.DataFrame, top: int = 10):
+  """還沒成立的股票裡，最接近訊號的前幾名。"""
+  pending = res[~res["狀態"].isin(["🟢 今日訊號", "🔵 近 5 日有訊號"])].nlargest(top, "接近度")
+  if pending.empty:
+    return
+  st.markdown(f"**🎯 最接近成立 Top {len(pending)}**（接近度＝條件達成程度 80%＋濾網 20%）")
+  view = pending[["代號", "名稱", "接近度", "上次訊號", "距今(交易日)", "卡關"]].copy()
+  view["卡關"] = view["卡關"].str.split("；")
+  st.dataframe(view, width="stretch", hide_index=True, column_config={
+                   "接近度": st.column_config.ProgressColumn(format="%.0f", min_value=0, max_value=100, width="small"),
+                   "卡關": st.column_config.ListColumn(width="large"),
+                   "距今(交易日)": st.column_config.NumberColumn(format="%d")})
 
 
 def _chart_tab(fetch, names, p: Params):
@@ -609,11 +823,14 @@ def _chart_tab(fetch, names, p: Params):
   trades = backtest(d, p, code)
   snap = snapshot(code, d, p)
   st.markdown(f"**{code} {names.get(code, '')}**　{snap['狀態']}　"
-              f"C1 {snap['C1 MACD翻正']}　C2 {snap['C2 布林開口']}　C3 {snap['C3 趨勢量能']}　C4 {snap['C4 不追高']}　｜　"
+              f"C1 {snap['C1 MACD翻正']}　C2 {snap['C2 布林開口']}　C3 {snap['C3 趨勢量能']}　C4 {snap['C4 不追高']}　"
+              f"C5 {snap['C5 KD>20']}　C6 {snap['C6 均線金叉']}　｜　"
               f"大盤 {snap['大盤']}　週線 {snap['週線']}　流動性 {snap['流動性']}"
               + (f"　｜　⚠️ {snap['警訊']}" if snap["警訊"] else ""))
+  last_sig = f"上次訊號 {snap['上次訊號']}（{snap['距今(交易日)']} 個交易日前）" if snap["距今(交易日)"] is not None else "近兩年沒有訊號"
+  st.caption(f"接近度 {snap['接近度']:.0f}／100　｜　{last_sig}" + (f"　｜　卡關：{snap['卡關']}" if snap["卡關"] else ""))
   st.plotly_chart(chart(d, p, trades, f"{code} {names.get(code, '')}｜近一年"))
-  st.caption("▲黃＝三條件訊號（訊號日）　●紅＝隔日開盤進場　✕綠＝出場（滑鼠移上去看原因）　◆青＝持倉中的加碼條件")
+  st.caption("▲黃＝進場訊號（訊號日）　●紅＝隔日開盤進場　✕綠＝出場（滑鼠移上去看原因）　◆青＝持倉中的加碼條件")
 
 
 def _backtest_tab(fetch, groups, names, p: Params):
