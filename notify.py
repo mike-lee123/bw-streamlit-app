@@ -84,6 +84,20 @@ def send(text: str) -> None:
   _call(tok, "sendMessage", chat_id=chat, text=text[:4000], disable_web_page_preview=True)
 
 
+def send_document(token: str, chat: str, path, caption: str = "") -> None:
+  """傳檔案（例如每日報告 HTML）。給 daily_report.py 用；網頁不會呼叫。"""
+  try:
+    with open(path, "rb") as f:
+      r = requests.post(API.format(token=token, method="sendDocument"), timeout=60,
+                        data={"chat_id": chat, "caption": caption[:1000]},
+                        files={"document": (str(getattr(path, "name", path)).split("\\")[-1], f)})
+    data = r.json()
+  except Exception as e:  # noqa: BLE001  例外訊息含網址（含金鑰），只回傳類型
+    raise RuntimeError(f"連不上 Telegram（{type(e).__name__}）") from None
+  if not data.get("ok"):
+    raise RuntimeError(f"Telegram 傳檔失敗：{data.get('description', r.status_code)}")
+
+
 def find_chats(token: str) -> list[tuple[str, str]]:
   """最近傳訊息給機器人的對話 → [(chat id, 名稱)]"""
   data = _call(token, "getUpdates")

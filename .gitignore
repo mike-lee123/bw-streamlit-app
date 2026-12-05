@@ -24,3 +24,7 @@ data/
 
 # Gemini 每日用量計數（第 20 艙即時 AI 研判）
 .gemini_usage.json
+
+# 每日自動報告（daily_report.py）的輸出
+reports/
+logs/
