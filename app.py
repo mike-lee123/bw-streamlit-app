@@ -6699,4 +6699,9 @@ elif col_sel == "🧭 MACD×KD×RSI 三關過濾艙":
 
 elif col_sel == "😱 恐慌監測艙":
   from panic_monitor import render_panic_monitor
-  render_panic_monitor()
+  render_panic_monitor(
+      sj=lambda: None if globals().get("global_is_simulation", True) else globals().get("global_sj_api"),
+      # 連線中斷時 bw_sj_retry 會自動重新登入一次
+      sj_retry=lambda fn: bw_sj_retry(fn, {"api": globals().get("global_sj_api"),
+                                          "sim": globals().get("global_is_simulation", True)}),
+  )

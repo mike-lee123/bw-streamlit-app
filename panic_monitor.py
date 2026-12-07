@@ -10,6 +10,14 @@
 
 判讀規則（這段 docstring 是規則的唯一來源，畫面上的「📖 規則」照抄這裡）：
 
+盤中即時（畫面上方，每分鐘更新）：
+  VIX、加權指數、台指期近月：期交所即時報價（mis.taifex.com.tw）。
+  PCR：盤中只有成交量，用全部台指選擇權的即時成交量加總（賣權 ÷ 買權）；和近 60 日收盤值比位置。
+  融資維持率：盤中粗估＝昨天的維持率 × 今天加權指數漲跌幅（融資戶多持中小型股，實際可能更低）。
+  跌停家數：永豐快照逐檔比對跌停價（需在左側控制台登入永豐；模擬環境沒有行情）。
+  外資台指期未平倉、未平倉 PCR：盤中沒有官方資料，不計分。
+  判讀規則和下面相同，只算盤中有資料的項目。
+
 一、恐慌升溫（最新一天，每項 1 分）
   V 台指 VIX ≥ 近 60 日 80 百分位，或單日上升 ≥ 15%。
   P 未平倉 PCR ≤ 近 60 日 20 百分位（下方支撐變弱），或成交量 PCR ≥ 近 60 日 90 百分位（搶買 Put 避險）。
@@ -243,12 +251,15 @@ def _last(s: pd.Series) -> float:
   return float(s.iloc[-1]) if len(s) else float("nan")
 
 
-def evaluate(df: pd.DataFrame) -> pd.DataFrame:
-  """每個指標一列：最新值、恐慌升溫（True/False/None）、見底訊號、說明。"""
+def evaluate(df: pd.DataFrame, live: bool = False) -> pd.DataFrame:
+  """每個指標一列：最新值、恐慌升溫（True/False/None）、見底訊號、說明。
+  live＝True：df 最後一列是盤中即時值，該列沒有值的項目標「盤中無資料」、不計分（不拿昨天的值冒充）。"""
   rows = []
+  no_live = lambda col: live and pd.isna(df[col].iloc[-1])
 
   def add(name, value, fmt, heat, heat_why, bottom, bottom_why):
-    rows.append({"指標": name, "最新值": (fmt % value) if pd.notna(value) else "無資料",
+    empty = "盤中無資料（收盤後更新）" if live else "無資料"
+    rows.append({"指標": name, "最新值": (fmt % value) if pd.notna(value) else empty,
                  "恐慌升溫": heat, "見底訊號": bottom,
                  "說明": "；".join(x for x in (heat_why if heat else "", bottom_why if bottom else "") if x)})
 
@@ -268,7 +279,14 @@ def evaluate(df: pd.DataFrame) -> pd.DataFrame:
 
   # P
   oi, vol = df["未平倉PCR"].dropna(), df["成交量PCR"].dropna()
-  if len(oi) >= 6:
+  if live:
+    if no_live("成交量PCR") or len(vol) < 10:
+      add("選擇權 PCR（盤中成交量）", np.nan, "%.1f", None, "", None, "")
+    else:
+      vrank = _pct_rank(vol, 60)
+      add("選擇權 PCR（盤中成交量）", vol.iloc[-1], "%.1f", bool(vrank >= 0.9),
+          f"盤中成交量 PCR 在近 60 日收盤值的 {vrank * 100:.0f} 百分位（搶買 Put 避險）", None, "")
+  elif len(oi) >= 6:
     orank = _pct_rank(oi, 60)
     vrank = _pct_rank(vol, 60) if len(vol) >= 10 else float("nan")
     heat = bool((pd.notna(orank) and orank <= 0.2) or (pd.notna(vrank) and vrank >= 0.9))
@@ -286,16 +304,17 @@ def evaluate(df: pd.DataFrame) -> pd.DataFrame:
     drop = m.iloc[-1] - m.iloc[-2]
     heat = bool(m.iloc[-1] < 150 or drop <= -8)
     lo10 = m.iloc[-10:].min()
-    amt5 = amt.iloc[-1] / amt.iloc[-6] - 1 if len(amt) >= 6 else float("nan")
+    amt5 = amt.iloc[-1] / amt.iloc[-6] - 1 if len(amt) >= 6 and not live else float("nan")
     bottom = bool((lo10 < 150 and m.iloc[-1] - lo10 >= 5) or (pd.notna(amt5) and amt5 <= -0.05))
-    add("融資維持率（上市估算）", m.iloc[-1], "%.1f%%", heat, f"單日 {drop:+.1f} 個百分點",
+    add("融資維持率（盤中粗估）" if live else "融資維持率（上市估算）", m.iloc[-1], "%.1f%%", heat,
+        f"單日 {drop:+.1f} 個百分點",
         bottom, f"10 日低點 {lo10:.0f}%、融資金額 5 日 {amt5 * 100:+.1f}%" if pd.notna(amt5) else f"10 日低點 {lo10:.0f}%")
   else:
     add("融資維持率（上市估算）", np.nan, "%.1f%%", None, "", None, "")
 
   # L
   lim = df["跌停家數"].dropna()
-  if len(lim):
+  if len(lim) and not no_live("跌停家數"):
     up, dn = _last(df["上漲家數"]), _last(df["下跌家數"])
     ratio = dn / (up + dn) if (up + dn) else 0
     heat = bool(lim.iloc[-1] >= 30 or ratio >= 0.8)
@@ -307,7 +326,7 @@ def evaluate(df: pd.DataFrame) -> pd.DataFrame:
 
   # F
   f = df["外資淨未平倉"].dropna()
-  if len(f) >= 4:
+  if len(f) >= 4 and not live:
     short = -f
     rank = _pct_rank(short)
     add_short = short.iloc[-1] - short.iloc[-2]
@@ -333,6 +352,169 @@ def overall(ev: pd.DataFrame) -> tuple[str, int, int]:
   else:
     light = "⚪ 平靜"
   return light, heat, bottom
+
+
+# ==============================================================================
+# 盤中即時
+# ==============================================================================
+
+MIS = "https://mis.taifex.com.tw/futures/api/"
+MIS_HEAD = {"User-Agent": "Mozilla/5.0", "Referer": "https://mis.taifex.com.tw/futures/"}
+
+
+def _mis(path: str, body: dict) -> list:
+  r = requests.post(MIS + path, json=body, headers=MIS_HEAD, timeout=(5, 15))
+  r.raise_for_status()
+  return (r.json().get("RtData") or {}).get("QuoteList") or []
+
+
+def _quote_body(kind: str, cid: str) -> dict:
+  return {"MarketType": "0", "SymbolType": kind, "KindID": "1", "CID": cid, "ExpireMonth": "",
+          "RowSize": "全部", "PageNo": "", "SortColumn": "", "AscDesc": "A"}
+
+
+@st.cache_data(ttl=45, show_spinner=False)
+def live_taifex() -> dict:
+  """期交所即時報價：台指 VIX、台指選擇權成交量 PCR、加權指數、台指期近月。
+  日盤時段（MarketType 0）；收盤後回傳的是當天最後的值。"""
+  out: dict = {}
+  vix = _mis("getQuoteListVIX", {})
+  if vix:
+    v = vix[0]
+    out.update(VIX=_num(v["CLastPrice"]), VIX昨收=_num(v["CRefPrice"]), VIX高=_num(v["CHighPrice"]),
+               時間=v.get("CTime", ""), 日期=v.get("CDate", ""))
+  call = put = 0.0
+  for q in _mis("getQuoteList", _quote_body("O", "TXO")):
+    sym = q.get("SymbolID", "")
+    if sym.startswith("TXO-"):                       # 標的（加權指數）
+      out.update(加權指數=_num(q["CLastPrice"]), 加權昨收=_num(q["CRefPrice"]))
+      continue
+    # 例：TX234300L6-O＝履約價 34300、L＝12 月買權（A～L 買權、M～X 賣權）
+    tail = sym.split("-")[0]
+    if len(tail) < 3 or not tail[-2].isalpha():
+      continue
+    vol = _num(q.get("CTotalVolume") or 0)
+    if np.isnan(vol):
+      continue
+    if tail[-2] <= "L":
+      call += vol
+    else:
+      put += vol
+  if call > 0:
+    out.update(成交量PCR=put / call * 100, 買權量=call, 賣權量=put)
+  fut = [q for q in _mis("getQuoteList", _quote_body("F", "TXF")) if not q["SymbolID"].endswith("-S")]
+  fut = [q for q in fut if q.get("CTotalVolume")]
+  if fut:
+    near = max(fut, key=lambda q: _num(q["CTotalVolume"]))
+    out.update(台指期=_num(near["CLastPrice"]), 台指期昨收=_num(near["CRefPrice"]), 台指期名稱=near.get("DispCName", ""))
+  return out
+
+
+def live_limits(api) -> dict:
+  """永豐快照：上市股票（4 碼、非 0 開頭）的漲停、跌停、上漲、下跌家數。"""
+  stocks = [c for c in api.Contracts.Stocks.TSE if len(c.code) == 4 and not c.code.startswith("0")]
+  if not stocks:
+    raise RuntimeError("永豐合約表還沒載入完成")
+  lim = {c.code: (float(c.limit_up), float(c.limit_down)) for c in stocks}
+  up = dn = lu = ld = 0
+  for i in range(0, len(stocks), 500):
+    for s in api.snapshots(stocks[i:i + 500], timeout=8000):
+      close, chg = float(s.close), float(s.change_price)
+      if close <= 0:
+        continue
+      hi, lo = lim.get(s.code, (np.inf, 0))
+      up += chg > 0
+      dn += chg < 0
+      lu += close >= hi
+      ld += close <= lo
+  return {"上漲家數": up, "下跌家數": dn, "漲停家數": lu, "跌停家數": ld, "檔數": len(stocks)}
+
+
+def trading_now() -> bool:
+  n = _now()
+  return n.weekday() < 5 and dt.time(8, 45) <= n.time() <= dt.time(13, 50)
+
+
+def live_frame(df: pd.DataFrame, lv: dict, limits: dict | None) -> pd.DataFrame:
+  """在每日資料後面接一列「今天盤中」：有即時值的欄位填即時值，其他留空。
+  融資維持率粗估＝昨天的維持率 × 今天加權指數漲跌幅。"""
+  today = pd.Timestamp(_now().date())
+  hist = df[df.index < today]
+  row = {c: np.nan for c in df.columns}
+  row.update({k: lv[k] for k in ("VIX", "成交量PCR", "加權指數") if k in lv})
+  m_prev = hist["融資維持率"].dropna()
+  if len(m_prev) and lv.get("加權指數") and lv.get("加權昨收"):
+    row["融資維持率"] = float(m_prev.iloc[-1]) * lv["加權指數"] / lv["加權昨收"]
+  if limits:
+    row.update({k: limits[k] for k in ("上漲家數", "下跌家數", "漲停家數", "跌停家數")})
+  return pd.concat([hist, pd.DataFrame([row], index=[today])])
+
+
+def _live_section(sj, sj_retry):
+  df = st.session_state.get("pm_frame")
+  if df is None or df.empty:
+    return
+  try:
+    lv = live_taifex()
+  except Exception as e:  # noqa: BLE001
+    st.warning(f"期交所即時報價暫時抓不到：{type(e).__name__}。稍後會自動再試。")
+    return
+  limits, lim_msg = None, "跌停家數需要在左側控制台登入永豐（正式環境）"
+  api = sj() if sj else None
+  if api is not None:
+    cache = st.session_state.get("pm_limits")
+    if cache and time.time() - cache[0] < 55:
+      limits, lim_msg = cache[1], cache[2]
+    else:
+      try:
+        limits = (sj_retry or (lambda fn: fn(api)))(live_limits)
+        lim_msg = f"永豐快照，{limits['檔數']} 檔上市股票"
+      except Exception as e:  # noqa: BLE001
+        lim_msg = f"永豐快照失敗：{str(e)[:80]}"
+      st.session_state["pm_limits"] = (time.time(), limits, lim_msg)
+
+  ev = evaluate(live_frame(df, lv, limits), live=True)
+  light, heat, bottom = overall(ev)
+  avail = int(ev["恐慌升溫"].notna().sum())
+  stamp = lv.get("時間", "")
+  stamp = f"{stamp[:2]}:{stamp[2:4]}:{stamp[4:6]}" if len(stamp) >= 6 else stamp
+  st.markdown(f"### ⚡ 盤中即時：{light}")
+  st.caption(f"期交所 {stamp}　｜　盤中可判讀 {avail}／5 項：恐慌升溫 {heat} 項、見底 {bottom} 項　｜　{lim_msg}"
+             + ("" if trading_now() else "　｜　目前非日盤時段，顯示最後一筆"))
+  pct = lambda a, b: (a / b - 1) * 100 if a and b else None
+  c = st.columns(5)
+  c[0].metric("台指 VIX", f"{lv.get('VIX', float('nan')):.2f}",
+              f"{pct(lv.get('VIX'), lv.get('VIX昨收')):+.1f}%" if pct(lv.get('VIX'), lv.get('VIX昨收')) is not None else None,
+              delta_color="inverse")
+  c[1].metric("加權指數", f"{lv.get('加權指數', float('nan')):,.0f}",
+              f"{pct(lv.get('加權指數'), lv.get('加權昨收')):+.2f}%" if pct(lv.get('加權指數'), lv.get('加權昨收')) is not None else None)
+  c[2].metric(lv.get("台指期名稱", "台指期"), f"{lv.get('台指期', float('nan')):,.0f}",
+              f"{pct(lv.get('台指期'), lv.get('台指期昨收')):+.2f}%" if pct(lv.get('台指期'), lv.get('台指期昨收')) is not None else None)
+  c[3].metric("成交量 PCR", f"{lv.get('成交量PCR', float('nan')):.1f}",
+              f"賣權 {lv.get('賣權量', 0):,.0f}／買權 {lv.get('買權量', 0):,.0f} 口", delta_color="off")
+  c[4].metric("跌停家數", f"{limits['跌停家數']}" if limits else "—",
+              f"漲停 {limits['漲停家數']}｜跌 {limits['下跌家數']}／漲 {limits['上漲家數']}" if limits else None,
+              delta_color="off")
+  mark = lambda x: "—" if x is None else ("🔴 是" if x else "")
+  markb = lambda x: "—" if x is None else ("🟢 是" if x else "")
+  st.dataframe(ev.assign(恐慌升溫=ev["恐慌升溫"].map(mark), 見底訊號=ev["見底訊號"].map(markb)),
+               hide_index=True, width="stretch", column_config={"說明": st.column_config.TextColumn(width="large")})
+
+  # 今天盤中走勢（這個瀏覽視窗打開期間累積的點）
+  tl = st.session_state.setdefault("pm_live_hist", [])
+  key = (lv.get("日期"), stamp)
+  if lv.get("VIX") and (not tl or tl[-1]["key"] != key):
+    tl.append({"key": key, "時間": stamp, "VIX": lv.get("VIX"), "加權指數": lv.get("加權指數"),
+               "成交量PCR": lv.get("成交量PCR"), "跌停家數": limits["跌停家數"] if limits else np.nan})
+  tl[:] = [x for x in tl if x["key"][0] == lv.get("日期")][-400:]
+  if len(tl) >= 2:
+    h = pd.DataFrame(tl)
+    fig = make_subplots(rows=1, cols=3, subplot_titles=("VIX", "加權指數", "成交量 PCR"))
+    for i, col in enumerate(["VIX", "加權指數", "成交量PCR"], 1):
+      fig.add_trace(go.Scatter(x=h["時間"], y=h[col], mode="lines+markers", showlegend=False), 1, i)
+    fig.update_layout(template="plotly_dark", height=230, margin=dict(l=10, r=10, t=30, b=10))
+    st.plotly_chart(fig)
+    st.caption("走勢是這個頁面打開期間每分鐘記下的點；關掉頁面就會重來。")
 
 
 # ==============================================================================
@@ -367,10 +549,12 @@ def chart(df: pd.DataFrame, days: int) -> go.Figure:
   return fig
 
 
-def render_panic_monitor():
+def render_panic_monitor(sj=None, sj_retry=None):
+  """sj：回傳左側控制台永豐連線的函式（沒登入回 None）；sj_retry：app.py 的 bw_sj_retry 包裝。"""
   st.subheader("😱 恐慌監測艙")
   st.caption("台指 VIX、選擇權 PCR、融資維持率、跌停家數、外資台指期淨空單放在一起，標出「恐慌升溫」與「見底訊號」。"
-             "全部是期交所／證交所收盤後公布的官方資料。教學與研究用途，不構成投資建議。")
+             "上半部是盤中即時（期交所即時報價＋永豐快照），下半部是收盤後的官方資料。教學與研究用途，不構成投資建議。")
+  live_box = st.container(border=True)
   c1, c2 = st.columns([1, 3])
   days = c1.select_slider("證交所資料天數", [10, 20, 40, 60], value=20, key="pm_days")
   c2.caption("跌停家數與融資維持率要逐日向證交所查詢（每天 2 次、間隔 0.4 秒），第一次 20 天約 20 秒，"
@@ -389,10 +573,14 @@ def render_panic_monitor():
     st.error("期交所與證交所都抓不到資料，可能是網站暫時無法連線，稍後再按「更新資料」。")
     return
 
+  with live_box:
+    auto = st.toggle("每分鐘自動更新盤中即時", value=trading_now(), key="pm_live_auto")
+    st.fragment(run_every=60 if auto else None)(lambda: _live_section(sj, sj_retry))()
+
   ev = evaluate(df)
   light, heat, bottom = overall(ev)
   last_day = df.dropna(how="all").index[-1].date()
-  st.markdown(f"## {light}")
+  st.markdown(f"### 📅 收盤判讀：{light}")
   st.caption(f"資料日期 {last_day}　｜　恐慌升溫 {heat}／5 項　｜　見底訊號 {bottom}／5 項")
   mark = lambda x: "無資料" if x is None else ("🔴 是" if x else "—")
   markb = lambda x: "無資料" if x is None else ("🟢 是" if x else "—")
