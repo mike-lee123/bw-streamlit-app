@@ -6,7 +6,7 @@
   ③ 進場時機：日線跳空缺口、爆量
   ④ 風控：依燈號決定總部位上限、單筆風險與最低共振門檻；停損 = 收盤 − 2×ATR14
   ⑤ 明日觀察：每張空方（或多方）票要翻轉的條件
-  ⑥ 多策略共振矩陣（cabin_matrix.py）：各艙核心規則逐檔判多／空，畫成熱力圖、廣度圖，附 29 艙整合對照表
+  ⑥ 多策略共振矩陣（cabin_matrix.py）：各艙核心規則逐檔判多／空，畫成熱力圖、廣度圖，附各艙整合對照表
 報告以圖表呈現（大盤儀表、共振矩陣、艙位廣度、資金配置、支撐壓力），可下載 Markdown / HTML（HTML 內含互動圖表）。app.py 內的策略函式以 deps 傳入（app.py 是腳本，不能被 import）。
 
 PCR 來自期交所（taifex_pcr.py）、VIX 來自 Yahoo ^VIX，都是真實數據。全商品艙的夜盤、回測艙的績效是示範用的固定值，本艙不採用。
@@ -445,7 +445,7 @@ def build_sections(votes, info, total, regime, plan, scan, chips_day, group, cap
           "多策略共振矩陣各艙的多／空規則：", cm.rules_table()]
   if not scan.empty and "艙位訊號" in scan and scan["艙位訊號"].map(bool).any():
     appx += [f"艙位廣度（「{group}」{len(scan)} 檔）：", cm.breadth_table(scan)]
-  sec.append(("附錄、29 艙整合對照", appx))
+  sec.append(("附錄、各艙整合對照", appx))
 
   notes = [f"資料截至 {info['date']}（若在台股盤中產生，當日 K 棒尚未收盤）。"
            f"籌碼來自雷達艙 {chips_day or '（未取得）'} 的掃描，僅涵蓋雷達自選股。",

@@ -39,7 +39,7 @@ REPORT_DIR = ROOT / "reports"
 LOG_DIR = ROOT / "logs"
 YAHOO_MODE = "強制 Yahoo Finance (免金鑰全標的)"   # 必須和 app.py 的 mode_display_map 一字不差
 RETRIES, RETRY_WAIT = 3, 300                     # 最多試 3 次，間隔 5 分鐘
-APP_TIMEOUT = 1800                               # 秒；掃描大族群加上 16 艙判讀可能要數分鐘
+APP_TIMEOUT = 1800                               # 秒；掃描大族群加上 17 艙判讀可能要數分鐘
 
 log = logging.getLogger("daily_report")
 

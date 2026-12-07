@@ -1,7 +1,7 @@
 """每日綜合戰情總結艙的「各艙訊號矩陣」與圖表式報告。
 
 把各艙的核心判斷改寫成逐檔的多／空／中性訊號（+1／−1／0），讓總結艙一次看到：
-  - 每檔股票在 16 個艙位規則下的訊號（熱力圖）
+  - 每檔股票在 17 個艙位規則下的訊號（熱力圖）
   - 每個艙位在族群裡偏多／偏空的比例（廣度圖）
   - 大盤 8 票、風控資金配置、加權指數支撐壓力（圖表）
 全部是固定規則，每一格都能追回是哪一艙、哪條規則。app.py 的策略函式由 deps["bw"] 傳入。
@@ -37,11 +37,13 @@ CABINS = [
   ("box", "📦 箱型 × n² Gate", "PASS（確認突破上一階 n²）→ 多；假突破或跌破箱底 → 空"),
   ("opt", "🦅 選擇權大師・四正四誤", "布林突破／回測均線買點／大師起飛／強勢持有 → 多；高檔捨得或跌破 60 日高點×0.9 → 空"),
   ("radar", "📡 法說會籌碼雷達", "法人 5 日買超 → 多；賣超 → 空（只涵蓋雷達自選股，其餘中性）"),
+  ("triple", "🧭 MACD×KD×RSI 三關", "MACD 零軸上方紅柱＋KD 乾淨交叉或鈍化後回檔＋RSI 無頂背離（三關全過）→ 多；"
+   "頂部三到位（RSI 頂背離＋MACD 死叉＋K 跌破 80），或 MACD 零軸下方且柱狀體為負 → 空"),
 ]
 CABIN_KEYS = [k for k, _, _ in CABINS]
 CABIN_NAME = {k: n for k, n, _ in CABINS}
 
-# 29 艙在總結報告裡的角色（附錄表）
+# 各艙在總結報告裡的角色（附錄表）
 COVERAGE = [
   ("📈 現貨大聯軍", "大盤投票＋個股矩陣", "加權均線排列、櫃買（富櫃50）均線排列兩票；個股矩陣「現貨大聯軍」「逃頂SOP」兩欄"),
   ("🎯 CYC回踩", "個股矩陣", "CYC20 成本線回踩"),
@@ -72,6 +74,8 @@ COVERAGE = [
   ("🕑 盤後定價艙", "未採用", "14:30 後才有資料，請在原艙查看"),
   ("📦 箱型 × n² Gate艙", "個股矩陣", "箱型 n² 四道 Gate 決策"),
   ("🦅 選擇權大師艙（四重共振）", "個股矩陣", "四正四誤戰術狀態"),
+  ("🎯 MACD×布林×20MA 三條件艙", "未採用", "訊號很少（六條件同日成立），請在原艙掃描全市場"),
+  ("🧭 MACD×KD×RSI 三關過濾艙", "個股矩陣", "三關全過 → 多；頂部三到位或 MACD 零軸下方綠柱 → 空（不看第 ④ 關拉回量縮）"),
 ]
 
 
@@ -121,6 +125,15 @@ def _opt_signal(df: pd.DataFrame) -> int:
   if any(s in status for s in ("布林突破", "回測均線", "大師起飛", "強勢持有")):
     return 1
   return 0
+
+
+def _triple_signal(df: pd.DataFrame) -> int:
+  import triple_filter_cabin as tf
+  p = tf.Params()
+  last = tf.add_indicators(df[["Open", "High", "Low", "Close", "Volume"]], p).iloc[-1]
+  if bool(last["TOP3"]) or (last["HIST"] < 0 and last["DIF"] < -p.zero_near * last["Close"]):
+    return -1
+  return 1 if bool(last["G1"] and last["G2"] and last["G3"]) else 0
 
 
 def _safe(fn, *a) -> int:
@@ -246,6 +259,7 @@ def stock_signals(df: pd.DataFrame, bw: dict, conf: dict, az=None) -> dict[str, 
 
   sig["box"] = _safe(_box_signal, df, az)
   sig["opt"] = _safe(_opt_signal, df)
+  sig["triple"] = _safe(_triple_signal, df)
   sig["radar"] = 0
   return sig
 
