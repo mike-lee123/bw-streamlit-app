@@ -28,3 +28,7 @@ data/
 # 每日自動報告（daily_report.py）的輸出
 reports/
 logs/
+
+# 第 33 艙 三條財富長期趨勢：資料快取與每日 ETF 快照（本機累積，不進 git）
+tw_screener/cache/
+tw_screener/history/
