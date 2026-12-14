@@ -9,6 +9,7 @@
 import datetime as dt
 import inspect
 import io
+import threading
 import time
 from pathlib import Path
 
@@ -16,6 +17,7 @@ import altair as alt
 import pandas as pd
 import streamlit as st
 
+import pin_guard
 from tw_screener import datasource as ds
 from tw_screener import etf_screen, potential, realtime, technical
 from tw_screener import principles as pr
@@ -26,6 +28,26 @@ from tw_screener.dash_data import live_quotes as _yahoo_quotes
 
 APP_DIR = Path(__file__).resolve().parent
 pr.JOURNAL = APP_DIR / "data" / "wealth_journal.csv"
+
+
+class _SessionToken(threading.local):
+    """FinMind token，每個執行緒（＝每個瀏覽工作階段）各一份。
+    原版把 token 放在模組全域變數，公開網站上一位訪客填的 token 會被同時間其他人的查詢用到。
+    datasource 只用 `FINMIND_TOKEN or …` 和 f"Bearer {token}"，所以實作 __bool__／__str__ 即可。"""
+    value = None
+
+    def __bool__(self):
+        return bool(self.value)
+
+    def __str__(self):
+        return self.value or ""
+
+    def __format__(self, spec):
+        return format(str(self), spec)
+
+
+_TOKEN = _SessionToken()
+ds.FINMIND_TOKEN = _TOKEN
 MY_PRINCIPLES = APP_DIR / "tw_screener" / "my_principles.md"
 README = APP_DIR / "tw_screener" / "README.md"
 
@@ -62,7 +84,8 @@ def _secret(name):
 
 # ---------------------------------------------------------------- 資料來源（原本的側欄）
 def _source_panel(sj):
-    SS.setdefault("wt_finmind_token", _secret("FINMIND_TOKEN"))
+    # Secrets 的 token 只在伺服器端使用，不放進輸入框（密碼框的值會傳到瀏覽器，公開網站會外洩）
+    has_secret = bool(_secret("FINMIND_TOKEN"))
     with st.expander("資料來源與 API 金鑰", icon=":material/key:"):
         c1, c2 = st.columns(2)
         with c1:
@@ -72,7 +95,8 @@ def _source_panel(sj):
                 st.toggle("使用還原股價（除權息不留缺口）", True, key="wt_yahoo_adjust")
             st.text_input("FinMind Token（選填）", type="password", key="wt_finmind_token",
                           help="免費註冊 finmindtrade.com 可取得；填了每小時額度從約 300 次提高到 600 次。"
-                               "也可以在 secrets.toml 設 FINMIND_TOKEN。財報、配息一律由 FinMind 提供。")
+                               "也可以在 secrets.toml 設 FINMIND_TOKEN。財報、配息一律由 FinMind 提供。",
+                          placeholder="已使用 Secrets 的 Token，留空即可" if has_secret else None)
         with c2:
             _seg("盤中即時報價", ["不使用", "Yahoo 財經", "永豐 Shioaji"], default="不使用",
                                  required=True, key="wt_live_src")
@@ -88,7 +112,7 @@ def _source_panel(sj):
                         st.caption("模擬環境可能拿不到即時快照；抓不到時請改用正式環境或 Yahoo。")
             elif SS.wt_live_src == "Yahoo 財經":
                 st.caption("Yahoo 不需要金鑰；台股報價可能有延遲。")
-    ds.FINMIND_TOKEN = SS.wt_finmind_token or None
+    _TOKEN.value = SS.get("wt_finmind_token") or _secret("FINMIND_TOKEN") or None
     return {
         "price_source": "yahoo" if SS.get("wt_price_src") == "Yahoo 財經" else "finmind",
         "yahoo_adjust": bool(SS.get("wt_yahoo_adjust", True)),
@@ -323,6 +347,9 @@ def _position_and_journal(code, r, price):
                       border=True)
         st.caption(f"以 {price:.2f} 元計算；目前受「{pos['限制來源']}」限制。這是你自己設定的風險規則換算，不是買賣建議。")
 
+    if not _journal_unlocked():
+        st.caption("雲端版要先在「決策日誌」頁輸入日誌密碼，才能存入決策日誌。")
+        return
     with st.form(f"wt_journal_{code}", clear_on_submit=True):
         st.markdown("**進場前檢查清單**")
         checks = [st.checkbox(q, key=f"wt_chk_{code}_{i}") for i, q in enumerate(pr.CHECKLIST)]
@@ -576,6 +603,36 @@ def _page_etf(src, sj, sj_retry):
 
 
 # ---------------------------------------------------------------- 決策日誌
+def _on_cloud():
+    """Streamlit Community Cloud 的程式放在 /mount/src/<repo>。"""
+    return str(APP_DIR).replace("\\", "/").startswith("/mount/src/")
+
+
+def _journal_unlocked():
+    """本機一律可用；雲端（公開網站）要 Secrets 設 WEALTH_PIN，且這個工作階段輸入正確密碼，
+    才能讀寫決策日誌、修改投資原則（日誌是所有訪客共用同一個檔案）。"""
+    if not _on_cloud():
+        return True
+    return pin_guard.check("WEALTH_PIN", _secret("WEALTH_PIN"), str(SS.get("wt_pin") or ""))
+
+
+def _pin_box():
+    """雲端版的日誌密碼欄；回傳是否已解鎖。"""
+    if _journal_unlocked():
+        return True
+    if not _secret("WEALTH_PIN"):
+        st.info("雲端版的決策日誌是所有訪客共用的檔案，所以預設關閉。"
+                "要使用請在 Streamlit Cloud 的 Secrets 設定 WEALTH_PIN，或在本機執行儀表板。", icon=":material/lock:")
+        return False
+    st.text_input("日誌密碼", type="password", key="wt_pin", help="Secrets 的 WEALTH_PIN")
+    wait = pin_guard.locked_minutes("WEALTH_PIN")
+    if wait:
+        st.error(f"密碼錯太多次，已鎖定，約 {wait} 分鐘後再試。", icon=":material/lock_clock:")
+    elif SS.get("wt_pin"):
+        st.error("密碼不正確。", icon=":material/error:")
+    return False
+
+
 def _save_journal(df):
     pr.JOURNAL.parent.mkdir(parents=True, exist_ok=True)
     pr.save_journal(df)
@@ -589,6 +646,8 @@ def _page_journal():
                 st.markdown(f"**{title}**")
                 st.caption(text)
 
+    if not _pin_box():
+        return
     with st.expander("我的投資原則（可編輯）", icon=":material/edit_note:"):
         text = MY_PRINCIPLES.read_text(encoding="utf-8") if MY_PRINCIPLES.exists() else ""
         st.markdown(text)
