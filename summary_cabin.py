@@ -6,7 +6,9 @@
   ③ 進場時機：日線跳空缺口、爆量
   ④ 風控：依燈號決定總部位上限、單筆風險與最低共振門檻；停損 = 收盤 − 2×ATR14
   ⑤ 明日觀察：每張空方（或多方）票要翻轉的條件
-  ⑥ 多策略共振矩陣（cabin_matrix.py）：各艙核心規則逐檔判多／空，畫成熱力圖、廣度圖，附各艙整合對照表
+  ⑥ 多策略共振矩陣（cabin_matrix.py）：21 個艙位的核心規則逐檔判多／空（含第 27 艙盤後定價、第 19 艙 0930 名單、
+     第 30 艙三條件、第 33 艙週月線），畫成熱力圖、廣度圖，附 33 艙整合對照表；選股名單標出三條長期趨勢
+  ⑦ 第 32 艙恐慌溫度附在大盤環境（參考，不計票）
 報告以圖表呈現（大盤儀表、共振矩陣、艙位廣度、資金配置、支撐壓力），可下載 Markdown / HTML（HTML 內含互動圖表）。app.py 內的策略函式以 deps 傳入（app.py 是腳本，不能被 import）。
 
 PCR 來自期交所（taifex_pcr.py）、VIX 來自 Yahoo ^VIX，都是真實數據。全商品艙的夜盤、回測艙的績效是示範用的固定值，本艙不採用。
@@ -352,7 +354,8 @@ def _cols(df: pd.DataFrame, cols: list[str]) -> pd.DataFrame:
 
 
 def build_sections(votes, info, total, regime, plan, scan, chips_day, group, capital, n_codes=None,
-                   buys=None, sells=None, preopen_fc=None, twii=None) -> list[tuple[str, list]]:
+                   buys=None, sells=None, preopen_fc=None, twii=None, panic=None, after_day=None,
+                   n_0930=None) -> list[tuple[str, list]]:
   """回傳 [(標題, [段落 str、DataFrame 或 plotly Figure, ...]), ...]，艙內、Markdown 與 HTML 共用"""
   cap_pct, risk_pct, min_score = REGIMES[regime]
   n_up, n_dn = sum(v["票"] > 0 for v in votes), sum(v["票"] < 0 for v in votes)
@@ -367,16 +370,29 @@ def build_sections(votes, info, total, regime, plan, scan, chips_day, group, cap
     cm.fig_regime(votes, total, regime),
     vt,
   ])]
+  if panic:
+    sec[0][1].extend([
+      f"😱 恐慌溫度（第 32 艙，參考、不計票）：**{panic['燈號']}**（{panic['升溫']} 項恐慌升溫、{panic['見底']} 項見底訊號）。"
+      "3 項以上升溫時，即使燈號偏多也宜降低部位。",
+      panic["表"][["指標", "最新值", "恐慌升溫", "見底訊號", "說明"]],
+    ])
+  else:
+    sec[0][1].append("😱 恐慌溫度（第 32 艙）：資料取得失敗，請到恐慌監測艙查看。")
 
   if plan is None or plan.empty:
     body = [f"{scanned}，"
             f"在 {regime} 門檻（共振 ≥ {min_score} 分、守住 13MA、法人未賣超）下**沒有入選標的**，建議空手觀望。"]
     near = scan[scan["共振分數"] >= min_score - 1].sort_values("共振分數", ascending=False).head(5) if not scan.empty else scan
     if not near.empty:
-      body += ["差一步的觀察名單：", _cols(near, ["代號", "名稱", "收盤", "共振分數", "艙位共識", "命中戰法", "守13MA"])]
+      body += ["差一步的觀察名單：", _cols(near, ["代號", "名稱", "收盤", "共振分數", "艙位共識", "命中戰法", "守13MA",
+                                              "長期趨勢"])]
   else:
     body = [f"{scanned}，入選 {len(plan)} 檔（共振 ≥ {min_score} 分、守住 13MA、法人未賣超）。",
-            _cols(plan, ["代號", "名稱", "收盤", "漲跌%", "共振分數", "艙位共識", "評等", "命中戰法", "籌碼"])]
+            _cols(plan, ["代號", "名稱", "收盤", "漲跌%", "共振分數", "艙位共識", "評等", "命中戰法", "籌碼", "長期趨勢"])]
+    if "長期趨勢" in plan:
+      tr = plan["長期趨勢"].value_counts()
+      body.append("入選標的的長期趨勢（第 33 艙）：" + "、".join(f"{k} {v} 檔" for k, v in tr.items())
+                  + "。「非三大趨勢」是基本面或題材股，持有理由要寫清楚、持有期間可能較短。")
   if not scan.empty and "艙位訊號" in scan and scan["艙位訊號"].map(bool).any():
     mat = cm.matrix_table(scan)
     br = cm.breadth_table(scan)
@@ -441,14 +457,17 @@ def build_sections(votes, info, total, regime, plan, scan, chips_day, group, cap
     h, body = preopen.section(preopen_fc, sells=sells, buys=buys)
     sec.append((f"七、{h}", body))
 
-  appx = ["29 個艙位在本報告中的角色（示範值、需另外下載或盤中才有的資料不納入固定規則）：", cm.coverage_table(),
+  appx = [f"{len(cm.COVERAGE)} 個艙位在本報告中的角色（示範值、非固定規則的艙不納入）：", cm.coverage_table(),
           "多策略共振矩陣各艙的多／空規則：", cm.rules_table()]
   if not scan.empty and "艙位訊號" in scan and scan["艙位訊號"].map(bool).any():
     appx += [f"艙位廣度（「{group}」{len(scan)} 檔）：", cm.breadth_table(scan)]
   sec.append(("附錄、各艙整合對照", appx))
 
   notes = [f"資料截至 {info['date']}（若在台股盤中產生，當日 K 棒尚未收盤）。"
-           f"籌碼來自雷達艙 {chips_day or '（未取得）'} 的掃描，僅涵蓋雷達自選股。",
+           f"籌碼來自雷達艙 {chips_day or '（未取得）'} 的掃描，僅涵蓋雷達自選股。"
+           f"盤後定價欄用 {after_day or '（未取得）'} 的資料；"
+           + (f"0930 欄用本次在 0930 艙產生的 {n_0930} 檔盤前候選。" if n_0930
+              else "0930 欄整欄中性（這次沒有先在 0930 艙產生盤前候選名單）。"),
            "期現價差需要永豐連線，本版未納入投票；回測艙的績效為示範值，未採用。開盤前預測的夜盤來自期交所盤後行情（夜盤進行中改用永豐即時價）。PCR 為期交所每日盤後公布值。",
            "本報告由固定規則產生，僅供技術分析參考，不構成投資建議。"]
   sec.append(("附註", notes))
@@ -681,7 +700,7 @@ def render_summary_cabin(deps: dict):
 
   b1, b2 = st.columns([1, 1])
   run = b1.button("🚀 產生今日總結報告", type="primary", key="sm_run",
-                  help="依序執行：大盤 8 票投票 → 掃描選股族群 → 籌碼確認 → 風控，產生一頁報告")
+                  help="依序執行：大盤 8 票投票＋恐慌溫度 → 掃描選股族群（21 個艙位規則）→ 籌碼與盤後定價確認 → 風控，產生一頁報告")
   b1.caption(f"會一併掃描「{group}」{len(groups[group])} 檔（族群在上方「⚙️ 本艙設定」選）")
   if b2.button("🔄 清除快取重新抓取", key="sm_refresh"):
     market_votes.clear()
@@ -711,6 +730,16 @@ def render_summary_cabin(deps: dict):
       scan = scan_group(tuple(groups[group]), deps)
     chips, chips_day = radar_chips()
     scan = cm.apply_radar(scan, chips)
+    after_sig, after_day = cm.after_hours_signals()                         # 第 27 艙
+    scan = cm.apply_external(scan, "after", after_sig)
+    cands_0930 = st.session_state.get("bw0930_cands") or []                  # 第 19 艙（需先在原艙產生）
+    scan = cm.apply_external(scan, "s0930", cm.s0930_signals(cands_0930))
+    if not scan.empty:                                                       # 第 33 艙長期趨勢標籤
+      trends = cm.long_trends(list(scan["代號"]))
+      if trends:
+        scan["長期趨勢"] = scan["代號"].map(trends)
+    with st.spinner("計算恐慌溫度（第 32 艙）…"):
+      panic = cm.panic_status()
     try:
       twii = chart_data("^TWII")
     except Exception:  # noqa: BLE001
@@ -727,7 +756,9 @@ def render_summary_cabin(deps: dict):
     title = f"每日綜合戰情總結報告 {info['date']}"
     st.session_state["sm_report"] = (title, build_sections(votes, info, total, regime, plan, scan,
                                                            chips_day, group, capital, len(groups[group]),
-                                                           buys=buys, sells=sells, preopen_fc=fc, twii=twii),
+                                                           buys=buys, sells=sells, preopen_fc=fc, twii=twii,
+                                                           panic=panic, after_day=after_day,
+                                                           n_0930=len(cands_0930)),
                                   regime, total, info, len(votes))
     st.session_state["sm_trade"] = (buys, sells, added)
     st.session_state["sm_report_at"] = pd.Timestamp.now(tz="Asia/Taipei").strftime("%m/%d %H:%M")

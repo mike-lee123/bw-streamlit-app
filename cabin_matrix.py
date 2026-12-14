@@ -1,10 +1,11 @@
 """每日綜合戰情總結艙的「各艙訊號矩陣」與圖表式報告。
 
 把各艙的核心判斷改寫成逐檔的多／空／中性訊號（+1／−1／0），讓總結艙一次看到：
-  - 每檔股票在 17 個艙位規則下的訊號（熱力圖）
+  - 每檔股票在 21 個艙位規則下的訊號（熱力圖）
   - 每個艙位在族群裡偏多／偏空的比例（廣度圖）
   - 大盤 8 票、風控資金配置、加權指數支撐壓力（圖表）
 全部是固定規則，每一格都能追回是哪一艙、哪條規則。app.py 的策略函式由 deps["bw"] 傳入。
+33 個艙位在報告裡的角色見 COVERAGE（大盤層級的第 32 艙恐慌監測見 panic_status，不進個股矩陣）。
 """
 
 from __future__ import annotations
@@ -39,6 +40,12 @@ CABINS = [
   ("radar", "📡 法說會籌碼雷達", "法人 5 日買超 → 多；賣超 → 空（只涵蓋雷達自選股，其餘中性）"),
   ("triple", "🧭 MACD×KD×RSI 三關", "MACD 零軸上方紅柱＋KD 乾淨交叉或鈍化後回檔＋RSI 無頂背離（三關全過）→ 多；"
    "頂部三到位（RSI 頂背離＋MACD 死叉＋K 跌破 80），或 MACD 零軸下方且柱狀體為負 → 空"),
+  ("three", "🎯 MACD×布林×20MA 三條件", "C1～C6 六條件＋週線、流動性濾網同日成立 → 多；收盤跌破 20MA 且 20MA 下彎 → 空"
+   "（大盤濾網改由總結艙燈號負責，這裡不重複套用）"),
+  ("wealth", "🌱 三條財富・週月線", "週線向上（收 > 10 週線且上彎、10 週 > 30 週）且月線向上（收 > 6 月線且上彎）→ 多；"
+   "週線、月線都不是向上 → 空"),
+  ("after", "🕑 盤後定價", "最新一天盤後定價：收盤價買不到（未成交買量 > 賣量）→ 多；收盤價賣不掉 → 空（14:30 前用前一交易日）"),
+  ("s0930", "🌅 0930強勢股", "列入 0930 艙盤前候選名單 → 多；不出空方（需先在 0930 艙按「產生盤前候選名單」，否則整欄中性）"),
 ]
 CABIN_KEYS = [k for k, _, _ in CABINS]
 CABIN_NAME = {k: n for k, n, _ in CABINS}
@@ -63,7 +70,7 @@ COVERAGE = [
   ("📈 Fibonacci 回撤戰法", "個股矩陣＋明日觀察", "個股回撤買點；加權指數費波那契支撐壓力"),
   ("💥 量能斜率扣底艙", "個股矩陣", "AAA／AA 級"),
   ("🌐 全策略大聯軍總合指揮艙", "選股主分數", "共振分數決定入選門檻"),
-  ("🌅 0930強勢股艙", "未採用", "需另下載 20 日證交所資料，請在原艙執行"),
+  ("🌅 0930強勢股艙", "個股矩陣（需先在原艙產生名單）", "沿用同一工作階段在 0930 艙產生的盤前候選名單（入選 → 多）；沒產生過則整欄中性，不另外下載 20 日證交所資料"),
   ("🧠 AI投資研究團隊艙", "AI 研判（選用）", "規則報告之外，第八段可請 Claude 撰寫研判"),
   ("📈 多源即時量化研報艙", "未採用", "互動研報，非固定規則"),
   ("📐 13MA的魔力艙", "大盤投票＋個股矩陣＋出場", "13MA 多空開關一票；個股 13MA 狀態；持股出場線"),
@@ -71,12 +78,13 @@ COVERAGE = [
   ("⚖️ 期現對照・13MA艙", "開盤前預測", "台指期夜盤在第七段；期現價差需永豐連線，不計票"),
   ("💱 台幣匯率×台股艙", "大盤投票", "股匯象限一票"),
   ("📋 每日綜合戰情總結艙", "本艙", "彙整"),
-  ("🕑 盤後定價艙", "未採用", "14:30 後才有資料，請在原艙查看"),
+  ("🕑 盤後定價艙", "個股矩陣", "最新一天盤後定價的未成交買賣量：收盤價買不到 → 多、賣不掉 → 空（14:30 前為前一交易日）"),
   ("📦 箱型 × n² Gate艙", "個股矩陣", "箱型 n² 四道 Gate 決策"),
   ("🦅 選擇權大師艙（四重共振）", "個股矩陣", "四正四誤戰術狀態"),
-  ("🎯 MACD×布林×20MA 三條件艙", "未採用", "訊號很少（六條件同日成立），請在原艙掃描全市場"),
+  ("🎯 MACD×布林×20MA 三條件艙", "個股矩陣", "六條件同日成立才偏多（訊號很少）；跌破下彎的 20MA 偏空。全市場掃描與回測請在原艙"),
   ("🧭 MACD×KD×RSI 三關過濾艙", "個股矩陣", "三關全過 → 多；頂部三到位或 MACD 零軸下方綠柱 → 空（不看第 ④ 關拉回量縮）"),
-  ("😱 恐慌監測艙", "未採用", "大盤恐慌溫度（VIX、PCR、融資維持率、跌停家數、外資期貨）請在原艙查看；PCR 已在大盤投票"),
+  ("😱 恐慌監測艙", "大盤環境（參考，不計票）", "第一段附恐慌溫度：台指 VIX、PCR、融資維持率、跌停家數、外資台指期淨空單的恐慌升溫／見底訊號；不改變 8 票燈號（PCR 已在投票內）"),
+  ("🌱 三條財富長期趨勢艙", "個股矩陣＋長期趨勢標籤", "週月線同時向上 → 多；選股名單標出屬於稀缺資產、AI 修路、AI 應用或非三大趨勢。基本面全市場篩選（營收、毛利、ROE、法人、大戶）請在原艙"),
 ]
 
 
@@ -137,6 +145,87 @@ def _triple_signal(df: pd.DataFrame) -> int:
   return 1 if bool(last["G1"] and last["G2"] and last["G3"]) else 0
 
 
+def _three_signal(df: pd.DataFrame) -> int:
+  import three_signal_cabin as t3
+  p = t3.Params(use_market=False)          # 大盤濾網由總結艙燈號負責
+  d = t3.add_indicators(df[["Open", "High", "Low", "Close", "Volume"]], p)
+  if bool(t3.final_signal(d, p).iloc[-1]):
+    return 1
+  ma20 = d["MA20"]
+  return -1 if float(d["Close"].iloc[-1]) < float(ma20.iloc[-1]) < float(ma20.iloc[-1 - p.ma_slope_days]) else 0
+
+
+def _wealth_signal(df: pd.DataFrame) -> int:
+  from tw_screener import technical
+  px = df[["Open", "High", "Low", "Close", "Volume"]].rename(columns=str.lower).rename_axis("date").reset_index()
+  px["date"] = pd.to_datetime(px["date"])
+  if px["date"].dt.tz is not None:
+    px["date"] = px["date"].dt.tz_localize(None)
+  a = technical.analyze(px)
+  w, m = a.get("週線向上"), a.get("月線向上")
+  if w is True and m is True:
+    return 1
+  return -1 if w is False and m is False else 0
+
+
+def apply_external(scan: pd.DataFrame, key: str, signals: dict) -> pd.DataFrame:
+  """把逐檔外部訊號（代號 → +1／−1／0）寫進矩陣的 key 欄，並重算多空艙數。沒列到的代號為中性。"""
+  if scan.empty or "艙位訊號" not in scan:
+    return scan
+  scan = scan.copy()
+  scan["艙位訊號"] = [{**s, key: int(signals.get(c, 0))} for s, c in zip(scan["艙位訊號"], scan["代號"])]
+  scan["多方艙數"] = scan["艙位訊號"].map(lambda s: sum(x > 0 for x in s.values()))
+  scan["空方艙數"] = scan["艙位訊號"].map(lambda s: sum(x < 0 for x in s.values()))
+  scan["艙位共識"] = [f"多 {u}／空 {d}" for u, d in zip(scan["多方艙數"], scan["空方艙數"])]
+  return scan
+
+
+def after_hours_signals() -> tuple[dict, str]:
+  """第 27 艙：最新一天上市＋上櫃盤後定價 → {代號: +1/−1/0}, 資料日。取不到回傳 ({}, 說明)。"""
+  try:
+    import after_hours_cabin as ah
+    frames = [f for f in (ah.twse_latest(), ah.tpex_latest()) if not f.empty]
+  except Exception as e:  # noqa: BLE001
+    return {}, f"盤後定價取得失敗：{e}"
+  if not frames:
+    return {}, "盤後定價查無資料"
+  out, days = {}, set()
+  for f in frames:
+    days |= set(map(str, f["日期"].dropna().unique()))
+    b, a = f["未成交買量(張)"].fillna(0), f["未成交賣量(張)"].fillna(0)
+    out.update(dict(zip(f["代號"].astype(str), np.sign(b - a).astype(int))))
+  return out, "、".join(sorted(days))
+
+
+def s0930_signals(cands) -> dict:
+  """第 19 艙：0930 艙產生的盤前候選名單（list of dict，含 code）→ 入選 +1。"""
+  return {str(c.get("code")): 1 for c in (cands or []) if c.get("code")}
+
+
+def panic_status() -> dict | None:
+  """第 32 艙恐慌溫度（不計票）：{"燈號", "升溫", "見底", "表"}；取不到回傳 None。"""
+  try:
+    import panic_monitor as pm
+    ev = pm.evaluate(pm.build_frame(20))
+    light, heat, bottom = pm.overall(ev)
+  except Exception:  # noqa: BLE001
+    return None
+  table = ev.assign(恐慌升溫=ev["恐慌升溫"].map({True: "🔥 是", False: "—"}).fillna("無資料"),
+                    見底訊號=ev["見底訊號"].map({True: "🌱 是", False: "—"}).fillna("無資料"))
+  return {"燈號": light, "升溫": heat, "見底": bottom, "表": table}
+
+
+def long_trends(codes) -> dict:
+  """第 33 艙：代號 → 三條長期趨勢（稀缺資產、AI 修路、AI 應用、非三大趨勢）。產業表取不到回傳空 dict。"""
+  try:
+    from tw_screener import datasource as ds
+    from tw_screener import principles as pr
+    ind = ds.stock_info().set_index("stock_id")["industry"]
+  except Exception:  # noqa: BLE001
+    return {}
+  return {c: pr.stock_trend(c, ind.get(c, "")) for c in codes}
+
+
 def _safe(fn, *a) -> int:
   try:
     return int(fn(*a))
@@ -145,7 +234,7 @@ def _safe(fn, *a) -> int:
 
 
 def stock_signals(df: pd.DataFrame, bw: dict, conf: dict, az=None) -> dict[str, int]:
-  """一檔股票在各艙規則下的訊號（radar 另外補）。df：日 K（Open/High/Low/Close/Volume）。
+  """一檔股票在各艙規則下的訊號（radar、after、s0930 另外補）。df：日 K（Open/High/Low/Close/Volume）。
   bw：app.py 的策略函式；conf：bw_master_confluence 的結果（避免重算）。"""
   c, v = df["Close"], df["Volume"]
   close = float(c.iloc[-1])
@@ -261,7 +350,9 @@ def stock_signals(df: pd.DataFrame, bw: dict, conf: dict, az=None) -> dict[str, 
   sig["box"] = _safe(_box_signal, df, az)
   sig["opt"] = _safe(_opt_signal, df)
   sig["triple"] = _safe(_triple_signal, df)
-  sig["radar"] = 0
+  sig["three"] = _safe(_three_signal, df)
+  sig["wealth"] = _safe(_wealth_signal, df)
+  sig["radar"] = sig["after"] = sig["s0930"] = 0     # 由 apply_radar／apply_external 補
   return sig
 
 
