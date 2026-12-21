@@ -448,24 +448,10 @@ def _show(m: dict):
              + (f"，約 US${m['cost']:.3f}" if m["cost"] is not None else ""))
 
 
-# app.py 固定深色背景；瀏覽器是淺色主題時，預設的深色字會看不見，所以本艙自己指定配色
-CSS = """<style>
-.st-key-agent_cabin :is(p, li, label, h1, h2, h3, h4, td, th, summary, summary span) {color:#f1f5f9 !important}
-.st-key-agent_cabin [data-testid="stCaptionContainer"] {opacity:1 !important}
-.st-key-agent_cabin [data-testid="stCaptionContainer"] p {color:#a9b4c4 !important; opacity:1 !important}
-.st-key-agent_cabin :is([data-testid="stChatMessage"], details) {background:#121826; border-color:#2b3a55}
-.st-key-agent_cabin button[data-testid^="stBaseButton"] {background:#1f293d; border-color:#3b4b68}
-.st-key-agent_cabin button:disabled {opacity:.5}
-.st-key-agent_cabin :is([data-testid="stChatInput"], [data-testid="stChatInput"] div, [data-testid="stTextInputRootElement"], [data-testid="stTextInputRootElement"] div, pre) {background:#1a2334 !important}
-.st-key-agent_cabin :is(textarea, input, pre code, pre code span) {color:#f1f5f9 !important; background:transparent !important}
-.st-key-agent_cabin :is(textarea, input)::placeholder {color:#a9b4c4 !important}
-</style>"""
-
-
 def render_agent_cabin(deps: dict):
   """deps：fetch, confluence, atr, risk_mgr, groups, names, bw, universe（股票代號表）, ma13（指標、回測函式）"""
-  st.markdown(CSS, unsafe_allow_html=True)
-  with st.container(key="agent_cabin"):
+  st.markdown(ai_brief.DARK_CSS, unsafe_allow_html=True)
+  with st.container(key="dark_agent"):
     _render(deps)
 
 

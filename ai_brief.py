@@ -74,6 +74,21 @@ def _secret(name: str) -> str:
     return ""
 
 
+# app.py 固定深色背景；瀏覽器是淺色主題時，預設的深色字會看不見，所以 AI 相關區塊自己指定配色
+# 用法：st.markdown(DARK_CSS, unsafe_allow_html=True)，再把內容放進 st.container(key="dark_…")
+DARK_CSS = """<style>
+[class*="st-key-dark_"] :is(p, li, label, h1, h2, h3, h4, td, th, summary, summary span) {color:#f1f5f9 !important}
+[class*="st-key-dark_"] [data-testid="stCaptionContainer"] {opacity:1 !important}
+[class*="st-key-dark_"] [data-testid="stCaptionContainer"] p {color:#a9b4c4 !important; opacity:1 !important}
+[class*="st-key-dark_"] :is([data-testid="stChatMessage"], details, summary) {background:#121826 !important; border-color:#2b3a55}
+[class*="st-key-dark_"] button[data-testid^="stBaseButton"] {background:#1f293d; border-color:#3b4b68}
+[class*="st-key-dark_"] button:disabled {opacity:.5}
+[class*="st-key-dark_"] :is([data-testid="stChatInput"], [data-testid="stChatInput"] div, [data-testid="stTextInputRootElement"], [data-testid="stTextInputRootElement"] div, pre) {background:#1a2334 !important}
+[class*="st-key-dark_"] :is(textarea, input, pre code, pre code span) {color:#f1f5f9 !important; background:transparent !important}
+[class*="st-key-dark_"] :is(textarea, input)::placeholder {color:#a9b4c4 !important; -webkit-text-fill-color:#a9b4c4 !important}
+</style>"""
+
+
 def key_box(prefix: str) -> str:
   """第 26 艙 AI 研判與第 34 艙 Agent 共用：回傳可用的金鑰，空字串＝不能呼叫 AI。
   網站是公開的：擁有者的金鑰只給本機自用（LOCAL_DATA_FILES 開啟），或輸入正確 AGENT_PIN 的人；
@@ -81,7 +96,8 @@ def key_box(prefix: str) -> str:
   owner = api_key() or ""
   if owner and ts.files_enabled():
     return owner
-  with st.expander("🔑 Claude 金鑰", expanded=True):
+  st.markdown(DARK_CSS, unsafe_allow_html=True)
+  with st.container(key=f"dark_{prefix}_box"), st.expander("🔑 Claude 金鑰", expanded=True):
     pin = _secret("AGENT_PIN")
     if owner and pin:
       typed = st.text_input("AI 密碼（使用網站擁有者的金鑰）", type="password", key=f"{prefix}_pin")

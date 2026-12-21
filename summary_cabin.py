@@ -814,8 +814,9 @@ def render_ai_section(title: str, sections) -> tuple[str, list] | None:
   st.markdown("#### 八、🧠 AI 研判（Claude 撰寫，僅供參考）")
   key = ai_brief.key_box("sm_ai")
   if not key:
-    st.info("要產生 AI 研判，請在上方輸入 AI 密碼，或填自己的 Anthropic API 金鑰。規則報告本身不受影響。"
-            "（網站擁有者：Secrets 要同時有 `ANTHROPIC_API_KEY` 和 `AGENT_PIN`，才會出現密碼欄。）")
+    with st.container(key="dark_sm_ai_note"):
+      st.info("要產生 AI 研判，請在上方輸入 AI 密碼，或填自己的 Anthropic API 金鑰。規則報告本身不受影響。"
+              "（網站擁有者：Secrets 要同時有 ANTHROPIC_API_KEY 和 AGENT_PIN，才會出現密碼欄。）")
     return None
   report_md = to_markdown(title, sections)
   model = ai_brief.model_name()
