@@ -31,7 +31,7 @@
    "n_20d": 0,
    "avg_excess_20d": null,
    "hit_rate_20d": null,
-   "n_total": 19
+   "n_total": 22
   },
   {
    "signal_type": "🔵 三方共振",
@@ -42,7 +42,7 @@
    "n_20d": 0,
    "avg_excess_20d": null,
    "hit_rate_20d": null,
-   "n_total": 2
+   "n_total": 4
   },
   {
    "signal_type": "🟢 默默吸籌",
@@ -53,7 +53,7 @@
    "n_20d": 0,
    "avg_excess_20d": null,
    "hit_rate_20d": null,
-   "n_total": 23
+   "n_total": 32
   }
  ],
  "signals": [
@@ -214,19 +214,19 @@
    "n_total": 2
   },
   {
-   "broker": "瑞銀",
-   "direction": "up",
-   "n_20d": 2,
-   "avg_excess_20d": 4.17,
-   "hit_rate_20d": 50,
-   "n_total": 2
-  },
-  {
    "broker": "高盛",
    "direction": "up",
    "n_20d": 2,
    "avg_excess_20d": 7.62,
    "hit_rate_20d": 100,
+   "n_total": 2
+  },
+  {
+   "broker": "瑞銀",
+   "direction": "up",
+   "n_20d": 2,
+   "avg_excess_20d": 4.17,
+   "hit_rate_20d": 50,
    "n_total": 2
   },
   {
@@ -294,20 +294,20 @@
    "n_total": 1
   },
   {
-   "broker": "花旗",
-   "direction": "down",
+   "broker": "投顧",
+   "direction": "up",
    "n_20d": 0,
    "avg_excess_20d": null,
    "hit_rate_20d": null,
    "n_total": 2
   },
   {
-   "broker": "美系外資",
+   "broker": "花旗",
    "direction": "down",
    "n_20d": 0,
    "avg_excess_20d": null,
    "hit_rate_20d": null,
-   "n_total": 1
+   "n_total": 2
   },
   {
    "broker": "大摩",
@@ -327,6 +327,14 @@
   },
   {
    "broker": "大和",
+   "direction": "down",
+   "n_20d": 0,
+   "avg_excess_20d": null,
+   "hit_rate_20d": null,
+   "n_total": 1
+  },
+  {
+   "broker": "美系外資",
    "direction": "down",
    "n_20d": 0,
    "avg_excess_20d": null,
