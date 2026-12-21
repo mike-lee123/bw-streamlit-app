@@ -12,6 +12,7 @@
 - 第 29 艙「🦅 選擇權大師艙（四重共振）」（`options_master_cabin.py`）：選擇權大師 V6.9.9——全球 AI 變盤預測、台積電 ADR 折溢價、台指選擇權（TXO）大師階梯防線與權利金估算、大聯軍四重籌碼共振掃描（可在側欄上傳自選股清單與集保股權分散表）。和第 8 艙「⚔️ 選擇權」是不同的程式。
 - 第 30 艙「🎯 MACD×布林×20MA 三條件艙」（`three_signal_cabin.py`）：桌面「選股邏輯三條件.pdf」的補強版——MACD 柱狀體翻正不縮回 × 布林低檔開口向上 × 站上上彎 20MA 帶量 × 乖離 < 6% × KD > 20 × 5／10／20MA 黃金交叉（近 5 天內形成多頭排列；C5、C6 可關閉），加大盤、週線、流動性三道濾網。分「🔎 選股掃描」（全部上市櫃股票＋ETF〔約 2,000 檔，第一次下載約 5 分鐘，同一天再掃描約 40 秒〕、戰略分組或自訂代號；列出今天各條件通過檔數、卡關原因、最接近成立 Top 10 與每檔上次訊號日）、「📈 單檔訊號圖」、「🧪 回測」（隔日開盤進場；−3% 停損／跌破 20MA／+1.5R 停利一半＋10MA 移動停利／時間停損，扣手續費與證交稅）、「📏 部位計算」（每筆固定風險反推部位）、「📖 規則」。規則以模組 docstring 為準。資料來自 Yahoo。網址加 `?cabin=three` 直接打開。
 - 第 33 艙「🌱 三條財富長期趨勢艙」（`wealth_trend_cabin.py`＋`tw_screener/`）：台股＋ETF 篩選。先看「ETF 總表」（五層分類、主題資金流向、成分股集中度）→「個股篩選」（營收年增、毛利率連續改善、ROE、營業現金流、法人、千張大戶，再看週月線與整理區突破，分成波段追蹤／短線題材／等週月線翻多；「差一項」潛力排行與深入檢查）→「決策日誌」（進場前檢查清單與部位計算，存在 `data/wealth_journal.csv`，雲端重啟會清空，請下載備份）。每檔標出屬於哪條長期趨勢（稀缺資產、AI 修路、AI 應用）並依情境跳出判斷力提醒。資料來自公開資訊觀測站、證交所、櫃買、集保、FinMind（Secrets 可設 `FINMIND_TOKEN`）、Yahoo；永豐即時報價共用左側控制台連線。網址加 `?cabin=wealth` 直接打開。來源是桌面「三條財富長期趨勢\tw_screener」：核心模組更新後在上層資料夾執行 `python sync_wealth_trend.py`，不要直接改 `tw_screener/`。
+- 第 34 艙「🤖 多艙會診 Agent艙」（`agent_cabin.py`）：用中文問，例如「聯發科現在能進場嗎？各艙有沒有矛盾？」。Claude 自己挑工具查各艙（21 艙會診、大盤燈號、恐慌溫度、進場與出場條件、回測、族群掃描），比對矛盾後回答。**所有數字由各艙的程式計算**，回答裡的數字會和計算結果核對，對不上會警示；沒有下單功能。持股與戰績預設不開放，打開開關才會送出（不送股數）。每題約 40 秒，回答下方顯示用量與估計費用。金鑰：本機（`LOCAL_DATA_FILES` 開啟）直接用 Secrets 的 `ANTHROPIC_API_KEY`；公開網站要在 Secrets 加 `AGENT_PIN`（第 26 艙的 AI 研判也用同一組密碼），輸入正確密碼才會用擁有者的金鑰，否則訪客要填自己的金鑰。網址加 `?cabin=agent` 直接打開。
 
 這兩艙由桌面 `箱型整理` 資料夾的原始程式產生：原始程式更新後，在上層資料夾執行 `python sync_box_options.py` 重新產生，不要直接改 `box_cabin.py`、`options_master_cabin.py`、`箱型整理/`。
 
@@ -43,6 +44,8 @@
 | `daily_report.py`、`setup_schedule.ps1` | 每日自動報告（只在本機跑，不影響雲端）：Windows 工作排程器週一～五 08:30 推開盤前預測、17:45 在背景跑第 26 艙並把 HTML 報告存進 `reports/`、推 Telegram（Secrets 的 `TELEGRAM_BOT_TOKEN`、`TELEGRAM_CHAT_ID`）。休市日自動略過；失敗會重試 3 次。手動測試：`python daily_report.py post --no-send --force` |
 | `preopen.py` | 開盤前 6 大指標投票與開盤點位預估（總結艙、全商品艙共用） |
 | `taifex_pcr.py` | 期交所臺指選擇權 Put/Call Ratio（選擇權艙、總結艙共用） |
+| `agent_cabin.py` | 第 34 艙 多艙會診 Agent（`SYSTEM` 是判讀規則，`TOOLS`／`CabinTools` 是工具） |
+| `tests/test_agent.py` | 第 34 艙的測試：`python tests/test_agent.py`，不連 Claude、不用金鑰 |
 | `requirements.txt` | 套件 |
 | `0930強勢股/` | 第 19 艙的選股引擎 |
 | `股票Agent skills/` | 第 20 艙 AI 投資研究團隊（研究程式、已完成的研報） |

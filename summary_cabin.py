@@ -812,11 +812,10 @@ def render_ai_section(title: str, sections) -> tuple[str, list] | None:
   import ai_brief
 
   st.markdown("#### 八、🧠 AI 研判（Claude 撰寫，僅供參考）")
-  key, why = ai_brief.key_status()
+  key = ai_brief.key_box("sm_ai")
   if not key:
-    st.warning(f"讀不到金鑰：{why}")
-    st.info("尚未設定 Anthropic API 金鑰：本機寫在 `.streamlit/secrets.toml` 的 `ANTHROPIC_API_KEY = \"sk-ant-...\"`，"
-            "Streamlit Cloud 在 App settings → Secrets 加同一行。設定後重新整理即可使用。")
+    st.info("要產生 AI 研判，請在上方輸入 AI 密碼，或填自己的 Anthropic API 金鑰。規則報告本身不受影響。"
+            "（網站擁有者：Secrets 要同時有 `ANTHROPIC_API_KEY` 和 `AGENT_PIN`，才會出現密碼欄。）")
     return None
   report_md = to_markdown(title, sections)
   model = ai_brief.model_name()

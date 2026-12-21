@@ -4,7 +4,7 @@
 防呆：產生後檢查 AI 文中出現的數字是否都能在規則報告裡找到，對不上的列出警示。
 
 金鑰：Streamlit secrets 的 ANTHROPIC_API_KEY（本機 .streamlit/secrets.toml，雲端在 App settings → Secrets），
-或環境變數 ANTHROPIC_API_KEY。模型可用 secrets 的 ANTHROPIC_MODEL 覆寫，預設 claude-opus-5-5。
+或環境變數 ANTHROPIC_API_KEY。公開網站要輸入 AGENT_PIN 才會用到擁有者的金鑰（見 key_box）。模型可用 secrets 的 ANTHROPIC_MODEL 覆寫，預設 claude-opus-5-5。
 """
 
 from __future__ import annotations
@@ -15,6 +15,9 @@ import re
 
 import anthropic
 import streamlit as st
+
+import pin_guard
+import trade_signals as ts
 
 _log = logging.getLogger(__name__)
 DEFAULT_MODEL = "claude-opus-5-5"
@@ -62,6 +65,40 @@ def key_status() -> tuple[str | None, str]:
 
 def api_key() -> str | None:
   return key_status()[0]
+
+
+def _secret(name: str) -> str:
+  try:
+    return str(st.secrets.get(name, "") or "").strip()
+  except Exception:  # noqa: BLE001
+    return ""
+
+
+def key_box(prefix: str) -> str:
+  """第 26 艙 AI 研判與第 34 艙 Agent 共用：回傳可用的金鑰，空字串＝不能呼叫 AI。
+  網站是公開的：擁有者的金鑰只給本機自用（LOCAL_DATA_FILES 開啟），或輸入正確 AGENT_PIN 的人；
+  其他訪客可填自己的金鑰（只存在這次瀏覽）。prefix 用來區分兩艙的輸入框。"""
+  owner = api_key() or ""
+  if owner and ts.files_enabled():
+    return owner
+  with st.expander("🔑 Claude 金鑰", expanded=True):
+    pin = _secret("AGENT_PIN")
+    if owner and pin:
+      typed = st.text_input("AI 密碼（使用網站擁有者的金鑰）", type="password", key=f"{prefix}_pin")
+      if pin_guard.check("AGENT_PIN", pin, str(typed or "")):
+        st.success("密碼正確。")
+        return owner
+      wait = pin_guard.locked_minutes("AGENT_PIN")
+      if wait:
+        st.error(f"錯太多次，請 {wait} 分鐘後再試。")
+      elif typed:
+        st.error("密碼不正確。")
+    own = str(st.text_input("或使用你自己的 Anthropic API 金鑰", type="password", key=f"{prefix}_key", placeholder="sk-ant-...",
+                            help="只存在這次瀏覽的記憶體，不會寫進檔案；費用算在你的帳號。") or "").strip()
+    if own and not own.startswith("sk-ant-"):
+      st.error("金鑰應該是 sk-ant- 開頭。")
+      return ""
+    return own
 
 
 def model_name() -> str:

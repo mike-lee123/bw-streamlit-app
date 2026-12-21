@@ -4573,6 +4573,7 @@ tabs_list = [
     "🧭 MACD×KD×RSI 三關過濾艙",
     "😱 恐慌監測艙",
     "🌱 三條財富長期趨勢艙",
+    "🤖 多艙會診 Agent艙",
 ]
 
 # 網址參數 ?cabin=radar&stock=3231：直接打開雷達艙並聚焦該股（雷達 Email 的連結用這個格式）；?cabin=fx 直接打開台幣匯率艙；?cabin=after 直接打開盤後定價艙
@@ -4582,7 +4583,8 @@ _qp_cabin_map = {"radar": "📡 法說會籌碼雷達艙", "fx": "💱 台幣匯
                   "after": "🕑 盤後定價艙", "three": "🎯 MACD×布林×20MA 三條件艙",
                   "triple": "🧭 MACD×KD×RSI 三關過濾艙",
                   "panic": "😱 恐慌監測艙",
-                  "wealth": "🌱 三條財富長期趨勢艙"}
+                  "wealth": "🌱 三條財富長期趨勢艙",
+                  "agent": "🤖 多艙會診 Agent艙"}
 _default_cabin = tabs_list.index(_qp_cabin_map[_qp_cabin]) if _qp_cabin in _qp_cabin_map else 0
 col_sel = st.selectbox("🎯 選擇要進入的實戰分頁艙", tabs_list, index=_default_cabin)
 st.markdown("---")
@@ -6707,6 +6709,16 @@ elif col_sel == "😱 恐慌監測艙":
       sj_retry=lambda fn: bw_sj_retry(fn, {"api": globals().get("global_sj_api"),
                                           "sim": globals().get("global_is_simulation", True)}),
   )
+
+elif col_sel == "🤖 多艙會診 Agent艙":
+  # 第 34 艙：Claude 挑工具、比對矛盾；所有數字由各艙的函式計算
+  from agent_cabin import render_agent_cabin
+  render_agent_cabin({
+      "fetch": fetch_from_yahoo_chart_api, "confluence": bw_master_confluence, "atr": calculate_atr,
+      "risk_mgr": MATradingManager, "groups": STRATEGIC_GROUPS, "names": ZHTW_MAP,
+      "bw": {"engine": AdvancedWyckoffQuantEngine, "rsi_div": detect_rsi_divergence_active},
+      "universe": stock_table, "ma13": (add_indicators, backtest),
+  })
 
 elif col_sel == "🌱 三條財富長期趨勢艙":
   # 第 33 艙：台股＋ETF 篩選（來源桌面「三條財富長期趨勢\tw_screener」，核心用 sync_wealth_trend.py 同步）
