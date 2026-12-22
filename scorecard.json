@@ -31,7 +31,7 @@
    "n_20d": 2,
    "avg_excess_20d": 2.87,
    "hit_rate_20d": 50,
-   "n_total": 22
+   "n_total": 25
   },
   {
    "signal_type": "🔵 三方共振",
@@ -53,7 +53,7 @@
    "n_20d": 1,
    "avg_excess_20d": 24.52,
    "hit_rate_20d": 100,
-   "n_total": 32
+   "n_total": 35
   }
  ],
  "signals": [
