@@ -6,9 +6,9 @@
    "n_5d": 2,
    "avg_excess_5d": 3.93,
    "hit_rate_5d": 50,
-   "n_20d": 0,
-   "avg_excess_20d": null,
-   "hit_rate_20d": null,
+   "n_20d": 1,
+   "avg_excess_20d": -1.86,
+   "hit_rate_20d": 100,
    "n_total": 2
   },
   {
@@ -28,9 +28,9 @@
    "n_5d": 19,
    "avg_excess_5d": -0.09,
    "hit_rate_5d": 58,
-   "n_20d": 2,
-   "avg_excess_20d": 2.87,
-   "hit_rate_20d": 50,
+   "n_20d": 3,
+   "avg_excess_20d": 2.97,
+   "hit_rate_20d": 33,
    "n_total": 25
   },
   {
@@ -50,8 +50,8 @@
    "n_5d": 23,
    "avg_excess_5d": 3.16,
    "hit_rate_5d": 70,
-   "n_20d": 1,
-   "avg_excess_20d": 24.52,
+   "n_20d": 2,
+   "avg_excess_20d": 23.66,
    "hit_rate_20d": 100,
    "n_total": 35
   }
@@ -73,9 +73,9 @@
    "n_5d": 18,
    "avg_excess_5d": 1.21,
    "hit_rate_5d": 39,
-   "n_20d": 15,
-   "avg_excess_20d": 4.54,
-   "hit_rate_20d": 40
+   "n_20d": 16,
+   "avg_excess_20d": 4.21,
+   "hit_rate_20d": 44
   },
   {
    "signal_type": "🟠 背離",
@@ -103,9 +103,9 @@
    "n_5d": 22,
    "avg_excess_5d": -1.5,
    "hit_rate_5d": 32,
-   "n_20d": 17,
-   "avg_excess_20d": 2.49,
-   "hit_rate_20d": 29
+   "n_20d": 18,
+   "avg_excess_20d": 1.26,
+   "hit_rate_20d": 28
   },
   {
    "signal_type": "🟢 黃金坑候選",
@@ -113,9 +113,9 @@
    "n_5d": 1,
    "avg_excess_5d": -4.5,
    "hit_rate_5d": 0,
-   "n_20d": 0,
-   "avg_excess_20d": null,
-   "hit_rate_20d": null
+   "n_20d": 1,
+   "avg_excess_20d": 9.27,
+   "hit_rate_20d": 100
   },
   {
    "signal_type": "⚪ 簡報下載或解析失敗，只列籌碼",
@@ -123,8 +123,8 @@
    "n_5d": 21,
    "avg_excess_5d": 3.49,
    "hit_rate_5d": 0,
-   "n_20d": 4,
-   "avg_excess_20d": 1.71,
+   "n_20d": 5,
+   "avg_excess_20d": -2.6,
    "hit_rate_20d": 0
   },
   {
@@ -143,8 +143,8 @@
    "n_5d": 80,
    "avg_excess_5d": -0.64,
    "hit_rate_5d": 0,
-   "n_20d": 71,
-   "avg_excess_20d": -0.85,
+   "n_20d": 72,
+   "avg_excess_20d": -0.81,
    "hit_rate_20d": 0
   }
  ],
@@ -160,9 +160,9 @@
   {
    "broker": "法人",
    "direction": "up",
-   "n_20d": 13,
-   "avg_excess_20d": -0.73,
-   "hit_rate_20d": 38,
+   "n_20d": 14,
+   "avg_excess_20d": -1.94,
+   "hit_rate_20d": 36,
    "n_total": 14
   },
   {

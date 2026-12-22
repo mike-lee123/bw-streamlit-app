@@ -162,10 +162,10 @@
   "title": "營運展望明確及 CPO 量產添利多 法人調高旺矽投資評等及目標價",
   "source": "經濟日報",
   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KSHhnbGlyTFhCZE9Nb1FGUl9tcEVXMGRfWjdDOFNkalNYMDFQLTFMWGVKU3NnRl90LXM2UlhCNXRkaFFwaFpRcmtITHFDWWhwcWpKT2QtWjRrYVXSAWBBVV95cUxPRG1nNEVDM0EybnVtX3E1WkRqcEpLR091MFBkN0NSQ3B2anR4WURDTmxLQzRsTlg2UnZfclBrZUkzalcyVVpxWDBTQXc0bGp0LTRyeDQtNXRNNHpPYmRCSmk?oc=5",
-  "close_base": null,
-  "close_20d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
+  "close_base": 4185,
+  "close_20d": 3295,
+  "ret_20d": -21.27,
+  "mkt_ret_20d": -3.63
  },
  {
   "stock_id": "3042",
@@ -238,20 +238,6 @@
   "mkt_ret_20d": 6.67
  },
  {
-  "stock_id": "2618",
-  "news_date": "2026-11-20",
-  "broker": "法人",
-  "direction": "up",
-  "target": null,
-  "title": "AI風暴不影響長榮航、華航逆風飛翔法人喊買調升目標價- 日報",
-  "source": "工商時報",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvTThBQmJUb2o2TGkwNTNvaDdqUkFsTXU3RThHN0NGV1h5dkY3dDBNc2d4VHRoQWNucDBqRmgwS1NFcnN4b3NiVG9iRGFaU3dwdFZ0MDhLSkkyT0dzQWVB?oc=5",
-  "close_base": 44.65,
-  "close_20d": 45.05,
-  "ret_20d": 0.9,
-  "mkt_ret_20d": 6.67
- },
- {
   "stock_id": "2881",
   "news_date": "2026-11-20",
   "broker": "FactSet 共識",
@@ -266,18 +252,32 @@
   "mkt_ret_20d": 6.67
  },
  {
-  "stock_id": "8046",
-  "news_date": "2026-11-19",
-  "broker": "外資",
-  "direction": "down",
+  "stock_id": "2618",
+  "news_date": "2026-11-20",
+  "broker": "法人",
+  "direction": "up",
   "target": null,
-  "title": "ABF三雄慘遭空襲！南電、景碩亮燈跌停 外資反手再砍目標價",
-  "source": "TVBS新聞",
-  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwYzRZVllJODR2OERLWE96REJIc1pJN3RrZkFpQy00R20yN1BWUWUtM1BqZ3FCTXlncXVJRkJGb1JlWEtRTUJ0VmVXeFd2OFU?oc=5",
-  "close_base": 698,
-  "close_20d": 539,
-  "ret_20d": -22.78,
-  "mkt_ret_20d": -0.42
+  "title": "AI風暴不影響長榮航、華航逆風飛翔法人喊買調升目標價- 日報",
+  "source": "工商時報",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvTThBQmJUb2o2TGkwNTNvaDdqUkFsTXU3RThHN0NGV1h5dkY3dDBNc2d4VHRoQWNucDBqRmgwS1NFcnN4b3NiVG9iRGFaU3dwdFZ0MDhLSkkyT0dzQWVB?oc=5",
+  "close_base": 44.65,
+  "close_20d": 45.05,
+  "ret_20d": 0.9,
+  "mkt_ret_20d": 6.67
+ },
+ {
+  "stock_id": "2618",
+  "news_date": "2026-11-19",
+  "broker": "FactSet 共識",
+  "direction": "flat",
+  "target": 45,
+  "title": "討論牆| 鉅亨速報- Factset 最新調查：長榮航(2618-TW)EPS預估上修至4.25元，預估目標價為45元",
+  "source": "LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nX1k2ejc4SnZpbGNTamxWSXdfNlQ3c3NKTTdfcktkQVdHMjRZRnhlbVQ4OEdjeFhMeUNVZzMzaHA4YkNxclFKQzlHS1UyeTZsR3RXdDNoSm93ZHBzN3JzNmFIQ2E?oc=5",
+  "close_base": null,
+  "close_20d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
  },
  {
   "stock_id": "2317",
@@ -294,18 +294,18 @@
   "mkt_ret_20d": null
  },
  {
-  "stock_id": "2618",
+  "stock_id": "8046",
   "news_date": "2026-11-19",
-  "broker": "FactSet 共識",
-  "direction": "flat",
-  "target": 45,
-  "title": "討論牆| 鉅亨速報- Factset 最新調查：長榮航(2618-TW)EPS預估上修至4.25元，預估目標價為45元",
-  "source": "LINE TODAY",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nX1k2ejc4SnZpbGNTamxWSXdfNlQ3c3NKTTdfcktkQVdHMjRZRnhlbVQ4OEdjeFhMeUNVZzMzaHA4YkNxclFKQzlHS1UyeTZsR3RXdDNoSm93ZHBzN3JzNmFIQ2E?oc=5",
-  "close_base": null,
-  "close_20d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
+  "broker": "外資",
+  "direction": "down",
+  "target": null,
+  "title": "ABF三雄慘遭空襲！南電、景碩亮燈跌停 外資反手再砍目標價",
+  "source": "TVBS新聞",
+  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwYzRZVllJODR2OERLWE96REJIc1pJN3RrZkFpQy00R20yN1BWUWUtM1BqZ3FCTXlncXVJRkJGb1JlWEtRTUJ0VmVXeFd2OFU?oc=5",
+  "close_base": 698,
+  "close_20d": 539,
+  "ret_20d": -22.78,
+  "mkt_ret_20d": -0.42
  },
  {
   "stock_id": "3189",
@@ -1232,20 +1232,6 @@
   "mkt_ret_20d": null
  },
  {
-  "stock_id": "3189",
-  "news_date": "2026-10-26",
-  "broker": "",
-  "direction": "up",
-  "target": null,
-  "title": "欣興、景碩與南電股價香噴 ABF載板漲風拉升目標價",
-  "source": "自由財經",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12aGdoWHFyV0xMQ0gzZ3JoRkpIWmRNZ2x6cjRMUUktZi1wQkgya2JmU3p1Y05iVm05Nkw5aUVqUVN6UTk0NmpqUTlwcDVMWjJ6WmRlTlV1R1pJSERTbHlj0gFkQVVfeXFMTVBEelgwRFVXR01HNk5fNXRna1YtNjd2V0pYUy12ekFDcHl6WnduQ1hNYWdmR0xhQWVyMDJoaXUtRl91TzdWZDRkTktnd1BFOWhMNjFMLU1HRElhdG5Sd2VPOFhZeQ?oc=5",
-  "close_base": 986,
-  "close_20d": 467.5,
-  "ret_20d": -52.59,
-  "mkt_ret_20d": -20.05
- },
- {
   "stock_id": "3711",
   "news_date": "2026-10-26",
   "broker": "FactSet 共識",
@@ -1258,6 +1244,20 @@
   "close_20d": null,
   "ret_20d": null,
   "mkt_ret_20d": null
+ },
+ {
+  "stock_id": "3189",
+  "news_date": "2026-10-26",
+  "broker": "",
+  "direction": "up",
+  "target": null,
+  "title": "欣興、景碩與南電股價香噴 ABF載板漲風拉升目標價",
+  "source": "自由財經",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12aGdoWHFyV0xMQ0gzZ3JoRkpIWmRNZ2x6cjRMUUktZi1wQkgya2JmU3p1Y05iVm05Nkw5aUVqUVN6UTk0NmpqUTlwcDVMWjJ6WmRlTlV1R1pJSERTbHlj0gFkQVVfeXFMTVBEelgwRFVXR01HNk5fNXRna1YtNjd2V0pYUy12ekFDcHl6WnduQ1hNYWdmR0xhQWVyMDJoaXUtRl91TzdWZDRkTktnd1BFOWhMNjFMLU1HRElhdG5Sd2VPOFhZeQ?oc=5",
+  "close_base": 986,
+  "close_20d": 467.5,
+  "ret_20d": -52.59,
+  "mkt_ret_20d": -20.05
  },
  {
   "stock_id": "3189",
@@ -1526,18 +1526,18 @@
   "mkt_ret_20d": null
  },
  {
-  "stock_id": "2330",
+  "stock_id": "2881",
   "news_date": "2026-10-14",
-  "broker": "",
-  "direction": "flat",
-  "target": null,
-  "title": "台積電目標價、上漲空間曝 2奈米生產線排到「這時候」",
-  "source": "自由財經",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAteHBtSnRVVUV6QTRibmJucXlZN1VHV3dlQVBNSTg0aWMxWFJSUmE4MFhabFhnSkdaZy1Fc0QzSWR1RXEzUUJEaVk5cHczY3FnTHhCd1htbEVkTFk4Ujlv0gFkQVVfeXFMTUotN1VTbkhuLWdQNXpYMWpaaHp4eV9DZENfMGZEaTZaTG04OXdrNFJLLUhqSmRlRHZqSGplbEl2bHdfWnhkWGl3LWtCUGRlMmVSNVNrYWthdlZFR0NSazJhZnBrUQ?oc=5",
-  "close_base": null,
-  "close_20d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
+  "broker": "FactSet 共識",
+  "direction": "up",
+  "target": 142.5,
+  "title": "Factset 最新調查：富邦金(2881-TW)EPS預估下修至11.31元，預估目標價為142.5元｜新聞快訊｜豐雲學堂",
+  "source": "永豐金證券",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GbjdzRC1RM05icW03bTBKMmNEdC1hOUJLTWRPRHJkUGN6UTBfb0hIdU1meFhXS0xmYkM4T3dWVWROMFlNcWVVZk00UlFNZmkxMmZONXI3c2I0ckt0YWEtR0ItaENVWFg5RWF2TnAyTzJ0dm42OEE?oc=5",
+  "close_base": 160.5,
+  "close_20d": 161.5,
+  "ret_20d": 0.62,
+  "mkt_ret_20d": -10.18
  },
  {
   "stock_id": "2383",
@@ -1554,18 +1554,18 @@
   "mkt_ret_20d": null
  },
  {
-  "stock_id": "2881",
+  "stock_id": "2330",
   "news_date": "2026-10-14",
-  "broker": "FactSet 共識",
-  "direction": "up",
-  "target": 142.5,
-  "title": "Factset 最新調查：富邦金(2881-TW)EPS預估下修至11.31元，預估目標價為142.5元｜新聞快訊｜豐雲學堂",
-  "source": "永豐金證券",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GbjdzRC1RM05icW03bTBKMmNEdC1hOUJLTWRPRHJkUGN6UTBfb0hIdU1meFhXS0xmYkM4T3dWVWROMFlNcWVVZk00UlFNZmkxMmZONXI3c2I0ckt0YWEtR0ItaENVWFg5RWF2TnAyTzJ0dm42OEE?oc=5",
-  "close_base": 160.5,
-  "close_20d": 161.5,
-  "ret_20d": 0.62,
-  "mkt_ret_20d": -10.18
+  "broker": "",
+  "direction": "flat",
+  "target": null,
+  "title": "台積電目標價、上漲空間曝 2奈米生產線排到「這時候」",
+  "source": "自由財經",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAteHBtSnRVVUV6QTRibmJucXlZN1VHV3dlQVBNSTg0aWMxWFJSUmE4MFhabFhnSkdaZy1Fc0QzSWR1RXEzUUJEaVk5cHczY3FnTHhCd1htbEVkTFk4Ujlv0gFkQVVfeXFMTUotN1VTbkhuLWdQNXpYMWpaaHp4eV9DZENfMGZEaTZaTG04OXdrNFJLLUhqSmRlRHZqSGplbEl2bHdfWnhkWGl3LWtCUGRlMmVSNVNrYWthdlZFR0NSazJhZnBrUQ?oc=5",
+  "close_base": null,
+  "close_20d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
  },
  {
   "stock_id": "1303",
@@ -1764,20 +1764,6 @@
   "mkt_ret_20d": null
  },
  {
-  "stock_id": "2881",
-  "news_date": "2026-10-08",
-  "broker": "FactSet 共識",
-  "direction": "flat",
-  "target": 140,
-  "title": "Factset 最新調查：富邦金(2881-TW)EPS預估上修至11.58元，預估目標價為140元｜新聞快訊｜豐雲學堂",
-  "source": "永豐金證券",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IQnlGdlR4M05leUhuTUZrMlI0MmJnQmNjdzhoMmJqUmpUVmM2T1FoSzJXTXh5a0tVeVRuMWZteGtGcXVjdC1BVHlmTHRWaXkwSmJUZGY5bm5WV3JrWlZ4R2JNOVdpT0lCVDMxOF9fbWUyYXJpSEE?oc=5",
-  "close_base": null,
-  "close_20d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
   "stock_id": "2383",
   "news_date": "2026-10-08",
   "broker": "",
@@ -1786,6 +1772,20 @@
   "title": "台光電、台燿目標價高歌- 日報",
   "source": "工商時報",
   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DSF9qN1YwNmh5UVJHdmlWaENWR2dsN2xmeVVXVGhMZGZXcnBOcGtjU2JpWFFUQTdObGlYSTFRM0QzSklHRWR2LW94ZnUxWE5DWTJOZDMwUV8wS2ptVDFV?oc=5",
+  "close_base": null,
+  "close_20d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "stock_id": "2881",
+  "news_date": "2026-10-08",
+  "broker": "FactSet 共識",
+  "direction": "flat",
+  "target": 140,
+  "title": "Factset 最新調查：富邦金(2881-TW)EPS預估上修至11.58元，預估目標價為140元｜新聞快訊｜豐雲學堂",
+  "source": "永豐金證券",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IQnlGdlR4M05leUhuTUZrMlI0MmJnQmNjdzhoMmJqUmpUVmM2T1FoSzJXTXh5a0tVeVRuMWZteGtGcXVjdC1BVHlmTHRWaXkwSmJUZGY5bm5WV3JrWlZ4R2JNOVdpT0lCVDMxOF9fbWUyYXJpSEE?oc=5",
   "close_base": null,
   "close_20d": null,
   "ret_20d": null,
@@ -1806,20 +1806,6 @@
   "mkt_ret_20d": -13.39
  },
  {
-  "stock_id": "2383",
-  "news_date": "2026-10-07",
-  "broker": "",
-  "direction": "flat",
-  "target": null,
-  "title": "輝達、Google搶下單！台光電股價狂飆「目標價上看4位數」，為何外資敢喊出史上最高目標價？ | 下班經濟學 | 財經",
-  "source": "風傳媒",
-  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04ZnFfUDZxMFAyT3RQWUZ0cEd6cXNTYU5pM0I1YS03SVo0MlBCVlZPVTh4MVJBZVdkdWp2Ymoza3VaLU5qZ1RUUkNHSzNOdw?oc=5",
-  "close_base": null,
-  "close_20d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null
- },
- {
   "stock_id": "2330",
   "news_date": "2026-10-07",
   "broker": "",
@@ -1828,6 +1814,20 @@
   "title": "台積電法說前目標價先噴！麥格理喊4,410元、創內外資最高價",
   "source": "經濟日報",
   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzeHJxUlRLSkE5UU5FeXBBeFRWZnlWZUVmLTFJYmNZNWRpUGg1dFRNeC1acGJqV3Z5ajB0aVl6QmRBSDFTS0ljVVNNLS1iay12QmhuXzFSYXgxd9IBX0FVX3lxTFBLZGRFSU96ZzdZcERNNUVsU3NIaENzRXNrQjgzS2drdmJGZUhiblkxeTdjdVNUTnJZV2ViYld6N1pTaUlERlpoX2t4VUVLY0VpeVFuWnVwRzg5cFRaX1Zv?oc=5",
+  "close_base": null,
+  "close_20d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null
+ },
+ {
+  "stock_id": "2383",
+  "news_date": "2026-10-07",
+  "broker": "",
+  "direction": "flat",
+  "target": null,
+  "title": "輝達、Google搶下單！台光電股價狂飆「目標價上看4位數」，為何外資敢喊出史上最高目標價？ | 下班經濟學 | 財經",
+  "source": "風傳媒",
+  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04ZnFfUDZxMFAyT3RQWUZ0cEd6cXNTYU5pM0I1YS03SVo0MlBCVlZPVTh4MVJBZVdkdWp2Ymoza3VaLU5qZ1RUUkNHSzNOdw?oc=5",
   "close_base": null,
   "close_20d": null,
   "ret_20d": null,

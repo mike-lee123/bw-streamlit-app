@@ -172,80 +172,6 @@
   "analyzed_at": "2026-12-21 17:41"
  },
  {
-  "call_key": "7402_740220261217M003.pdf",
-  "stock_id": "7402",
-  "name": "邑錡",
-  "call_date": "2026-12-18",
-  "signal": "🟡 訊號不明顯",
-  "level": 0,
-  "market": "上櫃",
-  "tone": "樂觀",
-  "tone_score": 1,
-  "news_sentiment": 2,
-  "one_line": "邑錡第三季營收創新高，四大成長引擎看好未來發展。",
-  "guidance": [
-   "第三季營收創近五季新高，連續兩季獲利。",
-   "四大成長引擎包括雲端縮時相機、建築工程 SaaS、視覺 AI 及軍工影像。",
-   "開始出貨並貢獻營收的軍工影像表現亮眼。"
-  ],
-  "risks": [],
-  "notes": [
-   "融資 5 日增 69 張、法人賣超，籌碼由法人流向散戶",
-   "會後 1 個交易日法人合計 -30 張"
-  ],
-  "news_reason": "多篇報導聚焦於邑錡的財報表現及軍工市場前景，股價表現正面",
-  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/740220261217M003.pdf",
-  "chips": {
-   "close": 71.6,
-   "inst_5d": -228,
-   "trust_5d": 0,
-   "data_date": "2026-12-21",
-   "dealer_5d": -5,
-   "margin_5d": 69,
-   "volume_5d": 4321,
-   "foreign_5d": -228,
-   "inst_5d_pct": -5.3,
-   "price_5d_pct": 9.3,
-   "trust_streak": 0,
-   "foreign_streak": -1,
-   "after_call_days": 1,
-   "after_call_inst": -30,
-   "price_since_call_pct": 2.3
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null,
-   "upside_pct": null
-  },
-  "retail": {
-   "ok": true,
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "titles": [],
-   "posts_7d": 0,
-   "posts_30d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "ok": true,
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "base_date": null,
-  "price_at_report": 71.6,
-  "ret_5d": null,
-  "mkt_ret_5d": null,
-  "ret_20d": null,
-  "mkt_ret_20d": null,
-  "inst_20d": null,
-  "analyzed_at": "2026-12-21 17:41"
- },
- {
   "call_key": "8033_803320261217M001.pdf",
   "stock_id": "8033",
   "name": "雷虎",
@@ -314,6 +240,80 @@
   },
   "base_date": null,
   "price_at_report": 131.5,
+  "ret_5d": null,
+  "mkt_ret_5d": null,
+  "ret_20d": null,
+  "mkt_ret_20d": null,
+  "inst_20d": null,
+  "analyzed_at": "2026-12-21 17:41"
+ },
+ {
+  "call_key": "7402_740220261217M003.pdf",
+  "stock_id": "7402",
+  "name": "邑錡",
+  "call_date": "2026-12-18",
+  "signal": "🟡 訊號不明顯",
+  "level": 0,
+  "market": "上櫃",
+  "tone": "樂觀",
+  "tone_score": 1,
+  "news_sentiment": 2,
+  "one_line": "邑錡第三季營收創新高，四大成長引擎看好未來發展。",
+  "guidance": [
+   "第三季營收創近五季新高，連續兩季獲利。",
+   "四大成長引擎包括雲端縮時相機、建築工程 SaaS、視覺 AI 及軍工影像。",
+   "開始出貨並貢獻營收的軍工影像表現亮眼。"
+  ],
+  "risks": [],
+  "notes": [
+   "融資 5 日增 69 張、法人賣超，籌碼由法人流向散戶",
+   "會後 1 個交易日法人合計 -30 張"
+  ],
+  "news_reason": "多篇報導聚焦於邑錡的財報表現及軍工市場前景，股價表現正面",
+  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/740220261217M003.pdf",
+  "chips": {
+   "close": 71.6,
+   "inst_5d": -228,
+   "trust_5d": 0,
+   "data_date": "2026-12-21",
+   "dealer_5d": -5,
+   "margin_5d": 69,
+   "volume_5d": 4321,
+   "foreign_5d": -228,
+   "inst_5d_pct": -5.3,
+   "price_5d_pct": 9.3,
+   "trust_streak": 0,
+   "foreign_streak": -1,
+   "after_call_days": 1,
+   "after_call_inst": -30,
+   "price_since_call_pct": 2.3
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null,
+   "upside_pct": null
+  },
+  "retail": {
+   "ok": true,
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "titles": [],
+   "posts_7d": 0,
+   "posts_30d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "ok": true,
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "base_date": null,
+  "price_at_report": 71.6,
   "ret_5d": null,
   "mkt_ret_5d": null,
   "ret_20d": null,
@@ -401,6 +401,79 @@
   "analyzed_at": "2026-12-04 17:48"
  },
  {
+  "call_key": "6715_671520261204M001.pdf",
+  "stock_id": "6715",
+  "name": "嘉基",
+  "call_date": "2026-12-04",
+  "signal": "🟡 訊號不明顯",
+  "level": 0,
+  "market": "上市",
+  "tone": "中性",
+  "tone_score": 0,
+  "news_sentiment": 1,
+  "one_line": "簡報主要回顧第三季財務表現，未提供明確的未來營運或成長預期。",
+  "guidance": [
+   "管理層未明確表達未來營收、毛利或需求的展望。",
+   "僅回顧過去業績，未提及具體未來策略。",
+   "強調現金流及資產負債表健康，但未進一步展開未來展望"
+  ],
+  "risks": [],
+  "notes": [
+   "融資 5 日增 370 張、法人賣超，籌碼由法人流向散戶"
+  ],
+  "news_reason": "多篇新聞提到嘉基受邀參加論壇及積極佈局新市場，對公司未來發展正面",
+  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/671520261204M001.pdf",
+  "chips": {
+   "close": 305.5,
+   "inst_5d": -269,
+   "trust_5d": 65,
+   "data_date": "2026-12-04",
+   "dealer_5d": -1,
+   "margin_5d": 370,
+   "volume_5d": 3090,
+   "foreign_5d": -334,
+   "inst_5d_pct": -8.7,
+   "price_5d_pct": 9.3,
+   "trust_streak": -2,
+   "foreign_streak": -4,
+   "after_call_days": 0,
+   "after_call_inst": 0,
+   "price_since_call_pct": 0
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null,
+   "upside_pct": null
+  },
+  "retail": {
+   "ok": true,
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "titles": [],
+   "posts_7d": 0,
+   "posts_30d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "ok": true,
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "base_date": "2026-12-04",
+  "price_at_report": 305.5,
+  "ret_5d": -23.08,
+  "mkt_ret_5d": -10.13,
+  "ret_20d": null,
+  "mkt_ret_20d": null,
+  "inst_20d": null,
+  "analyzed_at": "2026-12-04 17:48"
+ },
+ {
   "call_key": "6282_628220261204M001.pdf",
   "stock_id": "6282",
   "name": "康舒",
@@ -477,50 +550,69 @@
   "analyzed_at": "2026-12-04 17:48"
  },
  {
-  "call_key": "6715_671520261204M001.pdf",
-  "stock_id": "6715",
-  "name": "嘉基",
-  "call_date": "2026-12-04",
-  "signal": "🟡 訊號不明顯",
-  "level": 0,
-  "market": "上市",
-  "tone": "中性",
-  "tone_score": 0,
-  "news_sentiment": 1,
-  "one_line": "簡報主要回顧第三季財務表現，未提供明確的未來營運或成長預期。",
+  "call_key": "3491_349120261203M001.pdf",
+  "stock_id": "3491",
+  "name": "昇達科",
+  "call_date": "2026-12-03",
+  "signal": "🔵 順風車：展望樂觀，法人同步買、股價走揚",
+  "level": 2,
+  "market": "上櫃",
+  "tone": "非常樂觀",
+  "tone_score": 2,
+  "news_sentiment": -2,
+  "one_line": "昇達科強調低軌衛星及太空應用的長期成長潛力，並強調其在毫米波技術與精密製造上的競爭優勢。",
   "guidance": [
-   "管理層未明確表達未來營收、毛利或需求的展望。",
-   "僅回顧過去業績，未提及具體未來策略。",
-   "強調現金流及資產負債表健康，但未進一步展開未來展望"
+   "管理層強調低軌衛星及太空應用的長期成長潛力。",
+   "指標型核心客戶與成熟高端設計經驗將成為未來動能。",
+   "毫米波技術及精密製造能力被視為競爭優勢。"
   ],
   "risks": [],
   "notes": [
-   "融資 5 日增 370 張、法人賣超，籌碼由法人流向散戶"
+   "會後 1 個交易日法人合計 -94 張"
   ],
-  "news_reason": "多篇新聞提到嘉基受邀參加論壇及積極佈局新市場，對公司未來發展正面",
-  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/671520261204M001.pdf",
+  "news_reason": "多篇新聞標題顯示昇達科股價下跌，包括跌停和獲利不如預期等負面消息。",
+  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/349120261203M001.pdf",
   "chips": {
-   "close": 305.5,
-   "inst_5d": -269,
-   "trust_5d": 65,
+   "close": 1620,
+   "inst_5d": 1737,
+   "trust_5d": 1057,
    "data_date": "2026-12-04",
-   "dealer_5d": -1,
-   "margin_5d": 370,
-   "volume_5d": 3090,
-   "foreign_5d": -334,
-   "inst_5d_pct": -8.7,
-   "price_5d_pct": 9.3,
-   "trust_streak": -2,
-   "foreign_streak": -4,
-   "after_call_days": 0,
-   "after_call_inst": 0,
-   "price_since_call_pct": 0
+   "dealer_5d": 102,
+   "margin_5d": 144,
+   "volume_5d": 22310,
+   "foreign_5d": 680,
+   "inst_5d_pct": 7.8,
+   "price_5d_pct": 9.5,
+   "trust_streak": -1,
+   "foreign_streak": -2,
+   "after_call_days": 1,
+   "after_call_inst": -94,
+   "price_since_call_pct": -9.7
   },
   "brokers": {
    "ups": 0,
    "downs": 0,
-   "items": [],
-   "trend": "none",
+   "items": [
+    {
+     "date": "2026-11-05",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fN25vWU5FUi1zVEVDdUFsdXVyaEpsUmdVT2g4MUt1MG8yS0RjOVdjMDVIYk4ySkJGQ1o3NkI5ZG9rdHV3RFZyVktFS3lnR3pxWHhydHJNVmZ0NkN0?oc=5",
+     "title": "昇達科目標價看1500元 明年EPS衝36.6元",
+     "broker": "",
+     "source": "鏡週刊Mirror Media",
+     "target": null,
+     "direction": "flat"
+    },
+    {
+     "date": "2026-11-05",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FOFBRS0NVSlhoR3VfZHlLYjBWUnR0ZmQ0YWZwMkVtdFMzclBMOUV0UDFVM3pHTW51VHFxZkMxNFhYRXo1cGpDT1lxMkFCUE9HUV8yYXVha2g?oc=5",
+     "title": "3491 昇達科 - 投顧既看好希望他能逢低進場撿。 昇達科目標價看1500元 明... - 股市爆料同學會",
+     "broker": "投顧",
+     "source": "CMoney",
+     "target": 1500,
+     "direction": "flat"
+    }
+   ],
+   "trend": "flat",
    "consensus": null,
    "upside_pct": null
   },
@@ -536,13 +628,29 @@
   },
   "ebc": {
    "ok": true,
-   "count": 0,
-   "titles": [],
+   "count": 4,
+   "titles": [
+    {
+     "date": "12-04",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kWHkzWk5TcHpiRlYtMHZoNmVqWU1WMS1nOW4xeGNuVGVXN081ekRzY2VObGZmUXFtRm9neDd5VUtvWjBYNFkzZTBIUWw2QjFjUm9pbGRR?oc=5",
+     "title": "反彈20%密碼來了！ 法人點名「2題材6個股」 引領年底作夢行情"
+    },
+    {
+     "date": "12-03",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VcjdJU2c2N3JKeXRvYUpSVDh3WVN6Q19KOXZVeWlUbGJxVmZRUWFiak4tVzhzaldkVElOdmFjZUZLNl9xVFh5czdhNkhHczZrendIaTV3?oc=5",
+     "title": "台股7天噴超過15%！ 阮慕驊曝「1黑馬ETF」：0050差一大截"
+    },
+    {
+     "date": "12-02",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oblJUd0lQem1JQUV0dER0SFpyR0k5alR6elJycFRwZjUxSHJfYXBKdzB2UUNxVGxyTmp3ZUc5dERacjlfYlVxSVVxaGg2VDdZYUNOWXdEdFdLUQ?oc=5",
+     "title": "產業：先驅生醫2027年下半年登興櫃，攜手吉泰推進台灣自主CAR-T商化布局"
+    }
+   ],
    "in_title": 0
   },
   "base_date": "2026-12-04",
-  "price_at_report": 305.5,
-  "ret_5d": -23.08,
+  "price_at_report": 1620,
+  "ret_5d": -12.96,
   "mkt_ret_5d": -10.13,
   "ret_20d": null,
   "mkt_ret_20d": null,
@@ -701,69 +809,52 @@
   "analyzed_at": "2026-12-04 17:48"
  },
  {
-  "call_key": "3491_349120261203M001.pdf",
-  "stock_id": "3491",
-  "name": "昇達科",
-  "call_date": "2026-12-03",
-  "signal": "🔵 順風車：展望樂觀，法人同步買、股價走揚",
-  "level": 2,
+  "call_key": "8086_808620261130M001.pdf",
+  "stock_id": "8086",
+  "name": "宏捷科",
+  "call_date": "2026-12-02",
+  "signal": "🟡 訊號不明顯",
+  "level": 0,
   "market": "上櫃",
-  "tone": "非常樂觀",
-  "tone_score": 2,
-  "news_sentiment": -2,
-  "one_line": "昇達科強調低軌衛星及太空應用的長期成長潛力，並強調其在毫米波技術與精密製造上的競爭優勢。",
+  "tone": "中性",
+  "tone_score": 0,
+  "news_sentiment": -1,
+  "one_line": "宏捷科技2026年第三季營運優於預期，但管理層對未來市場需求持謹慎態度。",
   "guidance": [
-   "管理層強調低軌衛星及太空應用的長期成長潛力。",
-   "指標型核心客戶與成熟高端設計經驗將成為未來動能。",
-   "毫米波技術及精密製造能力被視為競爭優勢。"
+   "2026年前三季營收新台幣37.8億，年增32.1%，創歷史同期新高。",
+   "手機相關訂單較2025年同期成長34.5%。",
+   "WiFi PA需求穩定增長，客戶群逐漸擴大。"
   ],
-  "risks": [],
-  "notes": [
-   "會後 1 個交易日法人合計 -94 張"
+  "risks": [
+   "中美矽晶集團與關聯企業的綜效協作可能不如預期。",
+   "市場需求審慎看待，手機受記憶體影響總量減少。",
+   "分散多元應用能否順利推展存在不確定性。"
   ],
-  "news_reason": "多篇新聞標題顯示昇達科股價下跌，包括跌停和獲利不如預期等負面消息。",
-  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/349120261203M001.pdf",
+  "notes": [],
+  "news_reason": "營收月減但受邀參加投資論壇，消息中性偏空",
+  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/808620261130M001.pdf",
   "chips": {
-   "close": 1620,
-   "inst_5d": 1737,
-   "trust_5d": 1057,
-   "data_date": "2026-12-04",
-   "dealer_5d": 102,
-   "margin_5d": 144,
-   "volume_5d": 22310,
-   "foreign_5d": 680,
-   "inst_5d_pct": 7.8,
-   "price_5d_pct": 9.5,
-   "trust_streak": -1,
-   "foreign_streak": -2,
-   "after_call_days": 1,
-   "after_call_inst": -94,
-   "price_since_call_pct": -9.7
+   "close": 93,
+   "inst_5d": 604,
+   "trust_5d": 0,
+   "data_date": "2026-12-02",
+   "dealer_5d": 5,
+   "margin_5d": -13,
+   "volume_5d": 12267,
+   "foreign_5d": 604,
+   "inst_5d_pct": 4.9,
+   "price_5d_pct": 12.7,
+   "trust_streak": 0,
+   "foreign_streak": -1,
+   "after_call_days": 0,
+   "after_call_inst": 0,
+   "price_since_call_pct": 0
   },
   "brokers": {
    "ups": 0,
    "downs": 0,
-   "items": [
-    {
-     "date": "2026-11-05",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fN25vWU5FUi1zVEVDdUFsdXVyaEpsUmdVT2g4MUt1MG8yS0RjOVdjMDVIYk4ySkJGQ1o3NkI5ZG9rdHV3RFZyVktFS3lnR3pxWHhydHJNVmZ0NkN0?oc=5",
-     "title": "昇達科目標價看1500元 明年EPS衝36.6元",
-     "broker": "",
-     "source": "鏡週刊Mirror Media",
-     "target": null,
-     "direction": "flat"
-    },
-    {
-     "date": "2026-11-05",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FOFBRS0NVSlhoR3VfZHlLYjBWUnR0ZmQ0YWZwMkVtdFMzclBMOUV0UDFVM3pHTW51VHFxZkMxNFhYRXo1cGpDT1lxMkFCUE9HUV8yYXVha2g?oc=5",
-     "title": "3491 昇達科 - 投顧既看好希望他能逢低進場撿。 昇達科目標價看1500元 明... - 股市爆料同學會",
-     "broker": "投顧",
-     "source": "CMoney",
-     "target": 1500,
-     "direction": "flat"
-    }
-   ],
-   "trend": "flat",
+   "items": [],
+   "trend": "none",
    "consensus": null,
    "upside_pct": null
   },
@@ -779,34 +870,18 @@
   },
   "ebc": {
    "ok": true,
-   "count": 4,
-   "titles": [
-    {
-     "date": "12-04",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kWHkzWk5TcHpiRlYtMHZoNmVqWU1WMS1nOW4xeGNuVGVXN081ekRzY2VObGZmUXFtRm9neDd5VUtvWjBYNFkzZTBIUWw2QjFjUm9pbGRR?oc=5",
-     "title": "反彈20%密碼來了！ 法人點名「2題材6個股」 引領年底作夢行情"
-    },
-    {
-     "date": "12-03",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VcjdJU2c2N3JKeXRvYUpSVDh3WVN6Q19KOXZVeWlUbGJxVmZRUWFiak4tVzhzaldkVElOdmFjZUZLNl9xVFh5czdhNkhHczZrendIaTV3?oc=5",
-     "title": "台股7天噴超過15%！ 阮慕驊曝「1黑馬ETF」：0050差一大截"
-    },
-    {
-     "date": "12-02",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oblJUd0lQem1JQUV0dER0SFpyR0k5alR6elJycFRwZjUxSHJfYXBKdzB2UUNxVGxyTmp3ZUc5dERacjlfYlVxSVVxaGg2VDdZYUNOWXdEdFdLUQ?oc=5",
-     "title": "產業：先驅生醫2027年下半年登興櫃，攜手吉泰推進台灣自主CAR-T商化布局"
-    }
-   ],
+   "count": 0,
+   "titles": [],
    "in_title": 0
   },
-  "base_date": "2026-12-04",
-  "price_at_report": 1620,
-  "ret_5d": -12.96,
-  "mkt_ret_5d": -10.13,
+  "base_date": "2026-12-02",
+  "price_at_report": 93,
+  "ret_5d": -8.06,
+  "mkt_ret_5d": -6.35,
   "ret_20d": null,
   "mkt_ret_20d": null,
   "inst_20d": null,
-  "analyzed_at": "2026-12-04 17:48"
+  "analyzed_at": "2026-12-02 17:39"
  },
  {
   "call_key": "2881_288120261202M001.pdf",
@@ -920,81 +995,6 @@
   "base_date": "2026-12-02",
   "price_at_report": 138,
   "ret_5d": -10.87,
-  "mkt_ret_5d": -6.35,
-  "ret_20d": null,
-  "mkt_ret_20d": null,
-  "inst_20d": null,
-  "analyzed_at": "2026-12-02 17:39"
- },
- {
-  "call_key": "8086_808620261130M001.pdf",
-  "stock_id": "8086",
-  "name": "宏捷科",
-  "call_date": "2026-12-02",
-  "signal": "🟡 訊號不明顯",
-  "level": 0,
-  "market": "上櫃",
-  "tone": "中性",
-  "tone_score": 0,
-  "news_sentiment": -1,
-  "one_line": "宏捷科技2026年第三季營運優於預期，但管理層對未來市場需求持謹慎態度。",
-  "guidance": [
-   "2026年前三季營收新台幣37.8億，年增32.1%，創歷史同期新高。",
-   "手機相關訂單較2025年同期成長34.5%。",
-   "WiFi PA需求穩定增長，客戶群逐漸擴大。"
-  ],
-  "risks": [
-   "中美矽晶集團與關聯企業的綜效協作可能不如預期。",
-   "市場需求審慎看待，手機受記憶體影響總量減少。",
-   "分散多元應用能否順利推展存在不確定性。"
-  ],
-  "notes": [],
-  "news_reason": "營收月減但受邀參加投資論壇，消息中性偏空",
-  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/808620261130M001.pdf",
-  "chips": {
-   "close": 93,
-   "inst_5d": 604,
-   "trust_5d": 0,
-   "data_date": "2026-12-02",
-   "dealer_5d": 5,
-   "margin_5d": -13,
-   "volume_5d": 12267,
-   "foreign_5d": 604,
-   "inst_5d_pct": 4.9,
-   "price_5d_pct": 12.7,
-   "trust_streak": 0,
-   "foreign_streak": -1,
-   "after_call_days": 0,
-   "after_call_inst": 0,
-   "price_since_call_pct": 0
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null,
-   "upside_pct": null
-  },
-  "retail": {
-   "ok": true,
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "titles": [],
-   "posts_7d": 0,
-   "posts_30d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "ok": true,
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "base_date": "2026-12-02",
-  "price_at_report": 93,
-  "ret_5d": -8.06,
   "mkt_ret_5d": -6.35,
   "ret_20d": null,
   "mkt_ret_20d": null,
@@ -1404,277 +1404,6 @@
   "analyzed_at": "2026-11-30 17:42"
  },
  {
-  "call_key": "2355_235520261130M001.pdf",
-  "stock_id": "2355",
-  "name": "敬鵬",
-  "call_date": "2026-11-30",
-  "signal": "⚪ 簡報下載或解析失敗，只列籌碼",
-  "level": 0,
-  "market": "上市",
-  "tone": "中性",
-  "tone_score": 0,
-  "news_sentiment": 1,
-  "one_line": "法說會主要回顧過去業績，並提到供應鏈不穩定為未來風險。",
-  "guidance": [],
-  "risks": [
-   "供應鏈不穩定影響生產"
-  ],
-  "notes": [
-   "融資 5 日增 5541 張、法人賣超，籌碼由法人流向散戶"
-  ],
-  "news_reason": "多篇正面新聞提到營收成長及轉型效益，但也有法人賣超的負面消息",
-  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/235520261130M001.pdf",
-  "chips": {
-   "close": 65.1,
-   "inst_5d": -1946,
-   "trust_5d": -1,
-   "data_date": "2026-11-30",
-   "dealer_5d": 1172,
-   "margin_5d": 5541,
-   "volume_5d": 195100,
-   "foreign_5d": -1945,
-   "inst_5d_pct": -1,
-   "price_5d_pct": 21.5,
-   "trust_streak": -1,
-   "foreign_streak": 1,
-   "after_call_days": 0,
-   "after_call_inst": 0,
-   "price_since_call_pct": 0
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null,
-   "upside_pct": null
-  },
-  "retail": {
-   "ok": true,
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "titles": [],
-   "posts_7d": 0,
-   "posts_30d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "ok": true,
-   "count": 3,
-   "titles": [
-    {
-     "date": "11-30",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWWVRNSm1RaDhyM0xUZzZzM2pjdXZlMGlWQ1dPM1Zab1h4Y1pyNjg1ZzFGeGdSVzFON3lxcUhsMDdUMEEtRmswMFhuaVZxb2ZOMnBvdWFB?oc=5",
-     "title": "台股狂噴1300點！ 台積電大漲50元 「這檔PCB」連拉3漲停"
-    },
-    {
-     "date": "11-30",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JT1ZtVGZlUlBzeFNjR09nZ09ZUEtuOWU1UnpyQnFtT2x4bFNxSlF3QmhFekpyZ0x2WWNnZnN3MVdCdlJtQVNOc1ZtN3BZMnhwT2dJbDl3?oc=5",
-     "title": "台股勁揚1800點！ 台積電漲105元 PCB、被動元件大噴出"
-    },
-    {
-     "date": "11-30",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96MFpQVE1ycEtwY1lSdUhhV1h3cGFMS3FiSjNNZk54TjFwWno2QUI3eDd3cndNTDFjcXhxNmhzaExKYkl3Qk9CNzJyYks1ZmlnVHJ1OG93?oc=5",
-     "title": "最後一把狂拉！台股收漲1811點、台積電噴百元 原因找到了"
-    }
-   ],
-   "in_title": 0
-  },
-  "base_date": "2026-11-30",
-  "price_at_report": 65.1,
-  "ret_5d": 2.92,
-  "mkt_ret_5d": -5.43,
-  "ret_20d": null,
-  "mkt_ret_20d": null,
-  "inst_20d": null,
-  "analyzed_at": "2026-11-30 17:42"
- },
- {
-  "call_key": "2891_289120261130M001.pdf",
-  "stock_id": "2891",
-  "name": "中信金",
-  "call_date": "2026-11-30",
-  "signal": "⚪ 簡報下載或解析失敗，只列籌碼",
-  "level": 0,
-  "market": "上市",
-  "tone": "中性",
-  "tone_score": 0,
-  "news_sentiment": 1,
-  "one_line": "法說會主要回顧過去業績，並提到供應鏈不穩定為未來風險。",
-  "guidance": [],
-  "risks": [
-   "供應鏈不穩定影響生產"
-  ],
-  "notes": [
-   "融資 5 日增 863 張、法人賣超，籌碼由法人流向散戶"
-  ],
-  "news_reason": "多篇正面消息提及股利配發率提升，對公司前景持樂觀態度",
-  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/289120261130M001.pdf",
-  "chips": {
-   "close": 68.8,
-   "inst_5d": -9305,
-   "trust_5d": -55265,
-   "data_date": "2026-11-30",
-   "dealer_5d": 5639,
-   "margin_5d": 863,
-   "volume_5d": 351705,
-   "foreign_5d": 45960,
-   "inst_5d_pct": -2.6,
-   "price_5d_pct": 7.8,
-   "trust_streak": -7,
-   "foreign_streak": 3,
-   "after_call_days": 0,
-   "after_call_inst": 0,
-   "price_since_call_pct": 0
-  },
-  "brokers": {
-   "ups": 1,
-   "downs": 0,
-   "items": [
-    {
-     "date": "2026-11-13",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YR1YwMTVhVlpQZjlDUW5QWkkxV2JCSDk2SXJDUVF6T3c1SU02enpvaVhKM3RqaGlld1VEWjA5VzB2cWJONW92aktOTXFacXRnMzBKanIzQ3J0Z9IBX0FVX3lxTE9MMXBJdUJLWE1QdG96NjBPUW5DZkpSczZiUlZ1LU5tR1Fzb1QzOTJaZ2xmcDR4ZmRLZmtRMFpSdHQzZnZ3cFhoeUFKN0NDUW9ESGVMblY3WTBpLXhDN29z?oc=5",
-     "title": "調整後獲利超前有助提升股息發放 法人調升中信金目標價",
-     "broker": "法人",
-     "source": "經濟日報",
-     "target": null,
-     "direction": "up"
-    }
-   ],
-   "trend": "mixed",
-   "consensus": null,
-   "upside_pct": null
-  },
-  "retail": {
-   "ok": true,
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "titles": [],
-   "posts_7d": 0,
-   "posts_30d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "ok": true,
-   "count": 2,
-   "titles": [
-    {
-     "date": "11-30",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XVFdQbDVSeUNyUV8xYlB1SnQxeHYzck1WV1FxZVRZZ2R2OXBlNFhhUkFPQ1lkc0JFeElZQy0xY2FaU3RxdU5ISm1Idi03UXlydWNELVlR?oc=5",
-     "title": "155萬股民注意！ 00919配息出爐 連4季創新高"
-    },
-    {
-     "date": "11-30",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03RFBXcmhVSEF1c3lMR1Vrb3NUb1YxM096UHR5ZTFSZFZHRXJqdW5aUDlNQU9aamREVWxDVk1aRnl4aGJaMVN3ellrcy1UanJ5Mm95YWh3?oc=5",
-     "title": "台股大漲1811點！外資終結連10賣 網嗨喊：多頭歸隊"
-    }
-   ],
-   "in_title": 0
-  },
-  "base_date": "2026-11-30",
-  "price_at_report": 68.8,
-  "ret_5d": -10.61,
-  "mkt_ret_5d": -5.43,
-  "ret_20d": null,
-  "mkt_ret_20d": null,
-  "inst_20d": null,
-  "analyzed_at": "2026-11-30 17:42"
- },
- {
-  "call_key": "3131_313120261127M001.pdf",
-  "stock_id": "3131",
-  "name": "弘塑",
-  "call_date": "2026-11-30",
-  "signal": "🟡 訊號不明顯",
-  "level": 0,
-  "market": "上櫃",
-  "tone": "中性",
-  "tone_score": 0,
-  "news_sentiment": 2,
-  "one_line": "弘塑科技法說會主要回顧歷史表現並展望未來發展方向。",
-  "guidance": [
-   "管理層回顧過去業績，強調擴充產能與提升生產力。",
-   "強調全球營運能力的強化。",
-   "展示多樣化的產品應用領域。"
-  ],
-  "risks": [],
-  "notes": [],
-  "news_reason": "多篇報導預期弘塑未來業績成長，股價拉漲至漲停",
-  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/313120261127M001.pdf",
-  "chips": {
-   "close": 1605,
-   "inst_5d": 2,
-   "trust_5d": 12,
-   "data_date": "2026-11-30",
-   "dealer_5d": 21,
-   "margin_5d": -7,
-   "volume_5d": 1200,
-   "foreign_5d": -10,
-   "inst_5d_pct": 0.2,
-   "price_5d_pct": 20.2,
-   "trust_streak": -1,
-   "foreign_streak": -3,
-   "after_call_days": 0,
-   "after_call_inst": 0,
-   "price_since_call_pct": 0
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [
-    {
-     "date": "2026-11-03",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNY1Blbl8wTDRaaVVLUmlfZ1JKa1ZuTnRtS3JOa04xYVZPSWdFVGJYeW1lakVBWktmWnNla2kyNUlkaU51SFhES0Z6a1JUQ1JMTFFUb1NCbVZSR1FwQjdGaWQ3TlFrZzV2Mjd2UHZobDVkSTdDNGc?oc=5",
-     "title": "Factset 最新調查：弘塑(3131-TW)EPS預估下修至60.66元，預估目標價為3710元｜新聞快訊｜豐雲學堂",
-     "broker": "FactSet 共識",
-     "source": "永豐金證券",
-     "target": 3710,
-     "direction": "flat"
-    }
-   ],
-   "trend": "flat",
-   "consensus": {
-    "date": "2026-11-03",
-    "target": 3710,
-    "direction": "flat",
-    "change_pct": null
-   },
-   "upside_pct": 131.2
-  },
-  "retail": {
-   "ok": true,
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "titles": [],
-   "posts_7d": 0,
-   "posts_30d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "ok": true,
-   "count": 1,
-   "titles": [
-    {
-     "date": "11-30",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uVXFoVkpHOTltU1ZPRE1JeVFwOWxsMkFxbGpyQVowTDJGT1lDTDR4YnBCUm1DZHB5R1JpU2NmMjZkanlXYWpVUWZ3alJpUXBJbV84d2RwVVBmQQ?oc=5",
-     "title": "400層只是開始？ NAND技術大戰開打 「7台廠」受矚目"
-    }
-   ],
-   "in_title": 0
-  },
-  "base_date": "2026-11-30",
-  "price_at_report": 1605,
-  "ret_5d": -8.72,
-  "mkt_ret_5d": -5.43,
-  "ret_20d": null,
-  "mkt_ret_20d": null,
-  "inst_20d": null,
-  "analyzed_at": "2026-11-30 17:42"
- },
- {
   "call_key": "3105_310520261102M002.pdf",
   "stock_id": "3105",
   "name": "穩懋",
@@ -1795,6 +1524,277 @@
   "base_date": "2026-11-30",
   "price_at_report": 488.5,
   "ret_5d": 7.68,
+  "mkt_ret_5d": -5.43,
+  "ret_20d": null,
+  "mkt_ret_20d": null,
+  "inst_20d": null,
+  "analyzed_at": "2026-11-30 17:42"
+ },
+ {
+  "call_key": "3131_313120261127M001.pdf",
+  "stock_id": "3131",
+  "name": "弘塑",
+  "call_date": "2026-11-30",
+  "signal": "🟡 訊號不明顯",
+  "level": 0,
+  "market": "上櫃",
+  "tone": "中性",
+  "tone_score": 0,
+  "news_sentiment": 2,
+  "one_line": "弘塑科技法說會主要回顧歷史表現並展望未來發展方向。",
+  "guidance": [
+   "管理層回顧過去業績，強調擴充產能與提升生產力。",
+   "強調全球營運能力的強化。",
+   "展示多樣化的產品應用領域。"
+  ],
+  "risks": [],
+  "notes": [],
+  "news_reason": "多篇報導預期弘塑未來業績成長，股價拉漲至漲停",
+  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/313120261127M001.pdf",
+  "chips": {
+   "close": 1605,
+   "inst_5d": 2,
+   "trust_5d": 12,
+   "data_date": "2026-11-30",
+   "dealer_5d": 21,
+   "margin_5d": -7,
+   "volume_5d": 1200,
+   "foreign_5d": -10,
+   "inst_5d_pct": 0.2,
+   "price_5d_pct": 20.2,
+   "trust_streak": -1,
+   "foreign_streak": -3,
+   "after_call_days": 0,
+   "after_call_inst": 0,
+   "price_since_call_pct": 0
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [
+    {
+     "date": "2026-11-03",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNY1Blbl8wTDRaaVVLUmlfZ1JKa1ZuTnRtS3JOa04xYVZPSWdFVGJYeW1lakVBWktmWnNla2kyNUlkaU51SFhES0Z6a1JUQ1JMTFFUb1NCbVZSR1FwQjdGaWQ3TlFrZzV2Mjd2UHZobDVkSTdDNGc?oc=5",
+     "title": "Factset 最新調查：弘塑(3131-TW)EPS預估下修至60.66元，預估目標價為3710元｜新聞快訊｜豐雲學堂",
+     "broker": "FactSet 共識",
+     "source": "永豐金證券",
+     "target": 3710,
+     "direction": "flat"
+    }
+   ],
+   "trend": "flat",
+   "consensus": {
+    "date": "2026-11-03",
+    "target": 3710,
+    "direction": "flat",
+    "change_pct": null
+   },
+   "upside_pct": 131.2
+  },
+  "retail": {
+   "ok": true,
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "titles": [],
+   "posts_7d": 0,
+   "posts_30d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "ok": true,
+   "count": 1,
+   "titles": [
+    {
+     "date": "11-30",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uVXFoVkpHOTltU1ZPRE1JeVFwOWxsMkFxbGpyQVowTDJGT1lDTDR4YnBCUm1DZHB5R1JpU2NmMjZkanlXYWpVUWZ3alJpUXBJbV84d2RwVVBmQQ?oc=5",
+     "title": "400層只是開始？ NAND技術大戰開打 「7台廠」受矚目"
+    }
+   ],
+   "in_title": 0
+  },
+  "base_date": "2026-11-30",
+  "price_at_report": 1605,
+  "ret_5d": -8.72,
+  "mkt_ret_5d": -5.43,
+  "ret_20d": null,
+  "mkt_ret_20d": null,
+  "inst_20d": null,
+  "analyzed_at": "2026-11-30 17:42"
+ },
+ {
+  "call_key": "2891_289120261130M001.pdf",
+  "stock_id": "2891",
+  "name": "中信金",
+  "call_date": "2026-11-30",
+  "signal": "⚪ 簡報下載或解析失敗，只列籌碼",
+  "level": 0,
+  "market": "上市",
+  "tone": "中性",
+  "tone_score": 0,
+  "news_sentiment": 1,
+  "one_line": "法說會主要回顧過去業績，並提到供應鏈不穩定為未來風險。",
+  "guidance": [],
+  "risks": [
+   "供應鏈不穩定影響生產"
+  ],
+  "notes": [
+   "融資 5 日增 863 張、法人賣超，籌碼由法人流向散戶"
+  ],
+  "news_reason": "多篇正面消息提及股利配發率提升，對公司前景持樂觀態度",
+  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/289120261130M001.pdf",
+  "chips": {
+   "close": 68.8,
+   "inst_5d": -9305,
+   "trust_5d": -55265,
+   "data_date": "2026-11-30",
+   "dealer_5d": 5639,
+   "margin_5d": 863,
+   "volume_5d": 351705,
+   "foreign_5d": 45960,
+   "inst_5d_pct": -2.6,
+   "price_5d_pct": 7.8,
+   "trust_streak": -7,
+   "foreign_streak": 3,
+   "after_call_days": 0,
+   "after_call_inst": 0,
+   "price_since_call_pct": 0
+  },
+  "brokers": {
+   "ups": 1,
+   "downs": 0,
+   "items": [
+    {
+     "date": "2026-11-13",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YR1YwMTVhVlpQZjlDUW5QWkkxV2JCSDk2SXJDUVF6T3c1SU02enpvaVhKM3RqaGlld1VEWjA5VzB2cWJONW92aktOTXFacXRnMzBKanIzQ3J0Z9IBX0FVX3lxTE9MMXBJdUJLWE1QdG96NjBPUW5DZkpSczZiUlZ1LU5tR1Fzb1QzOTJaZ2xmcDR4ZmRLZmtRMFpSdHQzZnZ3cFhoeUFKN0NDUW9ESGVMblY3WTBpLXhDN29z?oc=5",
+     "title": "調整後獲利超前有助提升股息發放 法人調升中信金目標價",
+     "broker": "法人",
+     "source": "經濟日報",
+     "target": null,
+     "direction": "up"
+    }
+   ],
+   "trend": "mixed",
+   "consensus": null,
+   "upside_pct": null
+  },
+  "retail": {
+   "ok": true,
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "titles": [],
+   "posts_7d": 0,
+   "posts_30d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "ok": true,
+   "count": 2,
+   "titles": [
+    {
+     "date": "11-30",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XVFdQbDVSeUNyUV8xYlB1SnQxeHYzck1WV1FxZVRZZ2R2OXBlNFhhUkFPQ1lkc0JFeElZQy0xY2FaU3RxdU5ISm1Idi03UXlydWNELVlR?oc=5",
+     "title": "155萬股民注意！ 00919配息出爐 連4季創新高"
+    },
+    {
+     "date": "11-30",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03RFBXcmhVSEF1c3lMR1Vrb3NUb1YxM096UHR5ZTFSZFZHRXJqdW5aUDlNQU9aamREVWxDVk1aRnl4aGJaMVN3ellrcy1UanJ5Mm95YWh3?oc=5",
+     "title": "台股大漲1811點！外資終結連10賣 網嗨喊：多頭歸隊"
+    }
+   ],
+   "in_title": 0
+  },
+  "base_date": "2026-11-30",
+  "price_at_report": 68.8,
+  "ret_5d": -10.61,
+  "mkt_ret_5d": -5.43,
+  "ret_20d": null,
+  "mkt_ret_20d": null,
+  "inst_20d": null,
+  "analyzed_at": "2026-11-30 17:42"
+ },
+ {
+  "call_key": "2355_235520261130M001.pdf",
+  "stock_id": "2355",
+  "name": "敬鵬",
+  "call_date": "2026-11-30",
+  "signal": "⚪ 簡報下載或解析失敗，只列籌碼",
+  "level": 0,
+  "market": "上市",
+  "tone": "中性",
+  "tone_score": 0,
+  "news_sentiment": 1,
+  "one_line": "法說會主要回顧過去業績，並提到供應鏈不穩定為未來風險。",
+  "guidance": [],
+  "risks": [
+   "供應鏈不穩定影響生產"
+  ],
+  "notes": [
+   "融資 5 日增 5541 張、法人賣超，籌碼由法人流向散戶"
+  ],
+  "news_reason": "多篇正面新聞提到營收成長及轉型效益，但也有法人賣超的負面消息",
+  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/235520261130M001.pdf",
+  "chips": {
+   "close": 65.1,
+   "inst_5d": -1946,
+   "trust_5d": -1,
+   "data_date": "2026-11-30",
+   "dealer_5d": 1172,
+   "margin_5d": 5541,
+   "volume_5d": 195100,
+   "foreign_5d": -1945,
+   "inst_5d_pct": -1,
+   "price_5d_pct": 21.5,
+   "trust_streak": -1,
+   "foreign_streak": 1,
+   "after_call_days": 0,
+   "after_call_inst": 0,
+   "price_since_call_pct": 0
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null,
+   "upside_pct": null
+  },
+  "retail": {
+   "ok": true,
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "titles": [],
+   "posts_7d": 0,
+   "posts_30d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "ok": true,
+   "count": 3,
+   "titles": [
+    {
+     "date": "11-30",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWWVRNSm1RaDhyM0xUZzZzM2pjdXZlMGlWQ1dPM1Zab1h4Y1pyNjg1ZzFGeGdSVzFON3lxcUhsMDdUMEEtRmswMFhuaVZxb2ZOMnBvdWFB?oc=5",
+     "title": "台股狂噴1300點！ 台積電大漲50元 「這檔PCB」連拉3漲停"
+    },
+    {
+     "date": "11-30",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JT1ZtVGZlUlBzeFNjR09nZ09ZUEtuOWU1UnpyQnFtT2x4bFNxSlF3QmhFekpyZ0x2WWNnZnN3MVdCdlJtQVNOc1ZtN3BZMnhwT2dJbDl3?oc=5",
+     "title": "台股勁揚1800點！ 台積電漲105元 PCB、被動元件大噴出"
+    },
+    {
+     "date": "11-30",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96MFpQVE1ycEtwY1lSdUhhV1h3cGFMS3FiSjNNZk54TjFwWno2QUI3eDd3cndNTDFjcXhxNmhzaExKYkl3Qk9CNzJyYks1ZmlnVHJ1OG93?oc=5",
+     "title": "最後一把狂拉！台股收漲1811點、台積電噴百元 原因找到了"
+    }
+   ],
+   "in_title": 0
+  },
+  "base_date": "2026-11-30",
+  "price_at_report": 65.1,
+  "ret_5d": 2.92,
   "mkt_ret_5d": -5.43,
   "ret_20d": null,
   "mkt_ret_20d": null,
@@ -2018,95 +2018,6 @@
   "analyzed_at": "2026-11-27 17:45"
  },
  {
-  "call_key": "2892_289220261127M001.pdf",
-  "stock_id": "2892",
-  "name": "第一金",
-  "call_date": "2026-11-27",
-  "signal": "⚪ 簡報下載或解析失敗，只列籌碼",
-  "level": 0,
-  "market": "上市",
-  "tone": "中性",
-  "tone_score": 0,
-  "news_sentiment": 2,
-  "one_line": "第一金法說會對未來展望保持中性態度，未有明確的上修或下修預期。",
-  "guidance": [
-   "管理層表示，未來營收將依市場需求而定。",
-   "毛利展望穩定，但未明確上修。",
-   "產能方面，公司將視市場狀況調整。"
-  ],
-  "risks": [],
-  "notes": [
-   "融資 5 日增 135 張、法人賣超，籌碼由法人流向散戶"
-  ],
-  "news_reason": "多篇報導聚焦於第一金的獲利表現及股利政策，且預期正面，顯示市場對公司前景樂觀。",
-  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/289220261127M001.pdf",
-  "chips": {
-   "close": 35.7,
-   "inst_5d": -5837,
-   "trust_5d": 117448,
-   "data_date": "2026-11-27",
-   "dealer_5d": 4331,
-   "margin_5d": 135,
-   "volume_5d": 451461,
-   "foreign_5d": -123285,
-   "inst_5d_pct": -1.3,
-   "price_5d_pct": -5.1,
-   "trust_streak": 5,
-   "foreign_streak": -5,
-   "after_call_days": 0,
-   "after_call_inst": 0,
-   "price_since_call_pct": 0
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null,
-   "upside_pct": null
-  },
-  "retail": {
-   "ok": true,
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "titles": [],
-   "posts_7d": 0,
-   "posts_30d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "ok": true,
-   "count": 6,
-   "titles": [
-    {
-     "date": "11-26",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PazMwN1R5VERYeVFpR0NJMDM0WGpwQW9yR1F1ekN0OC0teHZqYWYxN2g5Q0NuSVhUOW81WHc4Ul9nWmthdEJlTDNpWnI4MzEwRVFhaGhZZFZ5dw?oc=5",
-     "title": "外資又賣491億！ 買超前10名「7檔是主動」 它被砍8萬張最兇"
-    },
-    {
-     "date": "11-26",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NQV9BempFODJRSHlBSERjeU5EOWZUMmktZTJiR2Nqa3NEVGhRRVJYal9uelJpcUYwTUs5RkZlM3JRS0dOLVhhOXd6TW9yRkRVNERXUHUzUWpGQQ?oc=5",
-     "title": "台股狂飆956點「外資繼續砍」 網傻眼：感恩節殺心那麼重"
-    },
-    {
-     "date": "11-25",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsWFBBM1AwRk9pdWFpM1NvU291VERXS2FJc0p1TnpHOVNhOExmbDh2dXZwQ3RkZ0ppM1R1RTlzOExPVmZzMll3cTRKSHo3Ml95b0xRbjVn?oc=5",
-     "title": "台股重挫1926點！ 網見外資賣超嘆：就是在逃命很急"
-    }
-   ],
-   "in_title": 0
-  },
-  "base_date": "2026-11-27",
-  "price_at_report": 35.7,
-  "ret_5d": 6.44,
-  "mkt_ret_5d": 4.21,
-  "ret_20d": null,
-  "mkt_ret_20d": null,
-  "inst_20d": null,
-  "analyzed_at": "2026-11-27 17:45"
- },
- {
   "call_key": "2882_288220261127M001.pdf",
   "stock_id": "2882",
   "name": "國泰金",
@@ -2268,37 +2179,41 @@
   "analyzed_at": "2026-11-27 17:45"
  },
  {
-  "call_key": "6442_644220261124M001.pdf",
-  "stock_id": "6442",
-  "name": "光盛",
-  "call_date": "2026-11-26",
+  "call_key": "2892_289220261127M001.pdf",
+  "stock_id": "2892",
+  "name": "第一金",
+  "call_date": "2026-11-27",
   "signal": "⚪ 簡報下載或解析失敗，只列籌碼",
   "level": 0,
   "market": "上市",
   "tone": "中性",
   "tone_score": 0,
-  "news_sentiment": 0,
-  "one_line": "法說會主要回顧過去業績，並提到供應鏈不穩定為未來風險。",
-  "guidance": [],
-  "risks": [
-   "供應鏈不穩定影響生產"
+  "news_sentiment": 2,
+  "one_line": "第一金法說會對未來展望保持中性態度，未有明確的上修或下修預期。",
+  "guidance": [
+   "管理層表示，未來營收將依市場需求而定。",
+   "毛利展望穩定，但未明確上修。",
+   "產能方面，公司將視市場狀況調整。"
   ],
-  "notes": [],
-  "news_reason": "近三天無相關新聞，無法判斷股價情緒。",
-  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/644220261124M001.pdf",
+  "risks": [],
+  "notes": [
+   "融資 5 日增 135 張、法人賣超，籌碼由法人流向散戶"
+  ],
+  "news_reason": "多篇報導聚焦於第一金的獲利表現及股利政策，且預期正面，顯示市場對公司前景樂觀。",
+  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/289220261127M001.pdf",
   "chips": {
-   "close": 980,
-   "inst_5d": 449,
-   "trust_5d": 214,
-   "data_date": "2026-11-26",
-   "dealer_5d": -32,
-   "margin_5d": -419,
-   "volume_5d": 9019,
-   "foreign_5d": 235,
-   "inst_5d_pct": 5,
-   "price_5d_pct": 2.2,
-   "trust_streak": -1,
-   "foreign_streak": 2,
+   "close": 35.7,
+   "inst_5d": -5837,
+   "trust_5d": 117448,
+   "data_date": "2026-11-27",
+   "dealer_5d": 4331,
+   "margin_5d": 135,
+   "volume_5d": 451461,
+   "foreign_5d": -123285,
+   "inst_5d_pct": -1.3,
+   "price_5d_pct": -5.1,
+   "trust_streak": 5,
+   "foreign_streak": -5,
    "after_call_days": 0,
    "after_call_inst": 0,
    "price_since_call_pct": 0
@@ -2323,13 +2238,111 @@
   },
   "ebc": {
    "ok": true,
-   "count": 0,
+   "count": 6,
+   "titles": [
+    {
+     "date": "11-26",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PazMwN1R5VERYeVFpR0NJMDM0WGpwQW9yR1F1ekN0OC0teHZqYWYxN2g5Q0NuSVhUOW81WHc4Ul9nWmthdEJlTDNpWnI4MzEwRVFhaGhZZFZ5dw?oc=5",
+     "title": "外資又賣491億！ 買超前10名「7檔是主動」 它被砍8萬張最兇"
+    },
+    {
+     "date": "11-26",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NQV9BempFODJRSHlBSERjeU5EOWZUMmktZTJiR2Nqa3NEVGhRRVJYal9uelJpcUYwTUs5RkZlM3JRS0dOLVhhOXd6TW9yRkRVNERXUHUzUWpGQQ?oc=5",
+     "title": "台股狂飆956點「外資繼續砍」 網傻眼：感恩節殺心那麼重"
+    },
+    {
+     "date": "11-25",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsWFBBM1AwRk9pdWFpM1NvU291VERXS2FJc0p1TnpHOVNhOExmbDh2dXZwQ3RkZ0ppM1R1RTlzOExPVmZzMll3cTRKSHo3Ml95b0xRbjVn?oc=5",
+     "title": "台股重挫1926點！ 網見外資賣超嘆：就是在逃命很急"
+    }
+   ],
+   "in_title": 0
+  },
+  "base_date": "2026-11-27",
+  "price_at_report": 35.7,
+  "ret_5d": 6.44,
+  "mkt_ret_5d": 4.21,
+  "ret_20d": null,
+  "mkt_ret_20d": null,
+  "inst_20d": null,
+  "analyzed_at": "2026-11-27 17:45"
+ },
+ {
+  "call_key": "2880_288020261126M001.pdf",
+  "stock_id": "2880",
+  "name": "華南金",
+  "call_date": "2026-11-26",
+  "signal": "⚪ 簡報下載或解析失敗，只列籌碼",
+  "level": 0,
+  "market": "上市",
+  "tone": "中性",
+  "tone_score": 0,
+  "news_sentiment": 1,
+  "one_line": "管理層回顧過去業績，並指出供應鏈不確定性為未來風險。",
+  "guidance": [],
+  "risks": [
+   "供應鏈不確定性"
+  ],
+  "notes": [
+   "融資 5 日增 314 張、法人賣超，籌碼由法人流向散戶"
+  ],
+  "news_reason": "多篇新聞聚焦於華南金的獲利表現及未來股利，情緒偏向正面",
+  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/288020261126M001.pdf",
+  "chips": {
+   "close": 44.2,
+   "inst_5d": -14363,
+   "trust_5d": -28424,
+   "data_date": "2026-11-26",
+   "dealer_5d": 13931,
+   "margin_5d": 314,
+   "volume_5d": 131179,
+   "foreign_5d": 14061,
+   "inst_5d_pct": -10.9,
+   "price_5d_pct": -9.5,
+   "trust_streak": -4,
+   "foreign_streak": 1,
+   "after_call_days": 0,
+   "after_call_inst": 0,
+   "price_since_call_pct": 0
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null,
+   "upside_pct": null
+  },
+  "retail": {
+   "ok": true,
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
    "titles": [],
+   "posts_7d": 0,
+   "posts_30d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "ok": true,
+   "count": 2,
+   "titles": [
+    {
+     "date": "11-25",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsWFBBM1AwRk9pdWFpM1NvU291VERXS2FJc0p1TnpHOVNhOExmbDh2dXZwQ3RkZ0ppM1R1RTlzOExPVmZzMll3cTRKSHo3Ml95b0xRbjVn?oc=5",
+     "title": "台股重挫1926點！ 網見外資賣超嘆：就是在逃命很急"
+    },
+    {
+     "date": "11-24",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fdERXQmhuajVuQkJxdW1KUGwzMnhSeHZ0R3VROWVLTEc1ZTlyWHBnTm5lOFdvVnJ3c2JRR0pNWmlkUUhPdFFnMTJOWEdzRlhfYmJhTGlB?oc=5",
+     "title": "台股噴漲3310點！外資、自營大倒貨 網嘆：欸不是..."
+    }
+   ],
    "in_title": 0
   },
   "base_date": "2026-11-26",
-  "price_at_report": 980,
-  "ret_5d": 22.45,
+  "price_at_report": 44.2,
+  "ret_5d": -5.88,
   "mkt_ret_5d": 7.38,
   "ret_20d": null,
   "mkt_ret_20d": null,
@@ -2459,39 +2472,37 @@
   "analyzed_at": "2026-11-26 17:40"
  },
  {
-  "call_key": "2880_288020261126M001.pdf",
-  "stock_id": "2880",
-  "name": "華南金",
+  "call_key": "6442_644220261124M001.pdf",
+  "stock_id": "6442",
+  "name": "光盛",
   "call_date": "2026-11-26",
   "signal": "⚪ 簡報下載或解析失敗，只列籌碼",
   "level": 0,
   "market": "上市",
   "tone": "中性",
   "tone_score": 0,
-  "news_sentiment": 1,
-  "one_line": "管理層回顧過去業績，並指出供應鏈不確定性為未來風險。",
+  "news_sentiment": 0,
+  "one_line": "法說會主要回顧過去業績，並提到供應鏈不穩定為未來風險。",
   "guidance": [],
   "risks": [
-   "供應鏈不確定性"
+   "供應鏈不穩定影響生產"
   ],
-  "notes": [
-   "融資 5 日增 314 張、法人賣超，籌碼由法人流向散戶"
-  ],
-  "news_reason": "多篇新聞聚焦於華南金的獲利表現及未來股利，情緒偏向正面",
-  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/288020261126M001.pdf",
+  "notes": [],
+  "news_reason": "近三天無相關新聞，無法判斷股價情緒。",
+  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/644220261124M001.pdf",
   "chips": {
-   "close": 44.2,
-   "inst_5d": -14363,
-   "trust_5d": -28424,
+   "close": 980,
+   "inst_5d": 449,
+   "trust_5d": 214,
    "data_date": "2026-11-26",
-   "dealer_5d": 13931,
-   "margin_5d": 314,
-   "volume_5d": 131179,
-   "foreign_5d": 14061,
-   "inst_5d_pct": -10.9,
-   "price_5d_pct": -9.5,
-   "trust_streak": -4,
-   "foreign_streak": 1,
+   "dealer_5d": -32,
+   "margin_5d": -419,
+   "volume_5d": 9019,
+   "foreign_5d": 235,
+   "inst_5d_pct": 5,
+   "price_5d_pct": 2.2,
+   "trust_streak": -1,
+   "foreign_streak": 2,
    "after_call_days": 0,
    "after_call_inst": 0,
    "price_since_call_pct": 0
@@ -2516,24 +2527,13 @@
   },
   "ebc": {
    "ok": true,
-   "count": 2,
-   "titles": [
-    {
-     "date": "11-25",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsWFBBM1AwRk9pdWFpM1NvU291VERXS2FJc0p1TnpHOVNhOExmbDh2dXZwQ3RkZ0ppM1R1RTlzOExPVmZzMll3cTRKSHo3Ml95b0xRbjVn?oc=5",
-     "title": "台股重挫1926點！ 網見外資賣超嘆：就是在逃命很急"
-    },
-    {
-     "date": "11-24",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fdERXQmhuajVuQkJxdW1KUGwzMnhSeHZ0R3VROWVLTEc1ZTlyWHBnTm5lOFdvVnJ3c2JRR0pNWmlkUUhPdFFnMTJOWEdzRlhfYmJhTGlB?oc=5",
-     "title": "台股噴漲3310點！外資、自營大倒貨 網嘆：欸不是..."
-    }
-   ],
+   "count": 0,
+   "titles": [],
    "in_title": 0
   },
   "base_date": "2026-11-26",
-  "price_at_report": 44.2,
-  "ret_5d": -5.88,
+  "price_at_report": 980,
+  "ret_5d": 22.45,
   "mkt_ret_5d": 7.38,
   "ret_20d": null,
   "mkt_ret_20d": null,
@@ -2974,9 +2974,9 @@
   "price_at_report": 613,
   "ret_5d": 27.41,
   "mkt_ret_5d": 3.53,
-  "ret_20d": null,
-  "mkt_ret_20d": null,
-  "inst_20d": null,
+  "ret_20d": -4.4,
+  "mkt_ret_20d": -3.63,
+  "inst_20d": -14099,
   "analyzed_at": "2026-11-24 17:48"
  },
  {
@@ -3048,9 +3048,9 @@
   "price_at_report": 51.4,
   "ret_5d": -0.97,
   "mkt_ret_5d": 3.53,
-  "ret_20d": null,
-  "mkt_ret_20d": null,
-  "inst_20d": null,
+  "ret_20d": 5.64,
+  "mkt_ret_20d": -3.63,
+  "inst_20d": -665,
   "analyzed_at": "2026-11-24 17:48"
  },
  {
@@ -3135,153 +3135,9 @@
   "price_at_report": 55,
   "ret_5d": -9.36,
   "mkt_ret_5d": 3.53,
-  "ret_20d": null,
-  "mkt_ret_20d": null,
-  "inst_20d": null,
-  "analyzed_at": "2026-11-24 17:48"
- },
- {
-  "call_key": "7717_771720261116M005.pdf",
-  "stock_id": "7717",
-  "name": "萊德光電-KY",
-  "call_date": "2026-11-24",
-  "signal": "⚪ 簡報下載或解析失敗，只列籌碼",
-  "level": 0,
-  "market": "上櫃",
-  "tone": "中性",
-  "tone_score": 0,
-  "news_sentiment": 2,
-  "one_line": "萊德光電-KY 法說會對未來營收及毛利未有明確預測，僅表示依市場需求調整生產。",
-  "guidance": [
-   "管理層表示，未來營收將依市場需求而定。",
-   "毛利展望與成本控制相關，未明確上修。",
-   "產能方面，公司將視客戶訂單調整生產計劃。"
-  ],
-  "risks": [],
-  "notes": [
-   "會後 2 個交易日法人合計 +19 張"
-  ],
-  "news_reason": "多篇新聞提到萊德光電-KY衛星相關業務前景看好，且有漲停表現",
-  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/771720261116M005.pdf",
-  "chips": {
-   "close": 506,
-   "inst_5d": -18,
-   "trust_5d": 0,
-   "data_date": "2026-11-26",
-   "dealer_5d": 6,
-   "margin_5d": -67,
-   "volume_5d": 2004,
-   "foreign_5d": -18,
-   "inst_5d_pct": -0.9,
-   "price_5d_pct": -1.4,
-   "trust_streak": 0,
-   "foreign_streak": -1,
-   "after_call_days": 2,
-   "after_call_inst": 19,
-   "price_since_call_pct": -1
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null,
-   "upside_pct": null
-  },
-  "retail": {
-   "ok": true,
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "titles": [],
-   "posts_7d": 0,
-   "posts_30d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "ok": true,
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "base_date": "2026-11-26",
-  "price_at_report": 506,
-  "ret_5d": 38.34,
-  "mkt_ret_5d": 7.38,
-  "ret_20d": null,
-  "mkt_ret_20d": null,
-  "inst_20d": null,
-  "analyzed_at": "2026-11-26 17:40"
- },
- {
-  "call_key": "4931_493120261123M001.pdf",
-  "stock_id": "4931",
-  "name": "新盛力",
-  "call_date": "2026-11-24",
-  "signal": "🟡 訊號不明顯",
-  "level": 0,
-  "market": "上櫃",
-  "tone": "中性",
-  "tone_score": 0,
-  "news_sentiment": 1,
-  "one_line": "新盛力2026年前三季營收大增，但成本亦上升，未來將聚焦於鋰電池應用及永續發展。",
-  "guidance": [
-   "2026年前三季營收成長97%，但成本亦同步上升。",
-   "未來將持續推展鋰電池於伺服器、資料中心及綠色交通領域。",
-   "以永續發展為目標，提供儲能與綠能解決方案。"
-  ],
-  "risks": [],
-  "notes": [],
-  "news_reason": "多篇新聞提到新盛力EPS提前改寫年度次高，顯示股價正面情緒",
-  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/493120261123M001.pdf",
-  "chips": {
-   "close": 141,
-   "inst_5d": 510,
-   "trust_5d": 269,
-   "data_date": "2026-11-24",
-   "dealer_5d": -108,
-   "margin_5d": -1327,
-   "volume_5d": 10073,
-   "foreign_5d": 241,
-   "inst_5d_pct": 5.1,
-   "price_5d_pct": -8.1,
-   "trust_streak": 0,
-   "foreign_streak": 4,
-   "after_call_days": 0,
-   "after_call_inst": 0,
-   "price_since_call_pct": 0
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null,
-   "upside_pct": null
-  },
-  "retail": {
-   "ok": true,
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "titles": [],
-   "posts_7d": 0,
-   "posts_30d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "ok": true,
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "base_date": "2026-11-24",
-  "price_at_report": 141,
-  "ret_5d": 11.35,
-  "mkt_ret_5d": 3.53,
-  "ret_20d": null,
-  "mkt_ret_20d": null,
-  "inst_20d": null,
+  "ret_20d": -23.27,
+  "mkt_ret_20d": -3.63,
+  "inst_20d": -70378,
   "analyzed_at": "2026-11-24 17:48"
  },
  {
@@ -3425,6 +3281,77 @@
   "mkt_ret_20d": null,
   "inst_20d": null,
   "analyzed_at": "2026-11-25 17:43"
+ },
+ {
+  "call_key": "4931_493120261123M001.pdf",
+  "stock_id": "4931",
+  "name": "新盛力",
+  "call_date": "2026-11-24",
+  "signal": "🟡 訊號不明顯",
+  "level": 0,
+  "market": "上櫃",
+  "tone": "中性",
+  "tone_score": 0,
+  "news_sentiment": 1,
+  "one_line": "新盛力2026年前三季營收大增，但成本亦上升，未來將聚焦於鋰電池應用及永續發展。",
+  "guidance": [
+   "2026年前三季營收成長97%，但成本亦同步上升。",
+   "未來將持續推展鋰電池於伺服器、資料中心及綠色交通領域。",
+   "以永續發展為目標，提供儲能與綠能解決方案。"
+  ],
+  "risks": [],
+  "notes": [],
+  "news_reason": "多篇新聞提到新盛力EPS提前改寫年度次高，顯示股價正面情緒",
+  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/493120261123M001.pdf",
+  "chips": {
+   "close": 141,
+   "inst_5d": 510,
+   "trust_5d": 269,
+   "data_date": "2026-11-24",
+   "dealer_5d": -108,
+   "margin_5d": -1327,
+   "volume_5d": 10073,
+   "foreign_5d": 241,
+   "inst_5d_pct": 5.1,
+   "price_5d_pct": -8.1,
+   "trust_streak": 0,
+   "foreign_streak": 4,
+   "after_call_days": 0,
+   "after_call_inst": 0,
+   "price_since_call_pct": 0
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null,
+   "upside_pct": null
+  },
+  "retail": {
+   "ok": true,
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "titles": [],
+   "posts_7d": 0,
+   "posts_30d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "ok": true,
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "base_date": "2026-11-24",
+  "price_at_report": 141,
+  "ret_5d": 11.35,
+  "mkt_ret_5d": 3.53,
+  "ret_20d": -1.42,
+  "mkt_ret_20d": -3.63,
+  "inst_20d": -424,
+  "analyzed_at": "2026-11-24 17:48"
  },
  {
   "call_key": "6223_622320261120M002.pdf",
@@ -3716,10 +3643,83 @@
   "price_at_report": 514,
   "ret_5d": 18.09,
   "mkt_ret_5d": 3.53,
+  "ret_20d": -23.44,
+  "mkt_ret_20d": -3.63,
+  "inst_20d": 8174,
+  "analyzed_at": "2026-11-24 17:48"
+ },
+ {
+  "call_key": "7717_771720261116M005.pdf",
+  "stock_id": "7717",
+  "name": "萊德光電-KY",
+  "call_date": "2026-11-24",
+  "signal": "⚪ 簡報下載或解析失敗，只列籌碼",
+  "level": 0,
+  "market": "上櫃",
+  "tone": "中性",
+  "tone_score": 0,
+  "news_sentiment": 2,
+  "one_line": "萊德光電-KY 法說會對未來營收及毛利未有明確預測，僅表示依市場需求調整生產。",
+  "guidance": [
+   "管理層表示，未來營收將依市場需求而定。",
+   "毛利展望與成本控制相關，未明確上修。",
+   "產能方面，公司將視客戶訂單調整生產計劃。"
+  ],
+  "risks": [],
+  "notes": [
+   "會後 2 個交易日法人合計 +19 張"
+  ],
+  "news_reason": "多篇新聞提到萊德光電-KY衛星相關業務前景看好，且有漲停表現",
+  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/771720261116M005.pdf",
+  "chips": {
+   "close": 506,
+   "inst_5d": -18,
+   "trust_5d": 0,
+   "data_date": "2026-11-26",
+   "dealer_5d": 6,
+   "margin_5d": -67,
+   "volume_5d": 2004,
+   "foreign_5d": -18,
+   "inst_5d_pct": -0.9,
+   "price_5d_pct": -1.4,
+   "trust_streak": 0,
+   "foreign_streak": -1,
+   "after_call_days": 2,
+   "after_call_inst": 19,
+   "price_since_call_pct": -1
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null,
+   "upside_pct": null
+  },
+  "retail": {
+   "ok": true,
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "titles": [],
+   "posts_7d": 0,
+   "posts_30d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "ok": true,
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "base_date": "2026-11-26",
+  "price_at_report": 506,
+  "ret_5d": 38.34,
+  "mkt_ret_5d": 7.38,
   "ret_20d": null,
   "mkt_ret_20d": null,
   "inst_20d": null,
-  "analyzed_at": "2026-11-24 17:48"
+  "analyzed_at": "2026-11-26 17:40"
  },
  {
   "call_key": "6285_628520261119M001.pdf",
@@ -3806,145 +3806,6 @@
   "mkt_ret_20d": 7.36,
   "inst_20d": 36475,
   "analyzed_at": "2026-11-23 17:33"
- },
- {
-  "call_key": "1303_130320261118M002.pdf",
-  "stock_id": "1303",
-  "name": "南亞",
-  "call_date": "2026-11-19",
-  "signal": "⚪ 簡報下載或解析失敗，只列籌碼",
-  "level": 0,
-  "market": "上市",
-  "tone": "中性",
-  "tone_score": 0,
-  "news_sentiment": -1,
-  "one_line": "南亞法說會提到供應鏈不穩定可能影響生產，未對未來展望多著墨。",
-  "guidance": [],
-  "risks": [
-   "供應鏈不穩定影響生產"
-  ],
-  "notes": [],
-  "news_reason": "多篇新聞提到南亞科跌停及利空，顯示市場情緒偏空",
-  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/130320261118M002.pdf",
-  "chips": {
-   "close": 228.5,
-   "inst_5d": -50942,
-   "trust_5d": 4004,
-   "data_date": "2026-11-19",
-   "dealer_5d": 3749,
-   "margin_5d": -1531,
-   "volume_5d": 499616,
-   "foreign_5d": -54946,
-   "inst_5d_pct": -10.2,
-   "price_5d_pct": -22,
-   "trust_streak": -1,
-   "foreign_streak": -7,
-   "after_call_days": 0,
-   "after_call_inst": 0,
-   "price_since_call_pct": 0
-  },
-  "brokers": {
-   "ups": 1,
-   "downs": 0,
-   "items": [
-    {
-     "date": "2026-11-01",
-     "link": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxQaGRVNm95QkwyZWV5UUpZRDJ6TFhubThZSkVqY082eUlQZDQ5bkFvRi1zc2VmQlhpcDVOOVJJU3dTMHZ3Nk43NHhRaHpSc1lYUFdhOVBkM1BobXRfaU5EeGZpNy1LbzJzQUFBRzhVVXNOVGJCd3R1Slc2S2lqM0tQazNUVGZIUmxDS2l0b1d3Z1VEYnZ3M1FWLWg1OUZtQ1BXV3Buc1ZpUVlNLWRHRERlTUk1RHBqVnpIUlVVbHU2cG1SZm9fRTZodjFCa2FjRFFwYkdKTnkxa29jeWdoaEVQbEJ1ZGpRdjlzbG52UW5tNHA1eXgySGhXdnlQNXN1NDJYbGp0aWUwdll4ZkdscHFkWEpCa0w0eS1Ba1F0Mm1sdFIzT2wzNi1QSmFjY1Y5YnRZTjQtazkyZXdudWFIeGtLM1FUY25FUGFwemlNYlhtU1V4R2huNVVJX2JXSVEyRjFpYllJaDF1NmM4MmJONkxQVXFMMmRzVjh0VWM4MGhqMEtLY1VSOF9KRk1uMW1iQ1MzY29GdjZONXVCNWZybThCZllHaEUtMVRQbmg3NVdKYTRiWS0tR1k3TkdILWVtMHlPOU1CeVZtSTliU0R5aW16a2VSR2t4cWdHVmpNQlhrVGI?oc=5",
-     "title": "Q3由盈轉虧！「面板大廠」跌停後反彈炸量18萬張居冠 南亞目標價375元成交量超6.8萬張",
-     "broker": "",
-     "source": "Yahoo股市",
-     "target": 375,
-     "direction": "flat"
-    },
-    {
-     "date": "2026-10-29",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQZktVaTZxYkhuTDZQSUxoT21QV2ljVDZURVlHenhFRE1qUWloNjVETEVvTDBidlpQWml3ZHUxcmtnaDhDd1h2RU05SzhKU3dHSjdyaHpPRWh2UdIBX0FVX3lxTE4zRklnWE9yQ2ZFSDcwM01mN0pBeWRkdWpDYjhaaFVwTi1uQ0doYmhtRnVfUUQzbjhDTXpwamZWRmZjVUh6aEt1UDZpVkdxMHpoalROWnYxdmo0ajFKdDZJ?oc=5",
-     "title": "本業、業外皆美 法人調高南亞獲利預估值及目標價",
-     "broker": "法人",
-     "source": "經濟日報",
-     "target": null,
-     "direction": "up"
-    },
-    {
-     "date": "2026-10-21",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CYW40cmcxTmVHeG9mQlM1b1ExTUtHd3BCclZJUjFXSzhkWGxyTEV5enlJUm5VY3g5emtTb3NBZEF5VzNqdnFnQU9FQzdZdGdTYzUydU9nalI2ZFZCVmlj?oc=5",
-     "title": "大發CCL財！南亞目標價法人樂看440元不只營收數據配息有多少也算給你看- 日報",
-     "broker": "法人",
-     "source": "工商時報",
-     "target": 440,
-     "direction": "flat"
-    },
-    {
-     "date": "2026-10-21",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9sMWc2dkRDeHdNX1dzWVBSZkVyVFFKMWR3VGZpVTVsUWdlNzJSUEZiMnZOWjFWYjhQa2VMRDR6VWJmVTE3dVJ3SUt4MA?oc=5",
-     "title": "股價一年翻8倍 南亞目標價分岐原因曝",
-     "broker": "",
-     "source": "三立新聞網SETN.com",
-     "target": null,
-     "direction": "flat"
-    },
-    {
-     "date": "2026-10-21",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pSXYxSXFmeExnb1FETkpFVC1hRy1BdW8wRHFSVVBaa2RfbnNMbEJySkV4TzUyYTJfbjNMdHp4VkZSWDVETmZjNjVhM01uTDg5LXczSWhxd2NNYWh0QlF3?oc=5",
-     "title": "10／21盤前｜黃仁勳今開講、台指期結算、南亞目標價樂看4字頭法人給說法- 證券",
-     "broker": "法人",
-     "source": "工商時報",
-     "target": null,
-     "direction": "flat"
-    }
-   ],
-   "trend": "mixed",
-   "consensus": null,
-   "upside_pct": null
-  },
-  "retail": {
-   "ok": true,
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "titles": [
-    {
-     "url": "https://www.ptt.cc/bbs/Stock/M.1794620836.A.C1F.html",
-     "date": "11-14",
-     "nrec": 21,
-     "side": "",
-     "title": "[新聞]輝達風波讓東南亞 AI 熱潮成為關注焦點"
-    }
-   ],
-   "posts_7d": 1,
-   "posts_30d": 5,
-   "heat_ratio": 1
-  },
-  "ebc": {
-   "ok": true,
-   "count": 41,
-   "titles": [
-    {
-     "date": "11-17",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mS0xxYlIyeEk5clAxc09DdVdYM1NIM1ZUaVRiVllhNm1tLUU2OWF4SU1FVkZma0E4WjNfbWRxN2dQMDhOYzZ5Z0J6cUpVOTRTcFF4dQ?oc=5",
-     "title": "基金：兆豐00913成分股調整3進3出今收盤後生效，納入南亞科、全新、精材"
-    },
-    {
-     "date": "11-17",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYQXo0QmFpdUhITXRxSFZmaTBGbDZEWEJEUFBKZVJGbVJPWkJmdHZfQnZPN2VRdDhxTmc0RzEtWmdYZkZ3UWptQWdpNmt0eHpnYkJHcmp3?oc=5",
-     "title": "央行總裁出面喊話 台灣AI供應鏈地位不變！00418A更是鎖定下一批AI贏家"
-    },
-    {
-     "date": "11-19",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZZWV2akNoQkw2WGRjTFBLTG5ydzJ4QzdROG9YdW5aUW9DWGhjTy1kdVQyVVpyMUFLcjZESUVZSzNSTjlpZGJWNThfSDQxWWxhd1Nfdnl3?oc=5",
-     "title": "台股重挫1768點破年線！台積電力守2100元 上市櫃280家跌停"
-    }
-   ],
-   "in_title": 0
-  },
-  "base_date": "2026-11-19",
-  "price_at_report": 228.5,
-  "ret_5d": 6.78,
-  "mkt_ret_5d": 1.89,
-  "ret_20d": -5.69,
-  "mkt_ret_20d": -0.42,
-  "inst_20d": -30240,
-  "analyzed_at": "2026-11-19 17:46"
  },
  {
   "call_key": "6213_621320261117M001.pdf",
@@ -4151,6 +4012,145 @@
   "analyzed_at": "2026-11-19 17:46"
  },
  {
+  "call_key": "1303_130320261118M002.pdf",
+  "stock_id": "1303",
+  "name": "南亞",
+  "call_date": "2026-11-19",
+  "signal": "⚪ 簡報下載或解析失敗，只列籌碼",
+  "level": 0,
+  "market": "上市",
+  "tone": "中性",
+  "tone_score": 0,
+  "news_sentiment": -1,
+  "one_line": "南亞法說會提到供應鏈不穩定可能影響生產，未對未來展望多著墨。",
+  "guidance": [],
+  "risks": [
+   "供應鏈不穩定影響生產"
+  ],
+  "notes": [],
+  "news_reason": "多篇新聞提到南亞科跌停及利空，顯示市場情緒偏空",
+  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/130320261118M002.pdf",
+  "chips": {
+   "close": 228.5,
+   "inst_5d": -50942,
+   "trust_5d": 4004,
+   "data_date": "2026-11-19",
+   "dealer_5d": 3749,
+   "margin_5d": -1531,
+   "volume_5d": 499616,
+   "foreign_5d": -54946,
+   "inst_5d_pct": -10.2,
+   "price_5d_pct": -22,
+   "trust_streak": -1,
+   "foreign_streak": -7,
+   "after_call_days": 0,
+   "after_call_inst": 0,
+   "price_since_call_pct": 0
+  },
+  "brokers": {
+   "ups": 1,
+   "downs": 0,
+   "items": [
+    {
+     "date": "2026-11-01",
+     "link": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxQaGRVNm95QkwyZWV5UUpZRDJ6TFhubThZSkVqY082eUlQZDQ5bkFvRi1zc2VmQlhpcDVOOVJJU3dTMHZ3Nk43NHhRaHpSc1lYUFdhOVBkM1BobXRfaU5EeGZpNy1LbzJzQUFBRzhVVXNOVGJCd3R1Slc2S2lqM0tQazNUVGZIUmxDS2l0b1d3Z1VEYnZ3M1FWLWg1OUZtQ1BXV3Buc1ZpUVlNLWRHRERlTUk1RHBqVnpIUlVVbHU2cG1SZm9fRTZodjFCa2FjRFFwYkdKTnkxa29jeWdoaEVQbEJ1ZGpRdjlzbG52UW5tNHA1eXgySGhXdnlQNXN1NDJYbGp0aWUwdll4ZkdscHFkWEpCa0w0eS1Ba1F0Mm1sdFIzT2wzNi1QSmFjY1Y5YnRZTjQtazkyZXdudWFIeGtLM1FUY25FUGFwemlNYlhtU1V4R2huNVVJX2JXSVEyRjFpYllJaDF1NmM4MmJONkxQVXFMMmRzVjh0VWM4MGhqMEtLY1VSOF9KRk1uMW1iQ1MzY29GdjZONXVCNWZybThCZllHaEUtMVRQbmg3NVdKYTRiWS0tR1k3TkdILWVtMHlPOU1CeVZtSTliU0R5aW16a2VSR2t4cWdHVmpNQlhrVGI?oc=5",
+     "title": "Q3由盈轉虧！「面板大廠」跌停後反彈炸量18萬張居冠 南亞目標價375元成交量超6.8萬張",
+     "broker": "",
+     "source": "Yahoo股市",
+     "target": 375,
+     "direction": "flat"
+    },
+    {
+     "date": "2026-10-29",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQZktVaTZxYkhuTDZQSUxoT21QV2ljVDZURVlHenhFRE1qUWloNjVETEVvTDBidlpQWml3ZHUxcmtnaDhDd1h2RU05SzhKU3dHSjdyaHpPRWh2UdIBX0FVX3lxTE4zRklnWE9yQ2ZFSDcwM01mN0pBeWRkdWpDYjhaaFVwTi1uQ0doYmhtRnVfUUQzbjhDTXpwamZWRmZjVUh6aEt1UDZpVkdxMHpoalROWnYxdmo0ajFKdDZJ?oc=5",
+     "title": "本業、業外皆美 法人調高南亞獲利預估值及目標價",
+     "broker": "法人",
+     "source": "經濟日報",
+     "target": null,
+     "direction": "up"
+    },
+    {
+     "date": "2026-10-21",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CYW40cmcxTmVHeG9mQlM1b1ExTUtHd3BCclZJUjFXSzhkWGxyTEV5enlJUm5VY3g5emtTb3NBZEF5VzNqdnFnQU9FQzdZdGdTYzUydU9nalI2ZFZCVmlj?oc=5",
+     "title": "大發CCL財！南亞目標價法人樂看440元不只營收數據配息有多少也算給你看- 日報",
+     "broker": "法人",
+     "source": "工商時報",
+     "target": 440,
+     "direction": "flat"
+    },
+    {
+     "date": "2026-10-21",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9sMWc2dkRDeHdNX1dzWVBSZkVyVFFKMWR3VGZpVTVsUWdlNzJSUEZiMnZOWjFWYjhQa2VMRDR6VWJmVTE3dVJ3SUt4MA?oc=5",
+     "title": "股價一年翻8倍 南亞目標價分岐原因曝",
+     "broker": "",
+     "source": "三立新聞網SETN.com",
+     "target": null,
+     "direction": "flat"
+    },
+    {
+     "date": "2026-10-21",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pSXYxSXFmeExnb1FETkpFVC1hRy1BdW8wRHFSVVBaa2RfbnNMbEJySkV4TzUyYTJfbjNMdHp4VkZSWDVETmZjNjVhM01uTDg5LXczSWhxd2NNYWh0QlF3?oc=5",
+     "title": "10／21盤前｜黃仁勳今開講、台指期結算、南亞目標價樂看4字頭法人給說法- 證券",
+     "broker": "法人",
+     "source": "工商時報",
+     "target": null,
+     "direction": "flat"
+    }
+   ],
+   "trend": "mixed",
+   "consensus": null,
+   "upside_pct": null
+  },
+  "retail": {
+   "ok": true,
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "titles": [
+    {
+     "url": "https://www.ptt.cc/bbs/Stock/M.1794620836.A.C1F.html",
+     "date": "11-14",
+     "nrec": 21,
+     "side": "",
+     "title": "[新聞]輝達風波讓東南亞 AI 熱潮成為關注焦點"
+    }
+   ],
+   "posts_7d": 1,
+   "posts_30d": 5,
+   "heat_ratio": 1
+  },
+  "ebc": {
+   "ok": true,
+   "count": 41,
+   "titles": [
+    {
+     "date": "11-17",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mS0xxYlIyeEk5clAxc09DdVdYM1NIM1ZUaVRiVllhNm1tLUU2OWF4SU1FVkZma0E4WjNfbWRxN2dQMDhOYzZ5Z0J6cUpVOTRTcFF4dQ?oc=5",
+     "title": "基金：兆豐00913成分股調整3進3出今收盤後生效，納入南亞科、全新、精材"
+    },
+    {
+     "date": "11-17",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYQXo0QmFpdUhITXRxSFZmaTBGbDZEWEJEUFBKZVJGbVJPWkJmdHZfQnZPN2VRdDhxTmc0RzEtWmdYZkZ3UWptQWdpNmt0eHpnYkJHcmp3?oc=5",
+     "title": "央行總裁出面喊話 台灣AI供應鏈地位不變！00418A更是鎖定下一批AI贏家"
+    },
+    {
+     "date": "11-19",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZZWV2akNoQkw2WGRjTFBLTG5ydzJ4QzdROG9YdW5aUW9DWGhjTy1kdVQyVVpyMUFLcjZESUVZSzNSTjlpZGJWNThfSDQxWWxhd1Nfdnl3?oc=5",
+     "title": "台股重挫1768點破年線！台積電力守2100元 上市櫃280家跌停"
+    }
+   ],
+   "in_title": 0
+  },
+  "base_date": "2026-11-19",
+  "price_at_report": 228.5,
+  "ret_5d": 6.78,
+  "mkt_ret_5d": 1.89,
+  "ret_20d": -5.69,
+  "mkt_ret_20d": -0.42,
+  "inst_20d": -30240,
+  "analyzed_at": "2026-11-19 17:46"
+ },
+ {
   "call_key": "7717_771720261116M003.pdf",
   "stock_id": "7717",
   "name": "萊德光電-KY",
@@ -4217,6 +4217,92 @@
   "mkt_ret_20d": -9.95,
   "inst_20d": 1337,
   "analyzed_at": "2026-11-18 00:25"
+ },
+ {
+  "call_key": "6187_618720261111M001.pdf",
+  "stock_id": "6187",
+  "name": "萬潤",
+  "call_date": "2026-11-18",
+  "signal": "⚪ 簡報下載或解析失敗，只列籌碼",
+  "level": 0,
+  "market": "上櫃",
+  "tone": "中性",
+  "tone_score": 0,
+  "news_sentiment": -1,
+  "one_line": "萬潤在法說會中提到供應鏈問題可能影響生產，未對未來展望作出明確預測。",
+  "guidance": [],
+  "risks": [
+   "供應鏈不穩定影響生產"
+  ],
+  "notes": [
+   "會後 1 個交易日法人合計 +167 張"
+  ],
+  "news_reason": "有跌價及獲獎消息，但以負面消息為主",
+  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/618720261111M001.pdf",
+  "chips": {
+   "close": 694,
+   "inst_5d": -487,
+   "trust_5d": -431,
+   "data_date": "2026-11-19",
+   "dealer_5d": -135,
+   "margin_5d": -42,
+   "volume_5d": 13379,
+   "foreign_5d": -56,
+   "inst_5d_pct": -3.6,
+   "price_5d_pct": -26.9,
+   "trust_streak": 1,
+   "foreign_streak": -1,
+   "after_call_days": 1,
+   "after_call_inst": 167,
+   "price_since_call_pct": -10
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [
+    {
+     "date": "2026-11-12",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zdGF1T2VqVGd5ZDh1UWVqbWk3bnAySC1PSDFpcXZRdFVZcjU4WmJGYUp4T2FZNkJheFVpYVhSWFZPcHJSaUNOVzZnN2pPRVFBendrNnRHX0E0aXFGekFsSHVFcWc?oc=5",
+     "title": "討論牆| 鉅亨速報- Factset 最新調查：萬潤(6187-TW)EPS預估上修至28.77元，預估目標價為1500元",
+     "broker": "FactSet 共識",
+     "source": "LINE TODAY",
+     "target": 1500,
+     "direction": "flat"
+    }
+   ],
+   "trend": "flat",
+   "consensus": {
+    "date": "2026-11-12",
+    "target": 1500,
+    "direction": "flat",
+    "change_pct": null
+   },
+   "upside_pct": 116.1
+  },
+  "retail": {
+   "ok": true,
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "titles": [],
+   "posts_7d": 0,
+   "posts_30d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "ok": true,
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "base_date": "2026-11-19",
+  "price_at_report": 694,
+  "ret_5d": 3.03,
+  "mkt_ret_5d": 1.89,
+  "ret_20d": 5.33,
+  "mkt_ret_20d": -0.42,
+  "inst_20d": -320,
+  "analyzed_at": "2026-11-19 17:46"
  },
  {
   "call_key": "3711_371120261029M001.pdf",
@@ -4350,92 +4436,6 @@
   "ret_20d": 5.95,
   "mkt_ret_20d": -0.42,
   "inst_20d": -8268,
-  "analyzed_at": "2026-11-19 17:46"
- },
- {
-  "call_key": "6187_618720261111M001.pdf",
-  "stock_id": "6187",
-  "name": "萬潤",
-  "call_date": "2026-11-18",
-  "signal": "⚪ 簡報下載或解析失敗，只列籌碼",
-  "level": 0,
-  "market": "上櫃",
-  "tone": "中性",
-  "tone_score": 0,
-  "news_sentiment": -1,
-  "one_line": "萬潤在法說會中提到供應鏈問題可能影響生產，未對未來展望作出明確預測。",
-  "guidance": [],
-  "risks": [
-   "供應鏈不穩定影響生產"
-  ],
-  "notes": [
-   "會後 1 個交易日法人合計 +167 張"
-  ],
-  "news_reason": "有跌價及獲獎消息，但以負面消息為主",
-  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/618720261111M001.pdf",
-  "chips": {
-   "close": 694,
-   "inst_5d": -487,
-   "trust_5d": -431,
-   "data_date": "2026-11-19",
-   "dealer_5d": -135,
-   "margin_5d": -42,
-   "volume_5d": 13379,
-   "foreign_5d": -56,
-   "inst_5d_pct": -3.6,
-   "price_5d_pct": -26.9,
-   "trust_streak": 1,
-   "foreign_streak": -1,
-   "after_call_days": 1,
-   "after_call_inst": 167,
-   "price_since_call_pct": -10
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [
-    {
-     "date": "2026-11-12",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zdGF1T2VqVGd5ZDh1UWVqbWk3bnAySC1PSDFpcXZRdFVZcjU4WmJGYUp4T2FZNkJheFVpYVhSWFZPcHJSaUNOVzZnN2pPRVFBendrNnRHX0E0aXFGekFsSHVFcWc?oc=5",
-     "title": "討論牆| 鉅亨速報- Factset 最新調查：萬潤(6187-TW)EPS預估上修至28.77元，預估目標價為1500元",
-     "broker": "FactSet 共識",
-     "source": "LINE TODAY",
-     "target": 1500,
-     "direction": "flat"
-    }
-   ],
-   "trend": "flat",
-   "consensus": {
-    "date": "2026-11-12",
-    "target": 1500,
-    "direction": "flat",
-    "change_pct": null
-   },
-   "upside_pct": 116.1
-  },
-  "retail": {
-   "ok": true,
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "titles": [],
-   "posts_7d": 0,
-   "posts_30d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "ok": true,
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "base_date": "2026-11-19",
-  "price_at_report": 694,
-  "ret_5d": 3.03,
-  "mkt_ret_5d": 1.89,
-  "ret_20d": 5.33,
-  "mkt_ret_20d": -0.42,
-  "inst_20d": -320,
   "analyzed_at": "2026-11-19 17:46"
  },
  {
@@ -4706,6 +4706,59 @@
   "analyzed_at": "2026-11-17 23:40"
  },
  {
+  "call_key": "2884_288420261117M001.pdf",
+  "stock_id": "2884",
+  "name": "玉山金",
+  "call_date": "2026-11-17",
+  "signal": "🟡 訊號不明顯",
+  "level": 0,
+  "market": "上市",
+  "tone": "非常樂觀",
+  "tone_score": 2,
+  "news_sentiment": 2,
+  "one_line": "玉山金控第三季財務表現亮眼，展望未來營運成長動能強勁。",
+  "guidance": [
+   "玉山金控預期前三季稅後淨利創歷年同期新高，營運表現強勁。",
+   "放款餘額及存款均顯著成長，顯示業務拓展順利。",
+   "財富管理手續費收入創新高，反映市場需求熱絡。"
+  ],
+  "risks": [
+   "通膨風險仍偏上行，上游成本轉嫁至消費端可能影響盈利能力",
+   "經濟增速預期放緩，AI資本支出能否延續存疑"
+  ],
+  "notes": [],
+  "news_reason": "多篇新聞標題提到玉山金將提高現金股利，且前10月淨利創新高，情緒偏向正面",
+  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/288420261117M001.pdf",
+  "chips": {
+   "close": 46.65,
+   "inst_5d": 5670,
+   "trust_5d": -43614,
+   "data_date": "2026-11-17",
+   "dealer_5d": 9338,
+   "margin_5d": 597,
+   "volume_5d": 182470,
+   "foreign_5d": 49284,
+   "inst_5d_pct": 3.1,
+   "price_5d_pct": -0.6,
+   "trust_streak": -6,
+   "foreign_streak": 5,
+   "after_call_days": 0,
+   "after_call_inst": 0,
+   "price_since_call_pct": 0
+  },
+  "brokers": null,
+  "retail": null,
+  "ebc": null,
+  "base_date": "2026-11-17",
+  "price_at_report": 46.65,
+  "ret_5d": -11.68,
+  "mkt_ret_5d": 0.08,
+  "ret_20d": -19.4,
+  "mkt_ret_20d": -9.95,
+  "inst_20d": -146686,
+  "analyzed_at": "2026-11-17 23:40"
+ },
+ {
   "call_key": "2383_238320261102M001.pdf",
   "stock_id": "2383",
   "name": "台光電",
@@ -4863,42 +4916,39 @@
   "analyzed_at": "2026-11-18 00:25"
  },
  {
-  "call_key": "2884_288420261117M001.pdf",
-  "stock_id": "2884",
-  "name": "玉山金",
+  "call_key": "6223_622320261113M003.pdf",
+  "stock_id": "6223",
+  "name": "旺矽",
   "call_date": "2026-11-17",
   "signal": "🟡 訊號不明顯",
   "level": 0,
-  "market": "上市",
-  "tone": "非常樂觀",
-  "tone_score": 2,
-  "news_sentiment": 2,
-  "one_line": "玉山金控第三季財務表現亮眼，展望未來營運成長動能強勁。",
+  "market": "上櫃",
+  "tone": "樂觀",
+  "tone_score": 1,
+  "news_sentiment": -2,
+  "one_line": "旺矽第三季財報表現亮眼，管理層預期第四季營收續增並積極擴產。",
   "guidance": [
-   "玉山金控預期前三季稅後淨利創歷年同期新高，營運表現強勁。",
-   "放款餘額及存款均顯著成長，顯示業務拓展順利。",
-   "財富管理手續費收入創新高，反映市場需求熱絡。"
+   "管理層預期第四季營收將持續成長。",
+   "未來將擴產以應對市場需求。",
+   "第三季淨利年增率高達114.4%。"
   ],
-  "risks": [
-   "通膨風險仍偏上行，上游成本轉嫁至消費端可能影響盈利能力",
-   "經濟增速預期放緩，AI資本支出能否延續存疑"
-  ],
+  "risks": [],
   "notes": [],
-  "news_reason": "多篇新聞標題提到玉山金將提高現金股利，且前10月淨利創新高，情緒偏向正面",
-  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/288420261117M001.pdf",
+  "news_reason": "多篇新聞報導旺矽發生違約交割問題，顯示公司可能面臨經營風險，對股價不利。",
+  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/622320261113M003.pdf",
   "chips": {
-   "close": 46.65,
-   "inst_5d": 5670,
-   "trust_5d": -43614,
+   "close": 3995,
+   "inst_5d": 328,
+   "trust_5d": 1581,
    "data_date": "2026-11-17",
-   "dealer_5d": 9338,
-   "margin_5d": 597,
-   "volume_5d": 182470,
-   "foreign_5d": 49284,
-   "inst_5d_pct": 3.1,
-   "price_5d_pct": -0.6,
-   "trust_streak": -6,
-   "foreign_streak": 5,
+   "dealer_5d": -55,
+   "margin_5d": -70,
+   "volume_5d": 8624,
+   "foreign_5d": -1253,
+   "inst_5d_pct": 3.8,
+   "price_5d_pct": -2,
+   "trust_streak": 9,
+   "foreign_streak": -1,
    "after_call_days": 0,
    "after_call_inst": 0,
    "price_since_call_pct": 0
@@ -4907,12 +4957,12 @@
   "retail": null,
   "ebc": null,
   "base_date": "2026-11-17",
-  "price_at_report": 46.65,
-  "ret_5d": -11.68,
+  "price_at_report": 3995,
+  "ret_5d": 4.76,
   "mkt_ret_5d": 0.08,
-  "ret_20d": -19.4,
+  "ret_20d": -7.38,
   "mkt_ret_20d": -9.95,
-  "inst_20d": -146686,
+  "inst_20d": 735,
   "analyzed_at": "2026-11-17 23:40"
  },
  {
@@ -4962,56 +5012,6 @@
   "ret_20d": -4.05,
   "mkt_ret_20d": -9.95,
   "inst_20d": -472,
-  "analyzed_at": "2026-11-17 23:40"
- },
- {
-  "call_key": "6223_622320261113M003.pdf",
-  "stock_id": "6223",
-  "name": "旺矽",
-  "call_date": "2026-11-17",
-  "signal": "🟡 訊號不明顯",
-  "level": 0,
-  "market": "上櫃",
-  "tone": "樂觀",
-  "tone_score": 1,
-  "news_sentiment": -2,
-  "one_line": "旺矽第三季財報表現亮眼，管理層預期第四季營收續增並積極擴產。",
-  "guidance": [
-   "管理層預期第四季營收將持續成長。",
-   "未來將擴產以應對市場需求。",
-   "第三季淨利年增率高達114.4%。"
-  ],
-  "risks": [],
-  "notes": [],
-  "news_reason": "多篇新聞報導旺矽發生違約交割問題，顯示公司可能面臨經營風險，對股價不利。",
-  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/622320261113M003.pdf",
-  "chips": {
-   "close": 3995,
-   "inst_5d": 328,
-   "trust_5d": 1581,
-   "data_date": "2026-11-17",
-   "dealer_5d": -55,
-   "margin_5d": -70,
-   "volume_5d": 8624,
-   "foreign_5d": -1253,
-   "inst_5d_pct": 3.8,
-   "price_5d_pct": -2,
-   "trust_streak": 9,
-   "foreign_streak": -1,
-   "after_call_days": 0,
-   "after_call_inst": 0,
-   "price_since_call_pct": 0
-  },
-  "brokers": null,
-  "retail": null,
-  "ebc": null,
-  "base_date": "2026-11-17",
-  "price_at_report": 3995,
-  "ret_5d": 4.76,
-  "mkt_ret_5d": 0.08,
-  "ret_20d": -7.38,
-  "mkt_ret_20d": -9.95,
-  "inst_20d": 735,
   "analyzed_at": "2026-11-17 23:40"
  },
  {
@@ -5084,6 +5084,191 @@
   "mkt_ret_20d": -9.95,
   "inst_20d": 1337,
   "analyzed_at": "2026-11-18 00:25"
+ },
+ {
+  "call_key": "3131_313120261110M001.pdf",
+  "stock_id": "3131",
+  "name": "弘塑",
+  "call_date": "2026-11-16",
+  "signal": "🟡 訊號不明顯",
+  "level": 0,
+  "market": "上櫃",
+  "tone": "中性",
+  "tone_score": 0,
+  "news_sentiment": 0,
+  "one_line": "弘塑科技法說會主要回顧過去業績，並強調未來擴充產能及提升生產力。",
+  "guidance": [
+   "無明確未來展望",
+   "強調擴充產能與提升生產力",
+   "未提及具體營收或毛利目標"
+  ],
+  "risks": [],
+  "notes": [
+   "會後 2 個交易日法人合計 +3 張"
+  ],
+  "news_reason": "標題多為中性資訊，無顯著正面或負面新聞",
+  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/313120261110M001.pdf",
+  "chips": {
+   "close": 1620,
+   "inst_5d": -113,
+   "trust_5d": -107,
+   "data_date": "2026-11-18",
+   "dealer_5d": -1,
+   "margin_5d": -9,
+   "volume_5d": 1571,
+   "foreign_5d": -6,
+   "inst_5d_pct": -7.2,
+   "price_5d_pct": -8.2,
+   "trust_streak": -3,
+   "foreign_streak": -1,
+   "after_call_days": 2,
+   "after_call_inst": 3,
+   "price_since_call_pct": 3.5
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [
+    {
+     "date": "2026-10-20",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tQ1hmRm5LSzhmaWxGWDlYNjdxd2xoSlBad1ptX0tJVTdXXzZDZkE1ZTA3UXlEVG8zUzhCX2lndGJldXBpVEZ0SmRmVWFUVGtQN1J2MkRLRGV6UFFfejlFTjFZSXhLTkVlYnVteW5yQ080alc1OEE?oc=5",
+     "title": "Factset 最新調查：弘塑(3131-TW)EPS預估上修至62.73元，預估目標價為3900元｜新聞快訊｜豐雲學堂",
+     "broker": "FactSet 共識",
+     "source": "永豐金證券",
+     "target": 3900,
+     "direction": "flat"
+    }
+   ],
+   "trend": "flat",
+   "consensus": {
+    "date": "2026-10-20",
+    "target": 3900,
+    "direction": "flat",
+    "change_pct": null
+   },
+   "upside_pct": 140.7
+  },
+  "retail": {
+   "ok": true,
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "titles": [],
+   "posts_7d": 0,
+   "posts_30d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": null,
+  "base_date": "2026-11-18",
+  "price_at_report": 1620,
+  "ret_5d": -15.43,
+  "mkt_ret_5d": -4.97,
+  "ret_20d": -25.93,
+  "mkt_ret_20d": -8.28,
+  "inst_20d": -242,
+  "analyzed_at": "2026-11-18 17:43"
+ },
+ {
+  "call_key": "6223_622320261113M001.pdf",
+  "stock_id": "6223",
+  "name": "旺矽",
+  "call_date": "2026-11-16",
+  "signal": "🟡 訊號不明顯",
+  "level": 0,
+  "market": "上櫃",
+  "tone": "非常樂觀",
+  "tone_score": 2,
+  "news_sentiment": -2,
+  "one_line": "旺矽第三季財報表現亮眼，展望第四季及未來皆樂觀，強調市場需求強勁。",
+  "guidance": [
+   "管理層預期第四季營收將持續成長。",
+   "未來將擴產以應對市場需求。",
+   "強調供不應求的市場環境。"
+  ],
+  "risks": [],
+  "notes": [
+   "會後 2 個交易日法人合計 -48 張",
+   "公司展望樂觀，但券商近 30 天以調降目標價為主"
+  ],
+  "news_reason": "多篇報導聚焦於旺矽的違約交割問題，對股價形成負面影響。",
+  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/622320261113M001.pdf",
+  "chips": {
+   "close": 4390,
+   "inst_5d": 220,
+   "trust_5d": 1197,
+   "data_date": "2026-11-18",
+   "dealer_5d": -29,
+   "margin_5d": -70,
+   "volume_5d": 8763,
+   "foreign_5d": -977,
+   "inst_5d_pct": 2.5,
+   "price_5d_pct": -2,
+   "trust_streak": 10,
+   "foreign_streak": -2,
+   "after_call_days": 2,
+   "after_call_inst": -48,
+   "price_since_call_pct": 2
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [
+    {
+     "date": "2026-11-16",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0THZnZ2R4WlRfSHJFRXlzOHZUcFVEMTREdFlOczkwa0U0bW1uUHRORGZISlgwNUx0b3IzcXMwZnJfNjBmY3UwWm5Ua0VZdm1JZVZ6QWVRa2RYS0E0UGtXWFNKM0R2cl94eFVTQlB0YlUybHZiWVE?oc=5",
+     "title": "Factset 最新調查：旺矽(6223-TW)EPS預估上修至66.27元，預估目標價為7300元｜新聞快訊｜豐雲學堂",
+     "broker": "FactSet 共識",
+     "source": "永豐金證券",
+     "target": 7300,
+     "direction": "down"
+    },
+    {
+     "date": "2026-11-14",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FMHFkbVdIb1F1MGt1TEJ6LUZtNGZ1NV9ZRVFURVJUR1NMVUo2M09wNlBWWHVicDRwQnNSUlZtYjBCQWg1SUx1NFpMT0VqaWVDZ0xqa25sOGJLVlluWUJ5Mm94Tmk?oc=5",
+     "title": "鉅亨速報 - Factset 最新調查：旺矽(6223-TW)目標價調降至7677.5元，幅度約6.46%",
+     "broker": "FactSet 共識",
+     "source": "TradingView",
+     "target": 7677.5,
+     "direction": "down"
+    },
+    {
+     "date": "2026-11-11",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yOWVxU3d3QzFjV0h0QkdUWVRISWY0OUk3US1hSjVQZjlBeXNwb2RDMGJycWZubVRfTWxvU3pjbDNxaW82YVJ6MUR3VQ?oc=5",
+     "title": "明年獲利估賺22個股本！「ASIC大廠」目標價9字頭、同列87檔漲停名單半導體股漢測、旺矽也高掛紅燈",
+     "broker": "",
+     "source": "FTNN",
+     "target": null,
+     "direction": "flat"
+    }
+   ],
+   "trend": "down",
+   "consensus": {
+    "date": "2026-11-16",
+    "target": 7300,
+    "direction": "down",
+    "change_pct": -4.9
+   },
+   "upside_pct": 66.3
+  },
+  "retail": {
+   "ok": true,
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "titles": [],
+   "posts_7d": 0,
+   "posts_30d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": null,
+  "base_date": "2026-11-18",
+  "price_at_report": 4390,
+  "ret_5d": -14.12,
+  "mkt_ret_5d": -4.97,
+  "ret_20d": -13.21,
+  "mkt_ret_20d": -8.28,
+  "inst_20d": 746,
+  "analyzed_at": "2026-11-18 17:43"
  },
  {
   "call_key": "6274_627420261028M001.pdf",
@@ -5303,108 +5488,6 @@
   "analyzed_at": "2026-11-18 17:43"
  },
  {
-  "call_key": "6223_622320261113M001.pdf",
-  "stock_id": "6223",
-  "name": "旺矽",
-  "call_date": "2026-11-16",
-  "signal": "🟡 訊號不明顯",
-  "level": 0,
-  "market": "上櫃",
-  "tone": "非常樂觀",
-  "tone_score": 2,
-  "news_sentiment": -2,
-  "one_line": "旺矽第三季財報表現亮眼，展望第四季及未來皆樂觀，強調市場需求強勁。",
-  "guidance": [
-   "管理層預期第四季營收將持續成長。",
-   "未來將擴產以應對市場需求。",
-   "強調供不應求的市場環境。"
-  ],
-  "risks": [],
-  "notes": [
-   "會後 2 個交易日法人合計 -48 張",
-   "公司展望樂觀，但券商近 30 天以調降目標價為主"
-  ],
-  "news_reason": "多篇報導聚焦於旺矽的違約交割問題，對股價形成負面影響。",
-  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/622320261113M001.pdf",
-  "chips": {
-   "close": 4390,
-   "inst_5d": 220,
-   "trust_5d": 1197,
-   "data_date": "2026-11-18",
-   "dealer_5d": -29,
-   "margin_5d": -70,
-   "volume_5d": 8763,
-   "foreign_5d": -977,
-   "inst_5d_pct": 2.5,
-   "price_5d_pct": -2,
-   "trust_streak": 10,
-   "foreign_streak": -2,
-   "after_call_days": 2,
-   "after_call_inst": -48,
-   "price_since_call_pct": 2
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [
-    {
-     "date": "2026-11-16",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0THZnZ2R4WlRfSHJFRXlzOHZUcFVEMTREdFlOczkwa0U0bW1uUHRORGZISlgwNUx0b3IzcXMwZnJfNjBmY3UwWm5Ua0VZdm1JZVZ6QWVRa2RYS0E0UGtXWFNKM0R2cl94eFVTQlB0YlUybHZiWVE?oc=5",
-     "title": "Factset 最新調查：旺矽(6223-TW)EPS預估上修至66.27元，預估目標價為7300元｜新聞快訊｜豐雲學堂",
-     "broker": "FactSet 共識",
-     "source": "永豐金證券",
-     "target": 7300,
-     "direction": "down"
-    },
-    {
-     "date": "2026-11-14",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FMHFkbVdIb1F1MGt1TEJ6LUZtNGZ1NV9ZRVFURVJUR1NMVUo2M09wNlBWWHVicDRwQnNSUlZtYjBCQWg1SUx1NFpMT0VqaWVDZ0xqa25sOGJLVlluWUJ5Mm94Tmk?oc=5",
-     "title": "鉅亨速報 - Factset 最新調查：旺矽(6223-TW)目標價調降至7677.5元，幅度約6.46%",
-     "broker": "FactSet 共識",
-     "source": "TradingView",
-     "target": 7677.5,
-     "direction": "down"
-    },
-    {
-     "date": "2026-11-11",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yOWVxU3d3QzFjV0h0QkdUWVRISWY0OUk3US1hSjVQZjlBeXNwb2RDMGJycWZubVRfTWxvU3pjbDNxaW82YVJ6MUR3VQ?oc=5",
-     "title": "明年獲利估賺22個股本！「ASIC大廠」目標價9字頭、同列87檔漲停名單半導體股漢測、旺矽也高掛紅燈",
-     "broker": "",
-     "source": "FTNN",
-     "target": null,
-     "direction": "flat"
-    }
-   ],
-   "trend": "down",
-   "consensus": {
-    "date": "2026-11-16",
-    "target": 7300,
-    "direction": "down",
-    "change_pct": -4.9
-   },
-   "upside_pct": 66.3
-  },
-  "retail": {
-   "ok": true,
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "titles": [],
-   "posts_7d": 0,
-   "posts_30d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": null,
-  "base_date": "2026-11-18",
-  "price_at_report": 4390,
-  "ret_5d": -14.12,
-  "mkt_ret_5d": -4.97,
-  "ret_20d": -13.21,
-  "mkt_ret_20d": -8.28,
-  "inst_20d": 746,
-  "analyzed_at": "2026-11-18 17:43"
- },
- {
   "call_key": "6223_622320261113M002.pdf",
   "stock_id": "6223",
   "name": "旺矽",
@@ -5504,89 +5587,6 @@
   "ret_20d": -13.21,
   "mkt_ret_20d": -8.28,
   "inst_20d": 746,
-  "analyzed_at": "2026-11-18 17:43"
- },
- {
-  "call_key": "3131_313120261110M001.pdf",
-  "stock_id": "3131",
-  "name": "弘塑",
-  "call_date": "2026-11-16",
-  "signal": "🟡 訊號不明顯",
-  "level": 0,
-  "market": "上櫃",
-  "tone": "中性",
-  "tone_score": 0,
-  "news_sentiment": 0,
-  "one_line": "弘塑科技法說會主要回顧過去業績，並強調未來擴充產能及提升生產力。",
-  "guidance": [
-   "無明確未來展望",
-   "強調擴充產能與提升生產力",
-   "未提及具體營收或毛利目標"
-  ],
-  "risks": [],
-  "notes": [
-   "會後 2 個交易日法人合計 +3 張"
-  ],
-  "news_reason": "標題多為中性資訊，無顯著正面或負面新聞",
-  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/313120261110M001.pdf",
-  "chips": {
-   "close": 1620,
-   "inst_5d": -113,
-   "trust_5d": -107,
-   "data_date": "2026-11-18",
-   "dealer_5d": -1,
-   "margin_5d": -9,
-   "volume_5d": 1571,
-   "foreign_5d": -6,
-   "inst_5d_pct": -7.2,
-   "price_5d_pct": -8.2,
-   "trust_streak": -3,
-   "foreign_streak": -1,
-   "after_call_days": 2,
-   "after_call_inst": 3,
-   "price_since_call_pct": 3.5
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [
-    {
-     "date": "2026-10-20",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tQ1hmRm5LSzhmaWxGWDlYNjdxd2xoSlBad1ptX0tJVTdXXzZDZkE1ZTA3UXlEVG8zUzhCX2lndGJldXBpVEZ0SmRmVWFUVGtQN1J2MkRLRGV6UFFfejlFTjFZSXhLTkVlYnVteW5yQ080alc1OEE?oc=5",
-     "title": "Factset 最新調查：弘塑(3131-TW)EPS預估上修至62.73元，預估目標價為3900元｜新聞快訊｜豐雲學堂",
-     "broker": "FactSet 共識",
-     "source": "永豐金證券",
-     "target": 3900,
-     "direction": "flat"
-    }
-   ],
-   "trend": "flat",
-   "consensus": {
-    "date": "2026-10-20",
-    "target": 3900,
-    "direction": "flat",
-    "change_pct": null
-   },
-   "upside_pct": 140.7
-  },
-  "retail": {
-   "ok": true,
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "titles": [],
-   "posts_7d": 0,
-   "posts_30d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": null,
-  "base_date": "2026-11-18",
-  "price_at_report": 1620,
-  "ret_5d": -15.43,
-  "mkt_ret_5d": -4.97,
-  "ret_20d": -25.93,
-  "mkt_ret_20d": -8.28,
-  "inst_20d": -242,
   "analyzed_at": "2026-11-18 17:43"
  },
  {
@@ -5786,6 +5786,160 @@
   "analyzed_at": "2026-11-19 21:17"
  },
  {
+  "call_key": "2630_263020261030M001.pdf",
+  "stock_id": "2630",
+  "name": "亞航",
+  "call_date": "2026-10-30",
+  "signal": "🟡 訊號不明顯",
+  "level": 0,
+  "market": "上市",
+  "tone": "中性",
+  "tone_score": 0,
+  "news_sentiment": -1,
+  "one_line": "亞航2026年上半年營收下滑，但公司仍看好未來市場並積極拓展新業務。",
+  "guidance": [
+   "2026年上半年營收下滑至2,095,551仟元。",
+   "毛利降至8%，較去年下降。",
+   "積極開拓澳洲市場及爭取新約業務。"
+  ],
+  "risks": [
+   "全球機隊平均機齡增加，維修需求上升。"
+  ],
+  "notes": [],
+  "news_reason": "有負面事件報導，如乘客大鬧致全機乘客下機，但也有營運相關正面消息",
+  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/263020261030M001.pdf",
+  "chips": {
+   "close": 39.6,
+   "inst_5d": -150,
+   "trust_5d": 0,
+   "data_date": "2026-10-30",
+   "dealer_5d": -3,
+   "margin_5d": -158,
+   "volume_5d": 2926,
+   "foreign_5d": -150,
+   "inst_5d_pct": -5.1,
+   "price_5d_pct": -7.7,
+   "trust_streak": 0,
+   "foreign_streak": -3,
+   "after_call_days": 0,
+   "after_call_inst": 0,
+   "price_since_call_pct": 0
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null,
+   "upside_pct": null
+  },
+  "retail": {
+   "ok": true,
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "titles": [],
+   "posts_7d": 0,
+   "posts_30d": 1,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "ok": true,
+   "count": 1,
+   "titles": [
+    {
+     "date": "10-27",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iWEhpbWx3empxa2l3NDJ3N0p1cExJTzczcGJxal92akdiQURYMm9pS19jVzdEZmtKNGpJUnNKQlpHVHlkWHFGQ01vVVJFZDg4a1dpeGp3?oc=5",
+     "title": "個股：星宇航空(2646)台中－名古屋航線25日正式開航，11月起天天直飛"
+    }
+   ],
+   "in_title": 0
+  },
+  "base_date": "2026-10-30",
+  "price_at_report": 39.6,
+  "ret_5d": -19.07,
+  "mkt_ret_5d": -12.19,
+  "ret_20d": -27.27,
+  "mkt_ret_20d": -13.06,
+  "inst_20d": 1080,
+  "analyzed_at": "2026-11-19 21:19"
+ },
+ {
+  "call_key": "4968_496820261030M001.pdf",
+  "stock_id": "4968",
+  "name": "立積",
+  "call_date": "2026-10-30",
+  "signal": "🟡 訊號不明顯",
+  "level": 0,
+  "market": "上市",
+  "tone": "中性",
+  "tone_score": 0,
+  "news_sentiment": 1,
+  "one_line": "立積電子2026年第三季營收略降，但公司仍持續拓展多項業務。",
+  "guidance": [
+   "2026年第三季營收達972,539萬元，較上一季略降。",
+   "Wi-Fi產品線表現穩定，但其他產品線如手機和車用產品則有波動。",
+   "公司持續拓展IoT業務及雷達感測器市場，但未明確預期未來成長。"
+  ],
+  "risks": [
+   "競爭性產品及定價影響",
+   "客戶接受設計的時間不確定",
+   "新技術導入利用的風險"
+  ],
+  "notes": [],
+  "news_reason": "多篇新聞標題提到立積在Wi-Fi 7業務上的進展和看好前景，對股價有正面影響。",
+  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/496820261030M001.pdf",
+  "chips": {
+   "close": 89.9,
+   "inst_5d": 3,
+   "trust_5d": 0,
+   "data_date": "2026-10-30",
+   "dealer_5d": -25,
+   "margin_5d": -22,
+   "volume_5d": 1609,
+   "foreign_5d": 3,
+   "inst_5d_pct": 0.2,
+   "price_5d_pct": -4.2,
+   "trust_streak": 0,
+   "foreign_streak": -1,
+   "after_call_days": 0,
+   "after_call_inst": 0,
+   "price_since_call_pct": 0
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [],
+   "trend": "none",
+   "consensus": null,
+   "upside_pct": null
+  },
+  "retail": {
+   "ok": true,
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "titles": [],
+   "posts_7d": 0,
+   "posts_30d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "ok": true,
+   "count": 0,
+   "titles": [],
+   "in_title": 0
+  },
+  "base_date": "2026-10-30",
+  "price_at_report": 89.9,
+  "ret_5d": -19.47,
+  "mkt_ret_5d": -12.19,
+  "ret_20d": -23.25,
+  "mkt_ret_20d": -13.06,
+  "inst_20d": 218,
+  "analyzed_at": "2026-11-19 21:24"
+ },
+ {
   "call_key": "2301_230120261030M001.pdf",
   "stock_id": "2301",
   "name": "光寶科",
@@ -5888,85 +6042,6 @@
   "analyzed_at": "2026-11-19 21:13"
  },
  {
-  "call_key": "2630_263020261030M001.pdf",
-  "stock_id": "2630",
-  "name": "亞航",
-  "call_date": "2026-10-30",
-  "signal": "🟡 訊號不明顯",
-  "level": 0,
-  "market": "上市",
-  "tone": "中性",
-  "tone_score": 0,
-  "news_sentiment": -1,
-  "one_line": "亞航2026年上半年營收下滑，但公司仍看好未來市場並積極拓展新業務。",
-  "guidance": [
-   "2026年上半年營收下滑至2,095,551仟元。",
-   "毛利降至8%，較去年下降。",
-   "積極開拓澳洲市場及爭取新約業務。"
-  ],
-  "risks": [
-   "全球機隊平均機齡增加，維修需求上升。"
-  ],
-  "notes": [],
-  "news_reason": "有負面事件報導，如乘客大鬧致全機乘客下機，但也有營運相關正面消息",
-  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/263020261030M001.pdf",
-  "chips": {
-   "close": 39.6,
-   "inst_5d": -150,
-   "trust_5d": 0,
-   "data_date": "2026-10-30",
-   "dealer_5d": -3,
-   "margin_5d": -158,
-   "volume_5d": 2926,
-   "foreign_5d": -150,
-   "inst_5d_pct": -5.1,
-   "price_5d_pct": -7.7,
-   "trust_streak": 0,
-   "foreign_streak": -3,
-   "after_call_days": 0,
-   "after_call_inst": 0,
-   "price_since_call_pct": 0
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null,
-   "upside_pct": null
-  },
-  "retail": {
-   "ok": true,
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "titles": [],
-   "posts_7d": 0,
-   "posts_30d": 1,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "ok": true,
-   "count": 1,
-   "titles": [
-    {
-     "date": "10-27",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iWEhpbWx3empxa2l3NDJ3N0p1cExJTzczcGJxal92akdiQURYMm9pS19jVzdEZmtKNGpJUnNKQlpHVHlkWHFGQ01vVVJFZDg4a1dpeGp3?oc=5",
-     "title": "個股：星宇航空(2646)台中－名古屋航線25日正式開航，11月起天天直飛"
-    }
-   ],
-   "in_title": 0
-  },
-  "base_date": "2026-10-30",
-  "price_at_report": 39.6,
-  "ret_5d": -19.07,
-  "mkt_ret_5d": -12.19,
-  "ret_20d": -27.27,
-  "mkt_ret_20d": -13.06,
-  "inst_20d": 1080,
-  "analyzed_at": "2026-11-19 21:19"
- },
- {
   "call_key": "6271_627120261030M001.pdf",
   "stock_id": "6271",
   "name": "同欣電",
@@ -6038,81 +6113,6 @@
   "mkt_ret_20d": -13.06,
   "inst_20d": -3124,
   "analyzed_at": "2026-11-19 21:29"
- },
- {
-  "call_key": "4968_496820261030M001.pdf",
-  "stock_id": "4968",
-  "name": "立積",
-  "call_date": "2026-10-30",
-  "signal": "🟡 訊號不明顯",
-  "level": 0,
-  "market": "上市",
-  "tone": "中性",
-  "tone_score": 0,
-  "news_sentiment": 1,
-  "one_line": "立積電子2026年第三季營收略降，但公司仍持續拓展多項業務。",
-  "guidance": [
-   "2026年第三季營收達972,539萬元，較上一季略降。",
-   "Wi-Fi產品線表現穩定，但其他產品線如手機和車用產品則有波動。",
-   "公司持續拓展IoT業務及雷達感測器市場，但未明確預期未來成長。"
-  ],
-  "risks": [
-   "競爭性產品及定價影響",
-   "客戶接受設計的時間不確定",
-   "新技術導入利用的風險"
-  ],
-  "notes": [],
-  "news_reason": "多篇新聞標題提到立積在Wi-Fi 7業務上的進展和看好前景，對股價有正面影響。",
-  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/496820261030M001.pdf",
-  "chips": {
-   "close": 89.9,
-   "inst_5d": 3,
-   "trust_5d": 0,
-   "data_date": "2026-10-30",
-   "dealer_5d": -25,
-   "margin_5d": -22,
-   "volume_5d": 1609,
-   "foreign_5d": 3,
-   "inst_5d_pct": 0.2,
-   "price_5d_pct": -4.2,
-   "trust_streak": 0,
-   "foreign_streak": -1,
-   "after_call_days": 0,
-   "after_call_inst": 0,
-   "price_since_call_pct": 0
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [],
-   "trend": "none",
-   "consensus": null,
-   "upside_pct": null
-  },
-  "retail": {
-   "ok": true,
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "titles": [],
-   "posts_7d": 0,
-   "posts_30d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "ok": true,
-   "count": 0,
-   "titles": [],
-   "in_title": 0
-  },
-  "base_date": "2026-10-30",
-  "price_at_report": 89.9,
-  "ret_5d": -19.47,
-  "mkt_ret_5d": -12.19,
-  "ret_20d": -23.25,
-  "mkt_ret_20d": -13.06,
-  "inst_20d": 218,
-  "analyzed_at": "2026-11-19 21:24"
  },
  {
   "call_key": "2308_230820261029M001.pdf",
@@ -6255,6 +6255,102 @@
   "mkt_ret_20d": -15.56,
   "inst_20d": -46989,
   "analyzed_at": "2026-11-19 21:00"
+ },
+ {
+  "call_key": "2360_236020261029M001.pdf",
+  "stock_id": "2360",
+  "name": "致茂",
+  "call_date": "2026-10-29",
+  "signal": "🟡 訊號不明顯",
+  "level": 0,
+  "market": "上市",
+  "tone": "中性",
+  "tone_score": 0,
+  "news_sentiment": 1,
+  "one_line": "致茂電子2026年第3季財報表現亮眼，淨營業收入及母公司營收皆大幅成長，但威光自動化事業部表現較弱。",
+  "guidance": [
+   "第三季淨營業收入較上季成長33%，年增180%。",
+   "量測儀器事業部營收季增34%，年增123%；威光自動化事業部則分別為-28%及37%。",
+   "母公司營收年增116%，第三季較上季成長29%。"
+  ],
+  "risks": [
+   "未提風險或逆風因素"
+  ],
+  "notes": [
+   "融資 5 日增 13 張、法人賣超，籌碼由法人流向散戶"
+  ],
+  "news_reason": "多篇報導聚焦致茂在CPO測試業務上的成長與獲利，股價正面消息居多。",
+  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/236020261029M001.pdf",
+  "chips": {
+   "close": 1945,
+   "inst_5d": -715,
+   "trust_5d": 419,
+   "data_date": "2026-10-29",
+   "dealer_5d": 81,
+   "margin_5d": 13,
+   "volume_5d": 15755,
+   "foreign_5d": -1134,
+   "inst_5d_pct": -4.5,
+   "price_5d_pct": -2.7,
+   "trust_streak": -1,
+   "foreign_streak": -1,
+   "after_call_days": 0,
+   "after_call_inst": 0,
+   "price_since_call_pct": 0
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [
+    {
+     "date": "2026-10-29",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SOFpkM0JDR2ViOS1nUWlxYmZ0TXY4TmpiT045NW5jaG5vcGhaUVpuOWVFUHJ2ZXZ4bUhlR19kMGhwWlotLUNOTldUMUNXdHNSOUF4VmsteUN5RmF5TGIzM2tqdmI?oc=5",
+     "title": "鉅亨速報 - Factset 最新調查：致茂(2360-TW)EPS預估上修至48.3元，預估目標價為2800元",
+     "broker": "FactSet 共識",
+     "source": "TradingView",
+     "target": 2800,
+     "direction": "flat"
+    }
+   ],
+   "trend": "flat",
+   "consensus": {
+    "date": "2026-10-29",
+    "target": 2800,
+    "direction": "flat",
+    "change_pct": null
+   },
+   "upside_pct": 44
+  },
+  "retail": {
+   "ok": true,
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "titles": [],
+   "posts_7d": 0,
+   "posts_30d": 1,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "ok": true,
+   "count": 1,
+   "titles": [
+    {
+     "date": "10-29",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45Wm9CRmF4VEp2YU55RTRibGc3THJlU2dQNnlPdVNFeGFrcnZQb0xLNVhXV0VSaTVnM0l1aV8zeDZLV3dwbm5iQ1AyVDZRcnVyX1lKbkdUUjJmZw?oc=5",
+     "title": "台郡驚爆3308萬違約交割！ 今年上市公司第14起"
+    }
+   ],
+   "in_title": 0
+  },
+  "base_date": "2026-10-29",
+  "price_at_report": 1945,
+  "ret_5d": -31.36,
+  "mkt_ret_5d": -10.34,
+  "ret_20d": -43.7,
+  "mkt_ret_20d": -15.56,
+  "inst_20d": 949,
+  "analyzed_at": "2026-11-19 21:05"
  },
  {
   "call_key": "2383_238320261028M001.pdf",
@@ -6455,102 +6551,6 @@
   "mkt_ret_20d": -15.56,
   "inst_20d": -6418,
   "analyzed_at": "2026-11-19 21:09"
- },
- {
-  "call_key": "2360_236020261029M001.pdf",
-  "stock_id": "2360",
-  "name": "致茂",
-  "call_date": "2026-10-29",
-  "signal": "🟡 訊號不明顯",
-  "level": 0,
-  "market": "上市",
-  "tone": "中性",
-  "tone_score": 0,
-  "news_sentiment": 1,
-  "one_line": "致茂電子2026年第3季財報表現亮眼，淨營業收入及母公司營收皆大幅成長，但威光自動化事業部表現較弱。",
-  "guidance": [
-   "第三季淨營業收入較上季成長33%，年增180%。",
-   "量測儀器事業部營收季增34%，年增123%；威光自動化事業部則分別為-28%及37%。",
-   "母公司營收年增116%，第三季較上季成長29%。"
-  ],
-  "risks": [
-   "未提風險或逆風因素"
-  ],
-  "notes": [
-   "融資 5 日增 13 張、法人賣超，籌碼由法人流向散戶"
-  ],
-  "news_reason": "多篇報導聚焦致茂在CPO測試業務上的成長與獲利，股價正面消息居多。",
-  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/236020261029M001.pdf",
-  "chips": {
-   "close": 1945,
-   "inst_5d": -715,
-   "trust_5d": 419,
-   "data_date": "2026-10-29",
-   "dealer_5d": 81,
-   "margin_5d": 13,
-   "volume_5d": 15755,
-   "foreign_5d": -1134,
-   "inst_5d_pct": -4.5,
-   "price_5d_pct": -2.7,
-   "trust_streak": -1,
-   "foreign_streak": -1,
-   "after_call_days": 0,
-   "after_call_inst": 0,
-   "price_since_call_pct": 0
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [
-    {
-     "date": "2026-10-29",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SOFpkM0JDR2ViOS1nUWlxYmZ0TXY4TmpiT045NW5jaG5vcGhaUVpuOWVFUHJ2ZXZ4bUhlR19kMGhwWlotLUNOTldUMUNXdHNSOUF4VmsteUN5RmF5TGIzM2tqdmI?oc=5",
-     "title": "鉅亨速報 - Factset 最新調查：致茂(2360-TW)EPS預估上修至48.3元，預估目標價為2800元",
-     "broker": "FactSet 共識",
-     "source": "TradingView",
-     "target": 2800,
-     "direction": "flat"
-    }
-   ],
-   "trend": "flat",
-   "consensus": {
-    "date": "2026-10-29",
-    "target": 2800,
-    "direction": "flat",
-    "change_pct": null
-   },
-   "upside_pct": 44
-  },
-  "retail": {
-   "ok": true,
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "titles": [],
-   "posts_7d": 0,
-   "posts_30d": 1,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "ok": true,
-   "count": 1,
-   "titles": [
-    {
-     "date": "10-29",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45Wm9CRmF4VEp2YU55RTRibGc3THJlU2dQNnlPdVNFeGFrcnZQb0xLNVhXV0VSaTVnM0l1aV8zeDZLV3dwbm5iQ1AyVDZRcnVyX1lKbkdUUjJmZw?oc=5",
-     "title": "台郡驚爆3308萬違約交割！ 今年上市公司第14起"
-    }
-   ],
-   "in_title": 0
-  },
-  "base_date": "2026-10-29",
-  "price_at_report": 1945,
-  "ret_5d": -31.36,
-  "mkt_ret_5d": -10.34,
-  "ret_20d": -43.7,
-  "mkt_ret_20d": -15.56,
-  "inst_20d": 949,
-  "analyzed_at": "2026-11-19 21:05"
  },
  {
   "call_key": "6510_651020261027M001.pdf",
@@ -7027,116 +7027,6 @@
   "analyzed_at": "2026-11-19 20:48"
  },
  {
-  "call_key": "6239_623920261106M001.pdf",
-  "stock_id": "6239",
-  "name": "力成",
-  "call_date": "2026-10-27",
-  "signal": "🟡 訊號不明顯",
-  "level": 0,
-  "market": "上市",
-  "tone": "樂觀",
-  "tone_score": 1,
-  "news_sentiment": 2,
-  "one_line": "力成法說會指出第四季半導體產業樂觀，AI應用將是主要成長動力。",
-  "guidance": [
-   "第四季半導體產業展望維持樂觀，AI相關應用將持續扮演主要成長引擎。",
-   "DRAM及NAND Flash需求仍大於供給，產品價格趨勢有利於記憶體產業營收成長。",
-   "訂單能見度高，推升營收表現穩定增長。"
-  ],
-  "risks": [
-   "車用部分屬於高規格需求, 目前訂單能見度處於穩定狀態。"
-  ],
-  "notes": [
-   "公司展望樂觀，但券商近 30 天以調降目標價為主"
-  ],
-  "news_reason": "多篇新聞提到力成的EPS創新高及未來成長動能，股價情緒正面",
-  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/623920261106M001.pdf",
-  "chips": {
-   "close": 254.5,
-   "inst_5d": -1233,
-   "trust_5d": -1217,
-   "data_date": "2026-10-27",
-   "dealer_5d": 970,
-   "margin_5d": -887,
-   "volume_5d": 61038,
-   "foreign_5d": -16,
-   "inst_5d_pct": -2,
-   "price_5d_pct": -7.1,
-   "trust_streak": -2,
-   "foreign_streak": 1,
-   "after_call_days": 0,
-   "after_call_inst": 0,
-   "price_since_call_pct": 0
-  },
-  "brokers": {
-   "ups": 0,
-   "downs": 0,
-   "items": [
-    {
-     "date": "2026-10-27",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4dTJ3NngyeElNd3JSelYtb1ZoYk1yT2ZzRFRjT2hkYnE5U3RFQWlLbmJDZktCNjh3cW5PVFl0WVpKV3NCOGRkVDdaX0NCMjJUYzFxMzhxUFVETnlOZFJJdlpTX3RqSTIzLXBPSEFDZ0RpV3NubkE?oc=5",
-     "title": "Factset 最新調查：力成(6239-TW)目標價調降至340元，幅度約6.85%｜新聞快訊｜豐雲學堂",
-     "broker": "FactSet 共識",
-     "source": "永豐金證券",
-     "target": 340,
-     "direction": "down"
-    },
-    {
-     "date": "2026-10-19",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jOWNIZlQtRHk2b3hENG1BZkdLUUt4ZVlPQmszdHd6X0tvQnN4RmN1MlNiTGtRUzVLZThVODQyekR4X0tpcVpscHZ1UWRjVVFxbWlaUEtlZVlrUmtCUWR1SUVKa1dOdlI4anc?oc=5",
-     "title": "記憶體股1表評》狗都嫌？南亞科、華邦電、群聯、旺宏、力成、十銓、威剛...法人「13選2」：目標價也說了- 上市櫃",
-     "broker": "法人",
-     "source": "旺得富理財網",
-     "target": null,
-     "direction": "flat"
-    }
-   ],
-   "trend": "down",
-   "consensus": {
-    "date": "2026-10-27",
-    "target": 340,
-    "direction": "down",
-    "change_pct": -6.85
-   },
-   "upside_pct": 33.6
-  },
-  "retail": {
-   "ok": true,
-   "hot": false,
-   "bear": 0,
-   "bull": 0,
-   "titles": [],
-   "posts_7d": 0,
-   "posts_30d": 0,
-   "heat_ratio": 0
-  },
-  "ebc": {
-   "ok": true,
-   "count": 2,
-   "titles": [
-    {
-     "date": "10-27",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fcXI4dElUeVNPZm5EdEM5MFhodWs3b1BWd3JxYi1yRXpCRlcxODJyclJSNHFVWFlLWEdRZTl2MTZUaE95eTJRRS1nQ3RCbjd2cW5ycVg5eVpKQQ?oc=5",
-     "title": "創新高！力成Q3 EPS 3.55元 蔡篤恭：第4季樂觀看待"
-    },
-    {
-     "date": "10-27",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSWDVET3h2UndZcmlyZDUwOVB6bVd6S1JDLXVlTHJHSHFoVnNWaGowR2QtYTVHTW0xYlhIUHdqY1NwcW10N24wR055NEJrZ3VYSjJ0WXZ3?oc=5",
-     "title": "台股急殺失守46K！ 記憶體力挺撐盤 南亞科一度飆8%"
-    }
-   ],
-   "in_title": 1
-  },
-  "base_date": "2026-10-27",
-  "price_at_report": 254.5,
-  "ret_5d": -5.89,
-  "mkt_ret_5d": -6.05,
-  "ret_20d": -17.49,
-  "mkt_ret_20d": -12.96,
-  "inst_20d": 5204,
-  "analyzed_at": "2026-11-19 20:40"
- },
- {
   "call_key": "1303_130320261027M001.pdf",
   "stock_id": "1303",
   "name": "南亞",
@@ -7390,6 +7280,116 @@
   "mkt_ret_20d": -12.96,
   "inst_20d": 748,
   "analyzed_at": "2026-11-19 20:43"
+ },
+ {
+  "call_key": "6239_623920261106M001.pdf",
+  "stock_id": "6239",
+  "name": "力成",
+  "call_date": "2026-10-27",
+  "signal": "🟡 訊號不明顯",
+  "level": 0,
+  "market": "上市",
+  "tone": "樂觀",
+  "tone_score": 1,
+  "news_sentiment": 2,
+  "one_line": "力成法說會指出第四季半導體產業樂觀，AI應用將是主要成長動力。",
+  "guidance": [
+   "第四季半導體產業展望維持樂觀，AI相關應用將持續扮演主要成長引擎。",
+   "DRAM及NAND Flash需求仍大於供給，產品價格趨勢有利於記憶體產業營收成長。",
+   "訂單能見度高，推升營收表現穩定增長。"
+  ],
+  "risks": [
+   "車用部分屬於高規格需求, 目前訂單能見度處於穩定狀態。"
+  ],
+  "notes": [
+   "公司展望樂觀，但券商近 30 天以調降目標價為主"
+  ],
+  "news_reason": "多篇新聞提到力成的EPS創新高及未來成長動能，股價情緒正面",
+  "pdf_url": "https://mopsov.twse.com.tw/nas/STR/623920261106M001.pdf",
+  "chips": {
+   "close": 254.5,
+   "inst_5d": -1233,
+   "trust_5d": -1217,
+   "data_date": "2026-10-27",
+   "dealer_5d": 970,
+   "margin_5d": -887,
+   "volume_5d": 61038,
+   "foreign_5d": -16,
+   "inst_5d_pct": -2,
+   "price_5d_pct": -7.1,
+   "trust_streak": -2,
+   "foreign_streak": 1,
+   "after_call_days": 0,
+   "after_call_inst": 0,
+   "price_since_call_pct": 0
+  },
+  "brokers": {
+   "ups": 0,
+   "downs": 0,
+   "items": [
+    {
+     "date": "2026-10-27",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4dTJ3NngyeElNd3JSelYtb1ZoYk1yT2ZzRFRjT2hkYnE5U3RFQWlLbmJDZktCNjh3cW5PVFl0WVpKV3NCOGRkVDdaX0NCMjJUYzFxMzhxUFVETnlOZFJJdlpTX3RqSTIzLXBPSEFDZ0RpV3NubkE?oc=5",
+     "title": "Factset 最新調查：力成(6239-TW)目標價調降至340元，幅度約6.85%｜新聞快訊｜豐雲學堂",
+     "broker": "FactSet 共識",
+     "source": "永豐金證券",
+     "target": 340,
+     "direction": "down"
+    },
+    {
+     "date": "2026-10-19",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jOWNIZlQtRHk2b3hENG1BZkdLUUt4ZVlPQmszdHd6X0tvQnN4RmN1MlNiTGtRUzVLZThVODQyekR4X0tpcVpscHZ1UWRjVVFxbWlaUEtlZVlrUmtCUWR1SUVKa1dOdlI4anc?oc=5",
+     "title": "記憶體股1表評》狗都嫌？南亞科、華邦電、群聯、旺宏、力成、十銓、威剛...法人「13選2」：目標價也說了- 上市櫃",
+     "broker": "法人",
+     "source": "旺得富理財網",
+     "target": null,
+     "direction": "flat"
+    }
+   ],
+   "trend": "down",
+   "consensus": {
+    "date": "2026-10-27",
+    "target": 340,
+    "direction": "down",
+    "change_pct": -6.85
+   },
+   "upside_pct": 33.6
+  },
+  "retail": {
+   "ok": true,
+   "hot": false,
+   "bear": 0,
+   "bull": 0,
+   "titles": [],
+   "posts_7d": 0,
+   "posts_30d": 0,
+   "heat_ratio": 0
+  },
+  "ebc": {
+   "ok": true,
+   "count": 2,
+   "titles": [
+    {
+     "date": "10-27",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fcXI4dElUeVNPZm5EdEM5MFhodWs3b1BWd3JxYi1yRXpCRlcxODJyclJSNHFVWFlLWEdRZTl2MTZUaE95eTJRRS1nQ3RCbjd2cW5ycVg5eVpKQQ?oc=5",
+     "title": "創新高！力成Q3 EPS 3.55元 蔡篤恭：第4季樂觀看待"
+    },
+    {
+     "date": "10-27",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSWDVET3h2UndZcmlyZDUwOVB6bVd6S1JDLXVlTHJHSHFoVnNWaGowR2QtYTVHTW0xYlhIUHdqY1NwcW10N24wR055NEJrZ3VYSjJ0WXZ3?oc=5",
+     "title": "台股急殺失守46K！ 記憶體力挺撐盤 南亞科一度飆8%"
+    }
+   ],
+   "in_title": 1
+  },
+  "base_date": "2026-10-27",
+  "price_at_report": 254.5,
+  "ret_5d": -5.89,
+  "mkt_ret_5d": -6.05,
+  "ret_20d": -17.49,
+  "mkt_ret_20d": -12.96,
+  "inst_20d": 5204,
+  "analyzed_at": "2026-11-19 20:40"
  },
  {
   "call_key": "3035_303520261027M001.pdf",
