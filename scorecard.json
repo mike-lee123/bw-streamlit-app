@@ -20,7 +20,7 @@
    "n_20d": 3,
    "avg_excess_20d": 12.73,
    "hit_rate_20d": 67,
-   "n_total": 7
+   "n_total": 9
   },
   {
    "signal_type": "🟠 黑馬但法人倒貨",
@@ -31,7 +31,7 @@
    "n_20d": 3,
    "avg_excess_20d": 2.97,
    "hit_rate_20d": 33,
-   "n_total": 25
+   "n_total": 26
   },
   {
    "signal_type": "🔵 三方共振",
