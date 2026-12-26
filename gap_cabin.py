@@ -12,6 +12,7 @@
 """
 from __future__ import annotations
 
+import re
 import tempfile
 from datetime import date, datetime, time, timedelta
 from pathlib import Path
@@ -56,14 +57,29 @@ def _check_size(data: bytes, name: str) -> None:
         raise conv.ConvertError(f"{name} 超過 {MAX_UPLOAD_MB} MB")
 
 
-def _check_text_shape(data: bytes, name: str, max_rows: int) -> None:
-    """CSV／TXT：依解析器的換行規則（\\n、\\r、\\r\\n）數列數，並檢查每列的分隔符號數。"""
-    lines = data.splitlines()
-    if len(lines) > max_rows:
+# str.splitlines() 認得的所有換行字元；讀檔程式（read_any）解碼後就是用它切行
+_LINE_BREAKS = re.compile("\r\n|[\r\x0b\x0c\x1c\x1d\x1e\x85\u2028\u2029]")
+
+
+def _normalize_text(data: bytes, name: str, max_rows: int) -> bytes:
+    """CSV／TXT：用和讀檔程式相同的編碼順序解碼，所有換行統一成 \\n，
+    不建清單地數列數、逐列查欄數，回傳整理後的 UTF-8；之後只把這份交給轉檔程式。"""
+    import io
+    for enc in ("utf-8-sig", "cp950", "big5hkscs"):
+        try:
+            text = data.decode(enc)
+            break
+        except UnicodeDecodeError:
+            continue
+    else:
+        raise conv.ConvertError(f"讀不懂 {name} 的編碼")
+    text = _LINE_BREAKS.sub("\n", text)
+    if text.count("\n") > max_rows:
         raise conv.ConvertError(f"{name} 超過 {max_rows:,} 列，請分段上傳")
-    for line in lines:
-        if max(line.count(b","), line.count(b"\t")) >= MAX_SHEET_COLS:
+    for line in io.StringIO(text, newline="\n"):          # 逐列讀，只以 \\n 分列
+        if max(line.count(","), line.count("\t")) >= MAX_SHEET_COLS:
             raise conv.ConvertError(f"{name} 有一列超過 {MAX_SHEET_COLS} 欄，請只保留日期與開高低收欄位")
+    return text.encode("utf-8")
 
 
 def _excel_to_csv(data: bytes, name: str) -> bytes:
@@ -91,7 +107,7 @@ def _excel_to_csv(data: bytes, name: str) -> bytes:
                 raise conv.ConvertError(f"{name} 超過 {MAX_SHEET_ROWS:,} 列，請分段上傳")
             if len(row) > MAX_SHEET_COLS:
                 raise conv.ConvertError(f"{name} 超過 {MAX_SHEET_COLS} 欄，請只保留日期與開高低收欄位")
-            cells = ["" if v is None else str(v) for v in row]
+            cells = ["" if v is None else _LINE_BREAKS.sub(" ", str(v)).replace("\n", " ") for v in row]
             if any(len(c) > MAX_CELL_CHARS for c in cells):
                 raise conv.ConvertError(f"{name} 第 {n} 列有超過 {MAX_CELL_CHARS} 字的儲存格，請確認是行情檔")
             chars += sum(map(len, cells)) + len(cells)
@@ -109,11 +125,10 @@ def _safe_bytes(data: bytes, name: str) -> tuple:
     import zipfile
     _check_size(data, name)
     if zipfile.is_zipfile(io.BytesIO(data)):              # xlsx／xlsm，不論副檔名
-        return _excel_to_csv(data, name), Path(name).stem + ".csv"
+        return _normalize_text(_excel_to_csv(data, name), name, MAX_SHEET_ROWS), Path(name).stem + ".csv"
     if Path(name).suffix.lower() in EXCEL_SUFFIXES:
         raise conv.ConvertError(f"{name} 不是 .xlsx 格式（舊版 .xls 請在 Excel 另存成 .xlsx 或 CSV）")
-    _check_text_shape(data, name, MAX_SHEET_ROWS)
-    return data, Path(name).stem + ".csv"
+    return _normalize_text(data, name, MAX_SHEET_ROWS), Path(name).stem + ".csv"
 
 
 _raw_to_five = conv.to_five_minutes
@@ -158,7 +173,7 @@ def bars_to_frame(bars: list, *, daily: bool) -> pd.DataFrame:
 def load_context_upload(upload) -> list:
     data = upload.getvalue()
     _check_size(data, upload.name)
-    _check_text_shape(data, upload.name, MAX_CONTEXT_ROWS)
+    data = _normalize_text(data, upload.name, MAX_CONTEXT_ROWS)
     with tempfile.NamedTemporaryFile("wb", suffix=".csv", delete=False) as handle:
         handle.write(data)
         path = Path(handle.name)
