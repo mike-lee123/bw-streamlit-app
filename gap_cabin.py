@@ -73,7 +73,7 @@ def _normalize_text(data: bytes, name: str, max_rows: int) -> bytes:
             continue
     else:
         raise conv.ConvertError(f"讀不懂 {name} 的編碼")
-    text = _LINE_BREAKS.sub("\n", text.lstrip("\ufeff"))   # 去掉開頭所有 BOM，檢查與讀檔看到同一份文字
+    text = _LINE_BREAKS.sub("\n", text.replace("\ufeff", ""))   # 刪掉所有 BOM，檢查與讀檔看到同一份文字
     if text.count("\n") > max_rows:
         raise conv.ConvertError(f"{name} 超過 {max_rows:,} 列，請分段上傳")
     # 用真正的 CSV 解析器逐筆檢查（不靠引號個數推斷）。分隔符號照讀檔程式 read_any 的選法：
@@ -525,6 +525,43 @@ def _page_single():
 
 # ---------------------------------------------------------------- 全市場掃描
 
+LIGHTS = ["🟢 訊號成立", "🟡 盯盤中", "⚪ 未回檔", "🔴 失效"]
+FAILED_STATES = {"盤中已回補", "此前已回補", "整理", "偏空", "日線暖機資料不足"}
+
+
+def _light(row, latest_day) -> str:
+    """狀態燈號：只描述這檔現在在型態的哪一步，不預測漲跌（參數比較中找不到穩定的預測因子）。"""
+    status = row["今日狀態"]
+    if status in FAILED_STATES or (status == "回檔轉強" and row["訊號後當日缺口回補"] == "是"):
+        return LIGHTS[3]
+    if row["最新交易日"] != latest_day:
+        return LIGHTS[2]                     # 資料停在較早的交易日（多半當天沒成交或缺資料）
+    if status == "回檔轉強":
+        return LIGHTS[0]
+    if status == "回檔待確認":
+        return LIGHTS[1]
+    return LIGHTS[2]
+
+
+def _stop_pct(price, edge):
+    """停損距離%：從現價跌到首缺口下緣（型態失效點）的幅度，也就是缺口失守時大約的虧損。"""
+    if edge is None or price is None or pd.isna(edge) or pd.isna(price) or not price:
+        return None
+    return round((price - edge) / price * 100, 2)
+
+
+def _with_lights(result: pd.DataFrame) -> pd.DataFrame:
+    if result.empty:
+        return result
+    out = result.copy()
+    latest_day = out["最新交易日"].max()
+    out.insert(0, "燈號", [_light(r, latest_day) for _, r in out.iterrows()])
+    out.insert(3, "停損距離%", [_stop_pct(p, e) for p, e in zip(out["最新價"], out["首缺口下緣"])])
+    out["_l"] = out["燈號"].map({k: i for i, k in enumerate(LIGHTS)})
+    out = out.sort_values(["_l", "停損距離%"], na_position="last").drop(columns="_l")
+    return out.reset_index(drop=True)
+
+
 def _open_in_single(code: str) -> None:
     SS["gap_jump"] = code
     st.rerun()
@@ -568,7 +605,7 @@ def _page_scan():
             return
         bar.empty()
         SS["gap_scan"] = dict(watch=watch, result=result, notes=notes, recent=int(recent), confirm=int(confirm),
-                              at=datetime.now().strftime("%Y-%m-%d %H:%M"))
+                              at=pd.Timestamp.now(tz=conv.TZ).strftime("%Y-%m-%d %H:%M"))   # 雲端主機是 UTC，固定用台北時間
 
     scan = SS.get("gap_scan")
     if scan is None:
@@ -576,7 +613,7 @@ def _page_scan():
         return
 
     watch: pd.DataFrame = scan["watch"]
-    result: pd.DataFrame = scan["result"]
+    result: pd.DataFrame = _with_lights(scan["result"])
     sig_col = f"近{scan['recent']}日訊號數"
     st.caption(f"掃描時間 {scan['at']}　·　" + "　·　".join(scan["notes"]))
 
@@ -594,22 +631,21 @@ def _page_scan():
             m[1].metric(f"{latest_day} 回檔轉強", len(today_hit))
             m[2].metric(f"{latest_day} 回檔待確認", len(waiting))
             m[3].metric(f"近 {scan['recent']} 日出現過訊號", int((result[sig_col] > 0).sum()))
+            counts = result["燈號"].value_counts()
+            st.markdown("　".join(f"**{k}** {int(counts.get(k, 0))} 檔" for k in LIGHTS)
+                        + "　（燈號只看型態走到哪一步，不是勝率預測；說明見「怎麼看」）")
 
-            f = st.columns([3, 2, 2])
-            states = [s for s in sc.STATUS_ORDER + sorted(set(result["今日狀態"]) - set(sc.STATUS_ORDER))
-                      if s in set(result["今日狀態"])]
-            chosen = f[0].multiselect("今日狀態", states, key="gap_scan_states",
-                                      default=[s for s in ("回檔轉強", "回檔待確認") if s in states])
-            max_dist = f[1].slider("距缺口緣最多 %", 0.0, 100.0, 100.0, step=1.0, key="gap_scan_dist",
-                                   help="越小代表價格離缺口支撐越近，跌回缺口的空間越小")
-            no_fill = f[2].checkbox("排除訊號後當日已回補缺口", True, key="gap_scan_nofill")
+            f = st.columns([3, 2])
+            lights = [k for k in LIGHTS if k in set(result["燈號"])]
+            chosen = f[0].multiselect("燈號", lights, key="gap_scan_lights",
+                                      default=[k for k in LIGHTS[:2] if k in lights])
+            max_stop = f[1].slider("停損距離最多 %", 0.0, 100.0, 100.0, step=0.5, key="gap_scan_stop",
+                                   help="現價跌到首缺口下緣的幅度。越小代表型態失效時虧損越少")
 
             view = result.copy()
             if chosen:
-                view = view[view["今日狀態"].isin(chosen)]
-            view = view[view["距缺口緣%"].isna() | (view["距缺口緣%"] <= max_dist)]
-            if no_fill:
-                view = view[view["訊號後當日缺口回補"] != "是"]
+                view = view[view["燈號"].isin(chosen)]
+            view = view[view["停損距離%"].isna() | (view["停損距離%"] <= max_stop)]
             shown = view.drop(columns=["yahoo"])
             st.caption(f"顯示 {len(shown)} 檔。點選一列可以在「單檔研究」打開這檔股票。")
             event = st.dataframe(shown, hide_index=True, width="stretch", height=520,
@@ -617,6 +653,8 @@ def _page_scan():
                                  column_config={
                                      "最新價": st.column_config.NumberColumn(format="%.2f"),
                                      "距缺口緣%": st.column_config.NumberColumn(format="%.2f%%"),
+                                     "停損距離%": st.column_config.NumberColumn(
+                                         format="%.2f%%", help="現價跌到首缺口下緣的幅度（型態失效點）"),
                                      "訊號後60分報酬%": st.column_config.NumberColumn(format="%.2f%%"),
                                      "成交值億": st.column_config.NumberColumn("成交值(億)", format="%.2f"),
                                  })
@@ -634,8 +672,11 @@ def _page_scan():
         else:
             only_next = st.checkbox("只看下一交易日仍適用的", True, key="gap_only_next")
             wv = watch[watch["下一交易日適用"] == "是"] if only_next else watch
+            wv = wv.copy()
+            wv.insert(3, "停損距離%", [_stop_pct(p, e) for p, e in zip(wv["收盤"], wv["首缺口下緣"])])
             st.caption(f"{len(wv)} 檔。依「距缺口緣%」由近到遠排序。這份清單只用日 K，盤前就能看。")
             event2 = st.dataframe(wv.drop(columns=["yahoo"]), hide_index=True, width="stretch",
+                                  column_config={"停損距離%": st.column_config.NumberColumn(format="%.2f%%")},
                                   height=520, on_select="rerun", selection_mode="single-row", key="gap_watch_table")
             picked2 = event2.selection.rows if event2 is not None else []
             if picked2 and picked2[0] < len(wv):
@@ -652,6 +693,21 @@ def _page_scan():
 - **日線候選**：只看日 K。條件是前一交易日日線偏多，而且這段波段的首個向上缺口還沒回補。
   「下一交易日適用 = 是」的股票，就是下個交易日要盯盤的清單，盤前就能先看。
 - **盤中訊號**：對日線候選抓 5 分 K，跑和單檔研究完全相同的判斷，列出每檔最新一天的狀態。
+
+**燈號**（只描述型態走到哪一步，不預測漲跌）
+
+| 燈號 | 意思 |
+|---|---|
+| 🟢 訊號成立 | 最新交易日「回檔轉強」：缺口守住、訊號後當日沒有回補 |
+| 🟡 盯盤中 | 最新交易日「回檔待確認」：已跌破 09:30 基準，還沒連續站回 |
+| ⚪ 未回檔 | 一直在基準上方、資料不足，或資料停在較早的交易日 |
+| 🔴 失效 | 缺口已回補、訊號後當日回補，或日線已不是偏多 |
+
+同一燈號內依 **停損距離%** 由近到遠排序：現價跌到首缺口下緣（型態失效點）的幅度，也就是缺口失守時大約的虧損。
+
+為什麼不做「評分」：用 2026-10-01～12-24 共 59 個交易日、601 筆訊號驗算，成交值、距前波低點 ATR 倍數、
+訊號時間、距缺口緣這幾個因子合成的分數，和隔日報酬沒有一致的高低關係（70 分反而最差），前後兩段也常相反，
+所以不把分數當預測。
 
 **今日狀態**
 
