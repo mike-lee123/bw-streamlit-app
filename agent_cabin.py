@@ -86,7 +86,7 @@ TOOLS = [
   _tool("my_holdings", "檢查使用者自己的持股：每檔目前是續抱、賣一半或賣出，以及出場線。使用者沒打開開關時會失敗。", {}),
   _tool("signal_track_record", "儀表板過去發出的買賣訊號，1／5／20 個交易日後的勝率。使用者沒打開開關時會失敗。", {}),
 ]
-LABELS = {"find_stock": "查代號", "market_status": "看大盤燈號", "panic_status": "量恐慌溫度", "stock_checkup": "21 艙會診",
+LABELS = {"find_stock": "查代號", "market_status": "看大盤燈號", "panic_status": "量恐慌溫度", "stock_checkup": "22 艙會診",
           "compare_stocks": "比較股票", "entry_check": "檢查進場條件", "exit_check": "檢查出場規則", "backtest": "回測",
           "scan_group": "掃描族群", "cabin_rules": "查各艙規則", "my_holdings": "檢查我的持股", "signal_track_record": "查訊號戰績"}
 

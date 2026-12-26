@@ -1,11 +1,11 @@
 """每日綜合戰情總結艙的「各艙訊號矩陣」與圖表式報告。
 
 把各艙的核心判斷改寫成逐檔的多／空／中性訊號（+1／−1／0），讓總結艙一次看到：
-  - 每檔股票在 21 個艙位規則下的訊號（熱力圖）
+  - 每檔股票在 22 個艙位規則下的訊號（熱力圖）
   - 每個艙位在族群裡偏多／偏空的比例（廣度圖）
   - 大盤 8 票、風控資金配置、加權指數支撐壓力（圖表）
 全部是固定規則，每一格都能追回是哪一艙、哪條規則。app.py 的策略函式由 deps["bw"] 傳入。
-33 個艙位在報告裡的角色見 COVERAGE（大盤層級的第 32 艙恐慌監測見 panic_status，不進個股矩陣）。
+35 個艙位在報告裡的角色見 COVERAGE（大盤層級的第 32 艙恐慌監測見 panic_status，不進個股矩陣）。
 """
 
 from __future__ import annotations
@@ -45,6 +45,8 @@ CABINS = [
   ("wealth", "🌱 三條財富・週月線", "週線向上（收 > 10 週線且上彎、10 週 > 30 週）且月線向上（收 > 6 月線且上彎）→ 多；"
    "週線、月線都不是向上 → 空"),
   ("after", "🕑 盤後定價", "最新一天盤後定價：收盤價買不到（未成交買量 > 賣量）→ 多；收盤價賣不掉 → 空（14:30 前用前一交易日）"),
+  ("gapre", "🕳️ 首缺口・日線", "日線偏多（收盤 > 上彎 20MA）且這段波段的首個向上缺口尚未回補 → 多；日線偏空 → 空"
+   "（盤中 09:30 回檔轉強要 5 分 K，請在原艙看）"),
   ("s0930", "🌅 0930強勢股", "列入 0930 艙盤前候選名單 → 多；不出空方（需先在 0930 艙按「產生盤前候選名單」，否則整欄中性）"),
 ]
 CABIN_KEYS = [k for k, _, _ in CABINS]
@@ -85,6 +87,8 @@ COVERAGE = [
   ("🧭 MACD×KD×RSI 三關過濾艙", "個股矩陣", "三關全過 → 多；頂部三到位或 MACD 零軸下方綠柱 → 空（不看第 ④ 關拉回量縮）"),
   ("😱 恐慌監測艙", "大盤環境（參考，不計票）", "第一段附恐慌溫度：台指 VIX、PCR、融資維持率、跌停家數、外資台指期淨空單的恐慌升溫／見底訊號；不改變 8 票燈號（PCR 已在投票內）"),
   ("🌱 三條財富長期趨勢艙", "個股矩陣＋長期趨勢標籤", "週月線同時向上 → 多；選股名單標出屬於稀缺資產、AI 修路、AI 應用或非三大趨勢。基本面全市場篩選（營收、毛利、ROE、法人、大戶）請在原艙"),
+  ("🤖 多艙會診 Agent艙", "AI 會診（不計票）", "由 Claude 呼叫各艙函式交叉比對；不進收盤報告的規則計分"),
+  ("🕳️ 首缺口回檔轉強艙", "個股矩陣", "日線首缺口守住 → 多、日線偏空 → 空；09:30 回檔轉強的盤中確認與全市場掃描請在原艙"),
 ]
 
 
@@ -166,6 +170,18 @@ def _wealth_signal(df: pd.DataFrame) -> int:
   if w is True and m is True:
     return 1
   return -1 if w is False and m is False else 0
+
+
+def _gap_reclaim_signal(df: pd.DataFrame) -> int:
+  from tw_gap import tw_gap_reclaim_v2 as g
+  from datetime import datetime as _dt
+  bars = [g.Bar(_dt.combine(pd.Timestamp(i).date(), g.SESSION_CLOSE), float(r.Open), float(r.High),
+                float(r.Low), float(r.Close)) for i, r in zip(df.index, df.itertuples())]
+  st_ = g.build_daily_states(bars, 20)[-1]          # 下一交易日的盤前狀態
+  if st_.trend == g.UP and st_.first_gap is not None and st_.first_gap.direction == g.UP \
+          and st_.first_gap.filled_on is None:
+    return 1
+  return -1 if st_.trend == g.DOWN else 0
 
 
 def apply_external(scan: pd.DataFrame, key: str, signals: dict) -> pd.DataFrame:
@@ -352,6 +368,7 @@ def stock_signals(df: pd.DataFrame, bw: dict, conf: dict, az=None) -> dict[str, 
   sig["triple"] = _safe(_triple_signal, df)
   sig["three"] = _safe(_three_signal, df)
   sig["wealth"] = _safe(_wealth_signal, df)
+  sig["gapre"] = _safe(_gap_reclaim_signal, df)
   sig["radar"] = sig["after"] = sig["s0930"] = 0     # 由 apply_radar／apply_external 補
   return sig
 
