@@ -77,6 +77,8 @@ def _normalize_text(data: bytes, name: str, max_rows: int) -> bytes:
     if text.count("\n") > max_rows:
         raise conv.ConvertError(f"{name} 超過 {max_rows:,} 列，請分段上傳")
     for line in io.StringIO(text, newline="\n"):          # 逐列讀，只以 \\n 分列
+        if line.count('"') % 2:                              # 跨行的引號欄位：行情檔用不到，一律拒絕
+            raise conv.ConvertError(f"{name} 有跨行的引號欄位，請確認是行情檔")
         if max(line.count(","), line.count("\t")) >= MAX_SHEET_COLS:
             raise conv.ConvertError(f"{name} 有一列超過 {MAX_SHEET_COLS} 欄，請只保留日期與開高低收欄位")
     return text.encode("utf-8")
@@ -107,9 +109,10 @@ def _excel_to_csv(data: bytes, name: str) -> bytes:
                 raise conv.ConvertError(f"{name} 超過 {MAX_SHEET_ROWS:,} 列，請分段上傳")
             if len(row) > MAX_SHEET_COLS:
                 raise conv.ConvertError(f"{name} 超過 {MAX_SHEET_COLS} 欄，請只保留日期與開高低收欄位")
-            cells = ["" if v is None else _LINE_BREAKS.sub(" ", str(v)).replace("\n", " ") for v in row]
-            if any(len(c) > MAX_CELL_CHARS for c in cells):
+            raw = ["" if v is None else str(v) for v in row]
+            if any(len(c) > MAX_CELL_CHARS for c in raw):
                 raise conv.ConvertError(f"{name} 第 {n} 列有超過 {MAX_CELL_CHARS} 字的儲存格，請確認是行情檔")
+            cells = [_LINE_BREAKS.sub(" ", c).replace("\n", " ") for c in raw]     # 先查長度才處理
             chars += sum(map(len, cells)) + len(cells)
             if chars > MAX_TEXT_MB * 1024 * 1024:
                 raise conv.ConvertError(f"{name} 內容超過 {MAX_TEXT_MB} MB，請分段上傳")
@@ -515,20 +518,25 @@ def _open_in_single(code: str) -> None:
 def _page_scan():
     st.caption("先用日線從全體上市櫃普通股篩出「日線偏多、首個向上缺口尚未回補」的股票，"
                "再只對這些候選股抓 5 分 K，判斷最近幾天的盤中狀態。全程約 1～3 分鐘。")
+    st.caption("預設值（成交值 ≥ 3 億、連續 4 根站回、補齊無成交 5 分 K）來自 2026-10-01～12-24 共 59 個交易日、"
+               "378 檔的參數比較：訊號價買進抱到隔日收盤平均 +0.25%（原預設 1 億／2 根／不補為 −0.22%）。"
+               "樣本只有約 60 天、統計上還不顯著，只當起點。")
 
     with st.form("gap_scan_form"):
         c = st.columns(4)
-        min_value = c[0].number_input("前一日成交值下限（億元）", 0.0, 100.0, 1.0, step=0.5,
-                                      help="過濾冷門股。設 0 會掃全部，時間會拉長很多")
+        min_value = c[0].number_input("前一日成交值下限（億元）", 0.0, 100.0, 3.0, step=0.5,
+                                      help="過濾冷門股。參數比較中 1～3 億的股票訊號後表現明顯較差；"
+                                           "設 0 會掃全部，時間會拉長很多")
         min_price = c[1].number_input("股價下限（元）", 0.0, 1000.0, 10.0, step=5.0)
         recent = c[2].number_input("看最近幾個交易日", 1, 20, 5, help="盤中確認回看的天數")
         include_otc = c[3].checkbox("包含上櫃", True)
         c = st.columns(4)
         ma_days = c[0].number_input("日線均線期數", 2, 240, 20)
-        confirm = c[1].number_input("站回基準須連續幾根", 1, 12, 2)
+        confirm = c[1].number_input("站回基準須連續幾根", 1, 12, 4,
+                                   help="根數越多訊號越少、但較可靠；想多看一些候選可改 3")
         include_no_gap = c[2].checkbox("日線偏多但尚無首缺口也列入",
                                        help="這些股票要等開盤跳空才可能成立，候選會變多")
-        fill_quiet = c[3].checkbox("補齊無成交的 5 分 K",
+        fill_quiet = c[3].checkbox("補齊無成交的 5 分 K", True,
                                    help="Yahoo 在 5 分鐘內沒有成交就不給那一根，會被判為「盤中分 K 缺棒」。"
                                         "勾選後用前一根收盤價補成平盤 K 棒")
         submitted = st.form_submit_button("開始掃描", type="primary")
@@ -634,7 +642,7 @@ def _page_scan():
 
 | 狀態 | 意思 |
 |---|---|
-| 回檔轉強 | 09:30 後跌破基準，缺口守住，再連續 {scan.get('confirm', 2)} 根收回基準上方。訊號成立 |
+| 回檔轉強 | 09:30 後跌破基準，缺口守住，再連續 {scan.get('confirm', 4)} 根收回基準上方。訊號成立 |
 | 回檔待確認 | 已經跌破基準，還沒連續站回。盤中要繼續看的 |
 | 尚未見回檔 | 一直在基準上方，還沒回檔 |
 | 盤中已回補／此前已回補 | 缺口被吃掉，條件失效 |
