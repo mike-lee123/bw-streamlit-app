@@ -1,0 +1,3 @@
+[server]
+# 整站上傳上限（MB）；第 35 艙另在程式內限制 20 MB
+maxUploadSize = 50

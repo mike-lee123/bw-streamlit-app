@@ -40,24 +40,60 @@ def fetch_yahoo(symbol: str, years: int, days: int, keep_today: bool):
 
 
 # ---- 上傳防護（公開網站）：tw_gap/ 由 sync_gap.py 同步會被覆蓋，所以防護寫在這裡
-MAX_UPLOAD_MB = 20             # 上傳檔大小上限
+MAX_UPLOAD_MB = 20             # 上傳檔大小上限（.streamlit/config.toml 另把整站上限設為 50 MB）
 MAX_XLSX_UNZIPPED_MB = 100     # Excel（zip）解壓後總大小上限，擋壓縮炸彈
+MAX_SHEET_ROWS = 500_000       # Excel 工作表最多列數（實際讀到的列，不信任檔案宣告的範圍）
+MAX_SHEET_COLS = 50            # Excel 工作表最多欄數
+MAX_CONTEXT_ROWS = 200_000     # 市場背景 CSV 最多列數
 MAX_INTRADAY_YEARS = 10        # 分 K 最長跨度：5 分 K 重新取樣是逐格展開，跨度太大會吃光記憶體
+EXCEL_SUFFIXES = (".xlsx", ".xlsm", ".xls")
 
 
-def _check_upload(data: bytes, name: str) -> None:
-    import io
-    import zipfile
+def _check_size(data: bytes, name: str) -> None:
     if len(data) > MAX_UPLOAD_MB * 1024 * 1024:
         raise conv.ConvertError(f"{name} 超過 {MAX_UPLOAD_MB} MB")
-    if Path(name).suffix.lower() in (".xlsx", ".xlsm"):
-        try:
-            with zipfile.ZipFile(io.BytesIO(data)) as z:
-                total = sum(i.file_size for i in z.infolist())
-        except zipfile.BadZipFile as error:
-            raise conv.ConvertError(f"{name} 不是有效的 Excel 檔") from error
-        if total > MAX_XLSX_UNZIPPED_MB * 1024 * 1024:
+
+
+def _excel_to_csv(data: bytes, name: str) -> bytes:
+    """用 openpyxl 唯讀模式逐列讀第一張工作表，超過列數或欄數上限就停；回傳 CSV 位元組。
+    不交給 pd.read_excel：它會照檔案宣告的範圍補空格，小檔案也可能展開成巨量儲存格。"""
+    import csv as _csv
+    import io
+    import zipfile
+    from openpyxl import load_workbook
+    with zipfile.ZipFile(io.BytesIO(data)) as z:
+        if sum(i.file_size for i in z.infolist()) > MAX_XLSX_UNZIPPED_MB * 1024 * 1024:
             raise conv.ConvertError(f"{name} 解壓後超過 {MAX_XLSX_UNZIPPED_MB} MB，請改存成 CSV 或縮小範圍")
+    try:
+        wb = load_workbook(io.BytesIO(data), read_only=True, data_only=True)
+    except Exception as error:  # noqa: BLE001 — 壞檔、非 Excel 的 zip
+        raise conv.ConvertError(f"{name} 不是有效的 Excel 檔") from error
+    try:
+        ws = wb.worksheets[0]
+        ws.reset_dimensions()                 # 不信任檔案宣告的範圍，避免逐列補空格
+        out = io.StringIO()
+        writer = _csv.writer(out)
+        for n, row in enumerate(ws.iter_rows(values_only=True), 1):
+            if n > MAX_SHEET_ROWS:
+                raise conv.ConvertError(f"{name} 超過 {MAX_SHEET_ROWS:,} 列，請分段上傳")
+            if len(row) > MAX_SHEET_COLS:
+                raise conv.ConvertError(f"{name} 超過 {MAX_SHEET_COLS} 欄，請只保留日期與開高低收欄位")
+            writer.writerow(["" if v is None else v for v in row])
+    finally:
+        wb.close()
+    return out.getvalue().encode("utf-8")
+
+
+def _safe_bytes(data: bytes, name: str) -> tuple:
+    """依檔案內容（不是副檔名）決定讀法。回傳 (位元組, 交給 convert_bytes 的檔名)；一律以 CSV 讀。"""
+    import io
+    import zipfile
+    _check_size(data, name)
+    if zipfile.is_zipfile(io.BytesIO(data)):              # xlsx／xlsm，不論副檔名
+        return _excel_to_csv(data, name), Path(name).stem + ".csv"
+    if Path(name).suffix.lower() in EXCEL_SUFFIXES:
+        raise conv.ConvertError(f"{name} 不是 .xlsx 格式（舊版 .xls 請在 Excel 另存成 .xlsx 或 CSV）")
+    return data, Path(name).stem + ".csv"
 
 
 _raw_to_five = conv.to_five_minutes
@@ -79,7 +115,7 @@ if getattr(conv.to_five_minutes, "__name__", "") != "_guarded_to_five":
 
 @st.cache_data(show_spinner="正在轉換檔案…", ttl=3600, max_entries=8)
 def convert_upload(data: bytes, name: str, kind: str, label: str):
-    _check_upload(data, name)
+    data, name = _safe_bytes(data, name)
     return conv.convert_bytes(data, name, kind, label)
 
 
@@ -100,8 +136,12 @@ def bars_to_frame(bars: list, *, daily: bool) -> pd.DataFrame:
 
 
 def load_context_upload(upload) -> list:
+    data = upload.getvalue()
+    _check_size(data, upload.name)
+    if data.count(b"\n") > MAX_CONTEXT_ROWS:
+        raise conv.ConvertError(f"{upload.name} 超過 {MAX_CONTEXT_ROWS:,} 列")
     with tempfile.NamedTemporaryFile("wb", suffix=".csv", delete=False) as handle:
-        handle.write(upload.getvalue())
+        handle.write(data)
         path = Path(handle.name)
     try:
         return gap.load_context(path)
@@ -163,8 +203,8 @@ def _load_inputs():
                                     help="第一根標 09:00 是開盤時間；標 09:05（或 1 分 K 的 09:01）是收盤時間")
             label = {"自動判斷": "auto", "開盤時間": "open", "收盤時間": "close"}[label_name]
             c = st.columns(3)
-            up_daily = c[0].file_uploader("日 K", type=["csv", "txt", "xlsx", "xls"], key="gap_up_daily")
-            up_intraday = c[1].file_uploader("分 K（1 分或 5 分）", type=["csv", "txt", "xlsx", "xls"],
+            up_daily = c[0].file_uploader("日 K", type=["csv", "txt", "xlsx", "xlsm"], key="gap_up_daily")
+            up_intraday = c[1].file_uploader("分 K（1 分或 5 分）", type=["csv", "txt", "xlsx", "xlsm"],
                                              key="gap_up_intraday")
             up_context = c[2].file_uploader("市場背景（選用）", type=["csv"], key="gap_up_context",
                                             help="欄位 available_at,foreign_net_short_delta,tsmc_points,advancers_pct")
