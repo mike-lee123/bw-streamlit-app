@@ -39,8 +39,47 @@ def fetch_yahoo(symbol: str, years: int, days: int, keep_today: bool):
     return conv.fetch_frames(symbol, years, days, keep_today)
 
 
-@st.cache_data(show_spinner="正在轉換檔案…")
+# ---- 上傳防護（公開網站）：tw_gap/ 由 sync_gap.py 同步會被覆蓋，所以防護寫在這裡
+MAX_UPLOAD_MB = 20             # 上傳檔大小上限
+MAX_XLSX_UNZIPPED_MB = 100     # Excel（zip）解壓後總大小上限，擋壓縮炸彈
+MAX_INTRADAY_YEARS = 10        # 分 K 最長跨度：5 分 K 重新取樣是逐格展開，跨度太大會吃光記憶體
+
+
+def _check_upload(data: bytes, name: str) -> None:
+    import io
+    import zipfile
+    if len(data) > MAX_UPLOAD_MB * 1024 * 1024:
+        raise conv.ConvertError(f"{name} 超過 {MAX_UPLOAD_MB} MB")
+    if Path(name).suffix.lower() in (".xlsx", ".xlsm"):
+        try:
+            with zipfile.ZipFile(io.BytesIO(data)) as z:
+                total = sum(i.file_size for i in z.infolist())
+        except zipfile.BadZipFile as error:
+            raise conv.ConvertError(f"{name} 不是有效的 Excel 檔") from error
+        if total > MAX_XLSX_UNZIPPED_MB * 1024 * 1024:
+            raise conv.ConvertError(f"{name} 解壓後超過 {MAX_XLSX_UNZIPPED_MB} MB，請改存成 CSV 或縮小範圍")
+
+
+_raw_to_five = conv.to_five_minutes
+
+
+def _guarded_to_five(df: pd.DataFrame, label: str) -> pd.DataFrame:
+    if len(df):
+        lo, hi = df.index.min(), df.index.max()
+        if lo.year < 1990 or hi > pd.Timestamp.now() + pd.Timedelta(days=366):
+            raise conv.ConvertError("分 K 的日期超出合理範圍（1990 年到明年），請確認日期欄位")
+        if hi - lo > pd.Timedelta(days=366 * MAX_INTRADAY_YEARS):
+            raise conv.ConvertError(f"分 K 跨度超過 {MAX_INTRADAY_YEARS} 年，請分段上傳")
+    return _raw_to_five(df, label)
+
+
+if getattr(conv.to_five_minutes, "__name__", "") != "_guarded_to_five":
+    conv.to_five_minutes = _guarded_to_five      # convert_bytes 與全市場掃描都經過這裡
+
+
+@st.cache_data(show_spinner="正在轉換檔案…", ttl=3600, max_entries=8)
 def convert_upload(data: bytes, name: str, kind: str, label: str):
+    _check_upload(data, name)
     return conv.convert_bytes(data, name, kind, label)
 
 
