@@ -73,7 +73,7 @@ def _normalize_text(data: bytes, name: str, max_rows: int) -> bytes:
             continue
     else:
         raise conv.ConvertError(f"讀不懂 {name} 的編碼")
-    text = _LINE_BREAKS.sub("\n", text)
+    text = _LINE_BREAKS.sub("\n", text.lstrip("\ufeff"))   # 去掉開頭所有 BOM，檢查與讀檔看到同一份文字
     if text.count("\n") > max_rows:
         raise conv.ConvertError(f"{name} 超過 {max_rows:,} 列，請分段上傳")
     # 用真正的 CSV 解析器逐筆檢查（不靠引號個數推斷）。分隔符號照讀檔程式 read_any 的選法：
@@ -96,7 +96,7 @@ def _normalize_text(data: bytes, name: str, max_rows: int) -> bytes:
                 raise conv.ConvertError(f"{name} 有跨行的引號欄位，請確認是行情檔")
     except _csv.Error as error:                   # 引號格式錯誤或欄位過長
         raise conv.ConvertError(f"{name} 的 CSV 格式有誤（{error}），請確認是行情檔") from error
-    return text.encode("utf-8")
+    return body.encode("utf-8")                  # 只交出檢查過的那一段（從標題列起）
 
 
 def _excel_to_csv(data: bytes, name: str) -> bytes:
