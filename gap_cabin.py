@@ -45,6 +45,8 @@ MAX_XLSX_UNZIPPED_MB = 100     # Excel（zip）解壓後總大小上限，擋壓
 MAX_SHEET_ROWS = 500_000       # Excel 工作表最多列數（實際讀到的列，不信任檔案宣告的範圍）
 MAX_SHEET_COLS = 50            # Excel 工作表最多欄數
 MAX_CONTEXT_ROWS = 200_000     # 市場背景 CSV 最多列數
+MAX_CELL_CHARS = 100           # 單一儲存格最多字元（日期、開高低收用不到更長）
+MAX_TEXT_MB = 50               # Excel 轉成文字後的總大小上限（擋共用字串放大）
 MAX_INTRADAY_YEARS = 10        # 分 K 最長跨度：5 分 K 重新取樣是逐格展開，跨度太大會吃光記憶體
 EXCEL_SUFFIXES = (".xlsx", ".xlsm", ".xls")
 
@@ -52,6 +54,16 @@ EXCEL_SUFFIXES = (".xlsx", ".xlsm", ".xls")
 def _check_size(data: bytes, name: str) -> None:
     if len(data) > MAX_UPLOAD_MB * 1024 * 1024:
         raise conv.ConvertError(f"{name} 超過 {MAX_UPLOAD_MB} MB")
+
+
+def _check_text_shape(data: bytes, name: str, max_rows: int) -> None:
+    """CSV／TXT：依解析器的換行規則（\\n、\\r、\\r\\n）數列數，並檢查每列的分隔符號數。"""
+    lines = data.splitlines()
+    if len(lines) > max_rows:
+        raise conv.ConvertError(f"{name} 超過 {max_rows:,} 列，請分段上傳")
+    for line in lines:
+        if max(line.count(b","), line.count(b"\t")) >= MAX_SHEET_COLS:
+            raise conv.ConvertError(f"{name} 有一列超過 {MAX_SHEET_COLS} 欄，請只保留日期與開高低收欄位")
 
 
 def _excel_to_csv(data: bytes, name: str) -> bytes:
@@ -73,12 +85,19 @@ def _excel_to_csv(data: bytes, name: str) -> bytes:
         ws.reset_dimensions()                 # 不信任檔案宣告的範圍，避免逐列補空格
         out = io.StringIO()
         writer = _csv.writer(out)
+        chars = 0
         for n, row in enumerate(ws.iter_rows(values_only=True), 1):
             if n > MAX_SHEET_ROWS:
                 raise conv.ConvertError(f"{name} 超過 {MAX_SHEET_ROWS:,} 列，請分段上傳")
             if len(row) > MAX_SHEET_COLS:
                 raise conv.ConvertError(f"{name} 超過 {MAX_SHEET_COLS} 欄，請只保留日期與開高低收欄位")
-            writer.writerow(["" if v is None else v for v in row])
+            cells = ["" if v is None else str(v) for v in row]
+            if any(len(c) > MAX_CELL_CHARS for c in cells):
+                raise conv.ConvertError(f"{name} 第 {n} 列有超過 {MAX_CELL_CHARS} 字的儲存格，請確認是行情檔")
+            chars += sum(map(len, cells)) + len(cells)
+            if chars > MAX_TEXT_MB * 1024 * 1024:
+                raise conv.ConvertError(f"{name} 內容超過 {MAX_TEXT_MB} MB，請分段上傳")
+            writer.writerow(cells)
     finally:
         wb.close()
     return out.getvalue().encode("utf-8")
@@ -93,6 +112,7 @@ def _safe_bytes(data: bytes, name: str) -> tuple:
         return _excel_to_csv(data, name), Path(name).stem + ".csv"
     if Path(name).suffix.lower() in EXCEL_SUFFIXES:
         raise conv.ConvertError(f"{name} 不是 .xlsx 格式（舊版 .xls 請在 Excel 另存成 .xlsx 或 CSV）")
+    _check_text_shape(data, name, MAX_SHEET_ROWS)
     return data, Path(name).stem + ".csv"
 
 
@@ -138,8 +158,7 @@ def bars_to_frame(bars: list, *, daily: bool) -> pd.DataFrame:
 def load_context_upload(upload) -> list:
     data = upload.getvalue()
     _check_size(data, upload.name)
-    if data.count(b"\n") > MAX_CONTEXT_ROWS:
-        raise conv.ConvertError(f"{upload.name} 超過 {MAX_CONTEXT_ROWS:,} 列")
+    _check_text_shape(data, upload.name, MAX_CONTEXT_ROWS)
     with tempfile.NamedTemporaryFile("wb", suffix=".csv", delete=False) as handle:
         handle.write(data)
         path = Path(handle.name)
