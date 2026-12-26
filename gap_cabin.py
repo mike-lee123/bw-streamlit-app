@@ -76,11 +76,26 @@ def _normalize_text(data: bytes, name: str, max_rows: int) -> bytes:
     text = _LINE_BREAKS.sub("\n", text)
     if text.count("\n") > max_rows:
         raise conv.ConvertError(f"{name} 超過 {max_rows:,} 列，請分段上傳")
-    for line in io.StringIO(text, newline="\n"):          # 逐列讀，只以 \\n 分列
-        if line.count('"') % 2:                              # 跨行的引號欄位：行情檔用不到，一律拒絕
-            raise conv.ConvertError(f"{name} 有跨行的引號欄位，請確認是行情檔")
-        if max(line.count(","), line.count("\t")) >= MAX_SHEET_COLS:
+    # 用真正的 CSV 解析器逐筆檢查（不靠引號個數推斷）。分隔符號照讀檔程式 read_any 的選法：
+    # 找第一列有 3 個以上可辨識欄名的標題列，Tab 比逗號多就用 Tab；只檢查它會讀的那一段。
+    import csv as _csv
+    lines = text.split("\n")
+    for ln in lines:                 # 先粗查：分隔符號多到不可能是行情檔就直接拒絕，免得找標題列時逐欄比對太久
+        if max(ln.count(","), ln.count("\t")) > 10 * MAX_SHEET_COLS:
             raise conv.ConvertError(f"{name} 有一列超過 {MAX_SHEET_COLS} 欄，請只保留日期與開高低收欄位")
+    start = next((k for k, ln in enumerate(lines)
+                  if sum(conv.find_header(c) is not None for c in re.split(r"[,\t]", ln)) >= 3), 0)
+    sep = "\t" if lines and lines[start].count("\t") > lines[start].count(",") else ","
+    body = "\n".join(lines[start:])
+    del lines
+    try:
+        for row in _csv.reader(io.StringIO(body, newline="\n"), delimiter=sep, strict=True):
+            if len(row) > MAX_SHEET_COLS:
+                raise conv.ConvertError(f"{name} 有一列超過 {MAX_SHEET_COLS} 欄，請只保留日期與開高低收欄位")
+            if any("\n" in f for f in row):
+                raise conv.ConvertError(f"{name} 有跨行的引號欄位，請確認是行情檔")
+    except _csv.Error as error:                   # 引號格式錯誤或欄位過長
+        raise conv.ConvertError(f"{name} 的 CSV 格式有誤（{error}），請確認是行情檔") from error
     return text.encode("utf-8")
 
 
