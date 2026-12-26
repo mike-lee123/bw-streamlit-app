@@ -17,6 +17,7 @@ import tempfile
 from datetime import date, datetime, time, timedelta
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
@@ -543,6 +544,60 @@ def _light(row, latest_day) -> str:
     return LIGHTS[2]
 
 
+# 綠燈評分的分位表：2026-10-01～12-24 共 59 個交易日、601 筆綠燈訊號（3 億／4 根／補齊）的十分位數
+SCORE_EXT_Q = [0.0, 2.5, 4.8, 6.5, 9.0, 11.9, 14.6, 17.8, 23.1, 32.3, 68.1]          # 前一日收盤乖離 MA20 %
+SCORE_ATR_Q = [-1.33, 1.12, 1.9, 2.42, 3.07, 3.68, 4.21, 4.83, 5.69, 6.89, 15.41]   # 訊號距前波低點 ATR 倍數
+_DECILES = np.linspace(0, 1, 11)
+
+
+def _green_score(ext, atr):
+    """綠燈評分 0～100：兩個因子在歷史綠燈樣本中的百分位平均。只拿來在綠燈之間排序。"""
+    if ext is None or atr is None or pd.isna(ext) or pd.isna(atr):
+        return None
+    return int(round(50 * (np.interp(ext, SCORE_EXT_Q, _DECILES) + np.interp(atr, SCORE_ATR_Q, _DECILES))))
+
+
+def _grade(score):
+    if score is None or pd.isna(score):
+        return None
+    return "A 強" if score >= 67 else ("B 中" if score >= 34 else "C 弱")
+
+
+def _ext_ma20(daily: pd.DataFrame | None, day: str):
+    """訊號當天的前一交易日收盤乖離 MA20 %（盤前就知道，不用到當天資料）。"""
+    if daily is None or not day:
+        return None
+    prior = daily["close"][daily.index.date < date.fromisoformat(day)]
+    if len(prior) < 20:
+        return None
+    return round((prior.iloc[-1] / prior.iloc[-20:].mean() - 1) * 100, 2)
+
+
+def _run_scan(settings, progress):
+    """同 tw_gap_scanner.scan，多回傳整理後的日 K，用來算綠燈評分（sync_gap.py 會覆蓋套件，所以寫在艙裡）。"""
+    notes = []
+    progress(0.01, "取得上市櫃清單…")
+    universe = sc.stock_universe(settings.include_otc)
+    pool = universe[(universe["成交值億"] >= settings.min_value_e8) & (universe["清單收盤"] >= settings.min_price)]
+    notes.append(f"普通股 {len(universe)} 檔，成交值 ≥ {settings.min_value_e8:g} 億且股價 ≥ "
+                 f"{settings.min_price:g} 元的 {len(pool)} 檔進入掃描")
+    daily_map = sc.batch_download(pool["yahoo"].tolist(), period="1y", interval="1d",
+                                  progress=progress, start=0.02, span=0.6, label="日 K")
+    notes.append(f"日 K 下載成功 {len(daily_map)}/{len(pool)} 檔")
+    watch, daily_clean = sc.daily_screen(pool, daily_map, settings)
+    notes.append(f"日線候選 {len(watch)} 檔")
+    if watch.empty:
+        return watch, pd.DataFrame(), notes
+    days = max(1, min(59, settings.recent_days + 1))
+    intraday_map = sc.batch_download(watch["yahoo"].tolist(), period=f"{days}d", interval="5m",
+                                     chunk=60, progress=progress, start=0.62, span=0.35, label="5 分 K")
+    result = sc.intraday_confirm(watch, daily_clean, intraday_map, settings)
+    if not result.empty:
+        result["乖離MA20%"] = [_ext_ma20(daily_clean.get(y), d) for y, d in zip(result["yahoo"], result["最新交易日"])]
+    progress(1.0, "完成")
+    return watch, result, notes
+
+
 def _stop_pct(price, edge):
     """停損距離%：從現價跌到首缺口下緣（型態失效點）的幅度，也就是缺口失守時大約的虧損。"""
     if edge is None or price is None or pd.isna(edge) or pd.isna(price) or not price:
@@ -556,9 +611,16 @@ def _with_lights(result: pd.DataFrame) -> pd.DataFrame:
     out = result.copy()
     latest_day = out["最新交易日"].max()
     out.insert(0, "燈號", [_light(r, latest_day) for _, r in out.iterrows()])
-    out.insert(3, "停損距離%", [_stop_pct(p, e) for p, e in zip(out["最新價"], out["首缺口下緣"])])
+    green = out["燈號"] == LIGHTS[0]
+    ext = out["乖離MA20%"] if "乖離MA20%" in out else pd.Series(None, index=out.index)
+    score = [(_green_score(e, a) if g else None)
+             for g, e, a in zip(green, ext, out["訊號距前波低點ATR倍數"])]
+    out.insert(1, "綠燈評分", pd.array(score, dtype="Int64"))
+    out.insert(2, "等級", [_grade(v) for v in score])
+    out.insert(5, "停損距離%", [_stop_pct(p, e) for p, e in zip(out["最新價"], out["首缺口下緣"])])
     out["_l"] = out["燈號"].map({k: i for i, k in enumerate(LIGHTS)})
-    out = out.sort_values(["_l", "停損距離%"], na_position="last").drop(columns="_l")
+    out["_g"] = -out["綠燈評分"].astype("float").fillna(-1)
+    out = out.sort_values(["_l", "_g", "停損距離%"], na_position="last").drop(columns=["_l", "_g"])
     return out.reset_index(drop=True)
 
 
@@ -598,7 +660,7 @@ def _page_scan():
                                    recent_days=int(recent), include_no_gap=include_no_gap, fill_quiet=fill_quiet)
         bar = st.progress(0.0, "準備中…")
         try:
-            _, watch, result, notes = sc.scan(settings, lambda f, msg: bar.progress(min(1.0, f), msg))
+            watch, result, notes = _run_scan(settings, lambda f, msg: bar.progress(min(1.0, f), msg))
         except Exception as error:          # 網路、證交所 API 或 Yahoo 出錯
             bar.empty()
             st.error(f"掃描失敗：{error}")
@@ -633,7 +695,9 @@ def _page_scan():
             m[3].metric(f"近 {scan['recent']} 日出現過訊號", int((result[sig_col] > 0).sum()))
             counts = result["燈號"].value_counts()
             st.markdown("　".join(f"**{k}** {int(counts.get(k, 0))} 檔" for k in LIGHTS)
-                        + "　（燈號只看型態走到哪一步，不是勝率預測；說明見「怎麼看」）")
+                        + "　（燈號只看型態走到哪一步；🟢 另有綠燈評分，說明見「怎麼看」）")
+            if "乖離MA20%" not in scan["result"]:
+                st.caption("這份結果是舊版掃描留下的，沒有綠燈評分；重新掃描一次就會有。")
 
             f = st.columns([3, 2])
             lights = [k for k in LIGHTS if k in set(result["燈號"])]
@@ -655,6 +719,10 @@ def _page_scan():
                                      "距缺口緣%": st.column_config.NumberColumn(format="%.2f%%"),
                                      "停損距離%": st.column_config.NumberColumn(
                                          format="%.2f%%", help="現價跌到首缺口下緣的幅度（型態失效點）"),
+                                     "綠燈評分": st.column_config.ProgressColumn(
+                                         min_value=0, max_value=100, format="%d",
+                                         help="只給 🟢：乖離 MA20 與距前波低點 ATR 倍數的歷史百分位平均"),
+                                     "乖離MA20%": st.column_config.NumberColumn(format="%.2f%%"),
                                      "訊號後60分報酬%": st.column_config.NumberColumn(format="%.2f%%"),
                                      "成交值億": st.column_config.NumberColumn("成交值(億)", format="%.2f"),
                                  })
@@ -703,11 +771,33 @@ def _page_scan():
 | ⚪ 未回檔 | 一直在基準上方、資料不足，或資料停在較早的交易日 |
 | 🔴 失效 | 缺口已回補、訊號後當日回補，或日線已不是偏多 |
 
-同一燈號內依 **停損距離%** 由近到遠排序：現價跌到首缺口下緣（型態失效點）的幅度，也就是缺口失守時大約的虧損。
+🟢 依 **綠燈評分** 由高到低排序，其他燈號依 **停損距離%** 由近到遠：現價跌到首缺口下緣（型態失效點）的幅度，
+也就是缺口失守時大約的虧損。
 
-為什麼不做「評分」：用 2026-10-01～12-24 共 59 個交易日、601 筆訊號驗算，成交值、距前波低點 ATR 倍數、
-訊號時間、距缺口緣這幾個因子合成的分數，和隔日報酬沒有一致的高低關係（70 分反而最差），前後兩段也常相反，
-所以不把分數當預測。
+**綠燈評分**（只給 🟢，0～100）
+
+兩個因子在歷史綠燈樣本中的百分位，各占一半：
+
+- **乖離MA20%**：訊號前一交易日收盤高於 20 日均線多少。越強勢的股票分數越高。
+- **訊號距前波低點ATR倍數**：訊號價離日線前波低點有幾個 ATR。離得越遠分數越高。
+
+等級：A 強（≥67）、B 中（34～66）、C 弱（≤33）。驗算：2026-10-01～12-24 共 59 個交易日、601 筆綠燈，
+訊號價買進抱到隔日收盤，扣掉同一天所有綠燈的平均（去掉大盤漲跌）後：
+
+| 等級 | 筆數 | 前半段 | 後半段 | 全部 | 原始平均 | 勝率 |
+|---|---|---|---|---|---|---|
+| A 強 | 191 | +0.62% | +0.28% | +0.45% | +0.29% | 48% |
+| B 中 | 229 | +0.31% | +0.14% | +0.23% | +0.54% | 53% |
+| C 弱 | 181 | −0.73% | −0.85% | −0.76% | −0.15% | 43% |
+
+怎麼解讀：
+
+- 前後兩段的排序方向一致，A 平均比 C 好約 1.2 個百分點，最明確的是 **C 弱通常較差**。
+- 同一天 A 平均好過 C 的日子占 68%，但每日差異的 t 值只有 0.65，**統計上不顯著**。
+- 不扣大盤時 B 的原始平均反而最高，所以分數適合用來**在同一天的綠燈之間排先後、優先剔除 C**，不是勝率預測。
+- 這兩個因子是從 12 個候選因子中挑出前後兩段方向一致的，有事後挑選的成分；樣本只有約 60 天，
+  距缺口緣、成交值、訊號時間、缺口大小等其他因子都沒有穩定效果。
+- 分位表用均線 20 日校準；表單改成其他均線期數時，評分仍以 MA20 計算。
 
 **今日狀態**
 
