@@ -14,6 +14,7 @@
 - 第 33 艙「🌱 三條財富長期趨勢艙」（`wealth_trend_cabin.py`＋`tw_screener/`）：台股＋ETF 篩選。先看「ETF 總表」（五層分類、主題資金流向、成分股集中度）→「個股篩選」（營收年增、毛利率連續改善、ROE、營業現金流、法人、千張大戶，再看週月線與整理區突破，分成波段追蹤／短線題材／等週月線翻多；「差一項」潛力排行與深入檢查）→「決策日誌」（進場前檢查清單與部位計算，存在 `data/wealth_journal.csv`，雲端重啟會清空，請下載備份）。每檔標出屬於哪條長期趨勢（稀缺資產、AI 修路、AI 應用）並依情境跳出判斷力提醒。資料來自公開資訊觀測站、證交所、櫃買、集保、FinMind（Secrets 可設 `FINMIND_TOKEN`）、Yahoo；永豐即時報價共用左側控制台連線。網址加 `?cabin=wealth` 直接打開。來源是桌面「三條財富長期趨勢\tw_screener」：核心模組更新後在上層資料夾執行 `python sync_wealth_trend.py`，不要直接改 `tw_screener/`。
 - 第 34 艙「🤖 多艙會診 Agent艙」（`agent_cabin.py`）：用中文問，例如「聯發科現在能進場嗎？各艙有沒有矛盾？」。Claude 自己挑工具查各艙（22 艙會診、大盤燈號、恐慌溫度、進場與出場條件、回測、族群掃描），比對矛盾後回答。**所有數字由各艙的程式計算**，回答裡的數字會和計算結果核對，對不上會警示；沒有下單功能。持股與戰績預設不開放，打開開關才會送出（不送股數）。每題約 40 秒，回答下方顯示用量與估計費用。金鑰：本機（`LOCAL_DATA_FILES` 開啟）直接用 Secrets 的 `ANTHROPIC_API_KEY`；公開網站要在 Secrets 加 `AGENT_PIN`（第 26 艙的 AI 研判也用同一組密碼），輸入正確密碼才會用擁有者的金鑰，否則訪客要填自己的金鑰。網址加 `?cabin=agent` 直接打開。
 - 第 35 艙「🕳️ 首缺口回檔轉強艙」（`gap_cabin.py`＋`tw_gap/`）：追蹤每段日線偏多波段的首個向上缺口，盤中以 09:30 那根 5 分 K 收盤為基準，先回檔跌破、缺口守住、再連續 N 根站回 → 「回檔轉強」。兩頁：「單檔研究」（Yahoo 下載、上傳券商匯出的日 K／分 K〔中文欄名、民國年、1 分 K 自動轉換〕或示範資料；單日走勢、日線與缺口、研究明細、10:30 固定時點的「已站回／仍在基準下」對照統計、盤中回放）與「全市場掃描」（證交所＋櫃買清單 → 成交值與股價門檻 → 日線候選 → 只對候選抓 5 分 K，約 1～3 分鐘；狀態燈號 🟢🟡⚪🔴＋停損距離，🟢 另有綠燈評分〔乖離 MA20＋距前波低點 ATR 倍數的歷史百分位，A／B／C 三級，只用來排先後〕；點一列可在單檔研究打開）。與第 6 艙「⚡ 第一缺口」不同：那裡只看今天是否跳空。網址加 `?cabin=gapreclaim` 直接打開。來源是桌面「股票缺口」：核心模組更新後在上層資料夾執行 `python sync_gap.py`，不要直接改 `tw_gap/`。
+- 第 36 艙「⚖️ 估值與空方復盤艙」（`valuation_cabin.py`＋`tw_valuation/`）：三頁。「個股估值」先分成長／周期／高股息／價值股，再看本益比、PEG、EV/EBITDA、自由現金流收益率、ROIC、負債，對照自身歷史區間與同業，最後只列判斷框架與風險清單；查不到就寫「不確定」，不給目標價或買賣建議。「ETF 地圖」用證交所公開資料分類上市 ETF（規模是估算值）。「空方復盤」上傳交易日志，算勝率、盈虧比、最大連續虧損、停損執行率、逆勢占比，並在進場前比對近期相似的虧損交易。日志只留在該次連線的記憶體。網址加 `?cabin=valuation` 直接打開。
 
 這兩艙由桌面 `箱型整理` 資料夾的原始程式產生：原始程式更新後，在上層資料夾執行 `python sync_box_options.py` 重新產生，不要直接改 `box_cabin.py`、`options_master_cabin.py`、`箱型整理/`。
 
@@ -48,6 +49,8 @@
 | `agent_cabin.py` | 第 34 艙 多艙會診 Agent（`SYSTEM` 是判讀規則，`TOOLS`／`CabinTools` 是工具） |
 | `tests/test_agent.py` | 第 34 艙的測試：`python tests/test_agent.py`，不連 Claude、不用金鑰 |
 | `gap_cabin.py`、`tw_gap/` | 第 35 艙 首缺口回檔轉強（單檔研究、全市場掃描；`tw_gap/` 由 `sync_gap.py` 從桌面「股票缺口」同步） |
+| `valuation_cabin.py`、`tw_valuation/` | 第 36 艙 估值與空方復盤（介面／計算核心：`data.py` 抓資料、`valuation.py` 估值、`etf.py` 分類、`trades.py` 復盤） |
+| `tests/test_valuation.py`、`tests/test_valuation_cabin.py` | 第 36 艙的測試：`python -m pytest tests/test_valuation.py`（不連網）、`tests/test_valuation_cabin.py`（連網，實際開頁面） |
 | `requirements.txt` | 套件 |
 | `0930強勢股/` | 第 19 艙的選股引擎 |
 | `股票Agent skills/` | 第 20 艙 AI 投資研究團隊（研究程式、已完成的研報） |

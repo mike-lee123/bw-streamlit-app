@@ -4575,6 +4575,7 @@ tabs_list = [
     "🌱 三條財富長期趨勢艙",
     "🤖 多艙會診 Agent艙",
     "🕳️ 首缺口回檔轉強艙",
+    "⚖️ 估值與空方復盤艙",
 ]
 
 # 網址參數 ?cabin=radar&stock=3231：直接打開雷達艙並聚焦該股（雷達 Email 的連結用這個格式）；?cabin=fx 直接打開台幣匯率艙；?cabin=after 直接打開盤後定價艙
@@ -4586,7 +4587,8 @@ _qp_cabin_map = {"radar": "📡 法說會籌碼雷達艙", "fx": "💱 台幣匯
                   "panic": "😱 恐慌監測艙",
                   "wealth": "🌱 三條財富長期趨勢艙",
                   "agent": "🤖 多艙會診 Agent艙",
-                  "gapreclaim": "🕳️ 首缺口回檔轉強艙"}
+                  "gapreclaim": "🕳️ 首缺口回檔轉強艙",
+                  "valuation": "⚖️ 估值與空方復盤艙"}
 _default_cabin = tabs_list.index(_qp_cabin_map[_qp_cabin]) if _qp_cabin in _qp_cabin_map else 0
 col_sel = st.selectbox("🎯 選擇要進入的實戰分頁艙", tabs_list, index=_default_cabin)
 st.markdown("---")
@@ -6735,3 +6737,8 @@ elif col_sel == "🕳️ 首缺口回檔轉強艙":
   # 第 35 艙：首缺口＋09:30 回檔轉強（來源桌面「股票缺口」，核心用 sync_gap.py 同步到 tw_gap/）
   from gap_cabin import render_gap_cabin
   render_gap_cabin()
+
+elif col_sel == "⚖️ 估值與空方復盤艙":
+  # 第 36 艙：估值框架、ETF 地圖、當沖空方復盤（計算在 tw_valuation/）
+  from valuation_cabin import render_valuation_cabin
+  render_valuation_cabin()
