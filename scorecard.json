@@ -25,34 +25,34 @@
   {
    "signal_type": "🟠 黑馬但法人倒貨",
    "bias": "bear",
-   "n_5d": 19,
-   "avg_excess_5d": -0.09,
-   "hit_rate_5d": 58,
-   "n_20d": 6,
-   "avg_excess_20d": -5.22,
-   "hit_rate_20d": 67,
+   "n_5d": 25,
+   "avg_excess_5d": -1.24,
+   "hit_rate_5d": 68,
+   "n_20d": 17,
+   "avg_excess_20d": -1.35,
+   "hit_rate_20d": 53,
    "n_total": 33
   },
   {
    "signal_type": "🔵 三方共振",
    "bias": "bull",
-   "n_5d": 2,
-   "avg_excess_5d": 2.58,
+   "n_5d": 4,
+   "avg_excess_5d": 1.44,
    "hit_rate_5d": 50,
-   "n_20d": 1,
-   "avg_excess_20d": -10.43,
+   "n_20d": 2,
+   "avg_excess_20d": -6.32,
    "hit_rate_20d": 0,
    "n_total": 4
   },
   {
    "signal_type": "🟢 默默吸籌",
    "bias": "bull",
-   "n_5d": 23,
-   "avg_excess_5d": 3.16,
-   "hit_rate_5d": 70,
-   "n_20d": 2,
-   "avg_excess_20d": 23.66,
-   "hit_rate_20d": 100,
+   "n_5d": 35,
+   "avg_excess_5d": 2.04,
+   "hit_rate_5d": 63,
+   "n_20d": 22,
+   "avg_excess_20d": 7.36,
+   "hit_rate_20d": 64,
    "n_total": 42
   }
  ],
@@ -70,12 +70,12 @@
   {
    "signal_type": "🔴 背離警報",
    "bias": "bear",
-   "n_5d": 18,
-   "avg_excess_5d": 1.21,
-   "hit_rate_5d": 39,
-   "n_20d": 16,
-   "avg_excess_20d": 4.21,
-   "hit_rate_20d": 44
+   "n_5d": 19,
+   "avg_excess_5d": 0.89,
+   "hit_rate_5d": 42,
+   "n_20d": 17,
+   "avg_excess_20d": 2.03,
+   "hit_rate_20d": 47
   },
   {
    "signal_type": "🟠 背離",
@@ -103,9 +103,9 @@
    "n_5d": 22,
    "avg_excess_5d": -1.5,
    "hit_rate_5d": 32,
-   "n_20d": 18,
-   "avg_excess_20d": 1.26,
-   "hit_rate_20d": 28
+   "n_20d": 20,
+   "avg_excess_20d": -0.52,
+   "hit_rate_20d": 25
   },
   {
    "signal_type": "🟢 黃金坑候選",
@@ -123,8 +123,8 @@
    "n_5d": 21,
    "avg_excess_5d": 3.49,
    "hit_rate_5d": 0,
-   "n_20d": 12,
-   "avg_excess_20d": 0.8,
+   "n_20d": 20,
+   "avg_excess_20d": 0.14,
    "hit_rate_20d": 0
   },
   {
@@ -140,11 +140,11 @@
   {
    "signal_type": "🟡 訊號不明顯",
    "bias": "none",
-   "n_5d": 80,
-   "avg_excess_5d": -0.64,
+   "n_5d": 83,
+   "avg_excess_5d": -0.57,
    "hit_rate_5d": 0,
-   "n_20d": 75,
-   "avg_excess_20d": -0.63,
+   "n_20d": 77,
+   "avg_excess_20d": -1.06,
    "hit_rate_20d": 0
   }
  ],
@@ -206,11 +206,11 @@
    "n_total": 4
   },
   {
-   "broker": "高盛",
+   "broker": "美銀",
    "direction": "up",
    "n_20d": 2,
-   "avg_excess_20d": 7.62,
-   "hit_rate_20d": 100,
+   "avg_excess_20d": -1.79,
+   "hit_rate_20d": 50,
    "n_total": 2
   },
   {
@@ -222,11 +222,11 @@
    "n_total": 2
   },
   {
-   "broker": "美銀",
+   "broker": "高盛",
    "direction": "up",
    "n_20d": 2,
-   "avg_excess_20d": -1.79,
-   "hit_rate_20d": 50,
+   "avg_excess_20d": 7.62,
+   "hit_rate_20d": 100,
    "n_total": 2
   },
   {
@@ -235,6 +235,14 @@
    "n_20d": 2,
    "avg_excess_20d": 3.73,
    "hit_rate_20d": 0,
+   "n_total": 2
+  },
+  {
+   "broker": "花旗",
+   "direction": "down",
+   "n_20d": 2,
+   "avg_excess_20d": -21.57,
+   "hit_rate_20d": 100,
    "n_total": 2
   },
   {
@@ -328,14 +336,6 @@
   {
    "broker": "投顧",
    "direction": "up",
-   "n_20d": 0,
-   "avg_excess_20d": null,
-   "hit_rate_20d": null,
-   "n_total": 2
-  },
-  {
-   "broker": "花旗",
-   "direction": "down",
    "n_20d": 0,
    "avg_excess_20d": null,
    "hit_rate_20d": null,
