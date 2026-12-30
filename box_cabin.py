@@ -712,8 +712,10 @@ def _render_scan():
     try:
         universe_all = fetch_universe()
     except Exception as error:  # noqa: BLE001
-        st.error("無法取得股票清單（證交所／櫃買中心 OpenAPI）：{}".format(error))
+        st.error("無法取得股票清單（證交所、櫃買中心與備援來源都失敗），請稍後再試：{}".format(error))
         st.stop()
+    for note in universe_all.attrs.get("notes", []):
+        st.warning(note)
 
     universe = universe_all[universe_all["市場"].isin(markets)]
     if not include_etf:

@@ -30,6 +30,7 @@ LIVE_MIN_TOUCH_GAP = 2
 
 TWSE_URL = "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
 TPEX_URL = "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes"
+ISIN_URL = "https://isin.twse.com.tw/isin/C_public.jsp?strMode={}"
 
 
 # ---------------------------------------------------------------- 分析程式 ----
@@ -160,29 +161,83 @@ def _is_etf(code: str) -> bool:
     return re.fullmatch(r"00\d{2,4}[A-Z]?", code) is not None
 
 
-@st.cache_data(ttl=6 * 3600, show_spinner="下載上市櫃股票清單中…")
-def fetch_universe() -> pd.DataFrame:
-    """證交所、櫃買中心 OpenAPI 的當日收盤清單 → 代號、名稱、市場、Yahoo 代號、類別。"""
+def _universe_row(code: str, name: str, market: str) -> Optional[dict]:
+    code = str(code).strip()
+    if _is_common_stock(code):
+        kind = "股票"
+    elif _is_etf(code):
+        kind = "ETF"
+    else:
+        return None  # 權證、特別股、債券等
+    return {"代號": code, "名稱": str(name).strip(), "市場": market, "類別": kind,
+            "yahoo": code + (".TW" if market == "上市" else ".TWO")}
+
+
+@st.cache_data(ttl=6 * 3600, show_spinner=False)
+def _openapi_rows(market: str) -> List[dict]:
+    """主要來源：交易所 OpenAPI 的當日收盤清單。暫時性錯誤會再試一次。"""
     import requests
 
-    rows = []
-    for market, url, code_key, name_key, suffix in [
-        ("上市", TWSE_URL, "Code", "Name", ".TW"),
-        ("上櫃", TPEX_URL, "SecuritiesCompanyCode", "CompanyName", ".TWO"),
-    ]:
-        response = requests.get(url, timeout=30)
-        response.raise_for_status()
-        for item in response.json():
-            code = str(item.get(code_key, "")).strip()
-            if _is_common_stock(code):
-                kind = "股票"
-            elif _is_etf(code):
-                kind = "ETF"
-            else:
-                continue  # 權證、特別股、債券等
-            rows.append({"代號": code, "名稱": str(item.get(name_key, "")).strip(),
-                         "市場": market, "類別": kind, "yahoo": code + suffix})
-    return pd.DataFrame(rows).drop_duplicates("代號").reset_index(drop=True)
+    url, code_key, name_key = {"上市": (TWSE_URL, "Code", "Name"),
+                               "上櫃": (TPEX_URL, "SecuritiesCompanyCode", "CompanyName")}[market]
+    for attempt in range(2):
+        try:
+            response = requests.get(url, timeout=20)
+            response.raise_for_status()
+            rows = [_universe_row(item.get(code_key, ""), item.get(name_key, ""), market)
+                    for item in response.json()]
+            break
+        except (requests.RequestException, ValueError):
+            if attempt:
+                raise
+            time.sleep(2)
+    rows = [row for row in rows if row]
+    if not rows:
+        raise ValueError("清單是空的")
+    return rows
+
+
+@st.cache_data(ttl=6 * 3600, show_spinner=False)
+def _isin_rows(market: str) -> List[dict]:
+    """備援來源：證交所 ISIN 網站的證券編碼清單（和櫃買中心是不同主機）。"""
+    import html
+    import requests
+
+    response = requests.get(ISIN_URL.format({"上市": 2, "上櫃": 4}[market]), timeout=40)
+    response.raise_for_status()
+    pairs = re.findall(r"<td[^>]*>\s*([0-9A-Z]{4,7})\u3000+([^<]+?)\s*</td>",
+                       response.content.decode("cp950", "replace"))
+    rows = [row for row in (_universe_row(code, html.unescape(name), market) for code, name in pairs) if row]
+    if not rows:
+        raise ValueError("清單是空的")
+    return rows
+
+
+@st.cache_data(ttl=600, show_spinner="下載上市櫃股票清單中…")
+def fetch_universe() -> pd.DataFrame:
+    """上市櫃清單 → 代號、名稱、市場、Yahoo 代號、類別。
+
+    每個市場先用 OpenAPI，失敗改用 ISIN 清單；只有一個市場完全抓不到時，仍回傳另一個市場。
+    用到備援或缺市場時，說明放在 attrs["notes"]，由頁面顯示。兩個市場都失敗才丟出例外。
+    """
+    rows, notes, errors = [], [], []
+    for market in ("上市", "上櫃"):
+        try:
+            rows += _openapi_rows(market)
+            continue
+        except Exception as error:  # noqa: BLE001 — 任何失敗都改走備援
+            first = error
+        try:
+            rows += _isin_rows(market)
+            notes.append("{}的 OpenAPI 暫時連不上，股票清單已改用證交所 ISIN 資料，不影響掃描。".format(market))
+        except Exception as error:  # noqa: BLE001
+            errors.append("{}：{}；備援也失敗：{}".format(market, first, error))
+            notes.append("{}股票清單抓不到，這次掃描不含{}股票，請稍後再試。".format(market, market))
+    if not rows:
+        raise RuntimeError("；".join(errors))
+    table = pd.DataFrame(rows).drop_duplicates("代號").reset_index(drop=True)
+    table.attrs["notes"] = notes
+    return table
 
 
 def _cache_path(day: str) -> Path:
