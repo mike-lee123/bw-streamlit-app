@@ -28,16 +28,24 @@ DEFAULT_PEERS = {
 
 
 # 本站背景固定深色，但訪客的 Streamlit 主題可能是淺色，元件文字會變成深字配深底。
+# 提示框的底色也自己指定：新版 Streamlit 是不透明淺底，舊版是半透明。
 # 只改這一艙（.st-key-val_root）裡的文字與按鈕，不影響其他艙。
 _R = ".st-key-val_root"
 CSS = f"""<style>
 {_R} [data-testid="stWidgetLabel"] *, {_R} [role="radiogroup"] label *, {_R} [data-testid="stCheckbox"] label *,
-{_R} [data-testid="stMetric"] *, {_R} button[role="tab"][aria-selected="false"] *,
+{_R} [data-testid="stMetric"] *, {_R} [role="tab"][aria-selected="false"], {_R} [role="tab"][aria-selected="false"] *,
 {_R} [data-testid="stSpinner"] *, {_R} [data-testid="stSlider"] * {{ color: #e2e8f0; }}
-{_R} [data-testid="stAlert"] [data-testid="stMarkdownContainer"] * {{ color: #f1f5f9; }}
+{_R} [data-testid="stAlertContainer"] {{ background-color: #14233b; border-left: 4px solid #338ced; }}
+{_R} [data-testid="stAlertContainer"]:has([data-testid="stAlertContentWarning"]) {{ background-color: #33290f; border-left-color: #d28e05; }}
+{_R} [data-testid="stAlertContainer"]:has([data-testid="stAlertContentError"]) {{ background-color: #3a1a1d; border-left-color: #eb6263; }}
+{_R} [data-testid="stAlertContainer"]:has([data-testid="stAlertContentSuccess"]) {{ background-color: #10301a; border-left-color: #0aac23; }}
+{_R} [data-testid="stAlertContainer"] [data-testid="stMarkdownContainer"] * {{ color: #f1f5f9; }}
 {_R} [data-testid="stFileUploader"] button, {_R} [data-testid="stDownloadButton"] button, {_R} [data-testid="stButton"] button[kind="secondary"] {{
   background-color: #121826; border-color: #334155; }}
 {_R} [data-testid="stFileUploader"] button, {_R} [data-testid="stFileUploader"] button *, {_R} [data-testid="stDownloadButton"] button *, {_R} [data-testid="stButton"] button[kind="secondary"] * {{ color: #f1f5f9; }}
+{_R} [data-testid="stMetricValue"], {_R} [data-testid="stMetricValue"] * {{
+  font-size: clamp(1.05rem, 1.7vw, 1.9rem); white-space: normal; overflow: visible; text-overflow: clip; }}
+{_R} [data-testid="stMetricLabel"] * {{ white-space: normal; overflow: visible; text-overflow: clip; }}
 {_R} [data-testid="stMetric"], {_R} [data-testid="stExpander"] details {{ border-color: #334155; }}
 </style>"""
 
@@ -56,8 +64,8 @@ def style(fig, height=320, yfmt=None):
     fig.update_layout(height=height, margin=dict(l=8, r=8, t=16, b=8), showlegend=False,
                       paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)", font=dict(color=INK),
                       hoverlabel=dict(font_size=13))
-    fig.update_xaxes(showgrid=False, linecolor=GRID)
-    fig.update_yaxes(gridcolor=GRID, zerolinecolor=INK, tickformat=yfmt)
+    fig.update_xaxes(showgrid=False, linecolor=GRID, tickfont=dict(color=INK), title_font=dict(color=INK))
+    fig.update_yaxes(gridcolor=GRID, zerolinecolor=INK, tickformat=yfmt, tickfont=dict(color=INK), title_font=dict(color=INK))
     return fig
 
 
@@ -374,7 +382,7 @@ def _page_trades():
             fig = style(fig, 90 + 42 * len(t))
             fig.update_yaxes(autorange="reversed", showgrid=False)
             fig.update_xaxes(showgrid=True, gridcolor=GRID, zeroline=True, zerolinecolor=INK, tickformat=",.0f",
-                             title="淨損益（元）")
+                             title=dict(text="淨損益（元）", font=dict(color=INK)))
             st.plotly_chart(fig)
             for c in ("勝率", "停損執行率", "逆勢空單占比"):
                 t[c] = t[c].map(pct)
