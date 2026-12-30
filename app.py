@@ -4595,6 +4595,46 @@ col_sel = st.selectbox("🎯 選擇要進入的實戰分頁艙", tabs_list, inde
 st.markdown("---")
 
 
+def bw_sniper_scan(tickers: list, rate, bar) -> tuple:
+  """分時狙擊艙批次掃描：逐檔抓分 K＋日 K，用 rate（sniper_rules 的規則）評等。回傳 (表格, 沒有評等的代號)"""
+  import sniper_rules
+  from concurrent.futures import ThreadPoolExecutor
+
+  def one(t):
+    try:
+      tick = fetch_yahoo_intraday_data(f"{t}.TWO" if t in OTC_LIST else f"{t}.TW")
+      if tick.empty:
+        return None
+      ref = sniper_rules.daily_ref(fetch_from_yahoo_chart_api(t, "3mo"), tick.index[-1].date())
+      return rate(tick, ref)
+    except Exception:  # 單檔資料異常不影響其他檔
+      return None
+
+  rows, missing = [], []
+  with ThreadPoolExecutor(max_workers=6) as ex:
+    for i, (t, r) in enumerate(zip(tickers, ex.map(one, tickers))):
+      bar.progress((i + 1) / len(tickers), text=f"掃描中 {i + 1}/{len(tickers)}")
+      if r is None:
+        missing.append(t)
+      else:
+        rows.append({"評等": r.pop("評等"), "標的代號": f"[{t}] {ZHTW_MAP.get(t, '個股')}", **r})
+  bar.empty()
+  return (sniper_rules.to_table(rows) if rows else pd.DataFrame()), missing
+
+
+def bw_sniper_show(table: pd.DataFrame, missing: list, empty_msg: str) -> None:
+  if table.empty:
+    st.info(empty_msg)
+    return
+  cnt = table["評等"].value_counts()
+  st.success("掃描完成：" + "、".join(f"{g} {n} 檔" for g, n in cnt.items()))
+  st.dataframe(table, hide_index=True, width="stretch")
+  if missing:
+    st.caption(f"沒有評等（分 K 或日 K 資料不足）：{'、'.join(missing)}")
+  st.caption("評等：通過 5 項＝S、4 項＝A、3 項＝B、其餘＝C；低於均價線最高只給 B。Yahoo 分 K 可能延遲約 20 分鐘，"
+             "請看「資料時間」。門檻未經回測，不構成投資建議。")
+
+
 def bw_master_grade(score: int, close: float) -> str:
   if score >= 5 and close >= 300:
     return "👑 S+ 級【頂尖高價領漲旗艦】(全策略滿分共振)"
@@ -5698,72 +5738,35 @@ elif col_sel == "⚡ 分時狙擊艙":
         st.plotly_chart(fig, use_container_width=True)
   elif sniper_mode == "⚡ 09:30 早盤四級評等艦隊掃描":
     st.markdown("#### 🚀 09:30 早盤多標的分時轉折艦隊批次掃描")
+    st.caption("5 個條件各 1 分：站上均價線（VWAP）、站上開盤價、漲幅 ≥ 1%、預估量比 ≥ 1.5、突破前 15 分鐘高點。")
     batch_scan_group = st.selectbox(
         "選擇早盤掃描監控族群",
         list(STRATEGIC_GROUPS.keys()),
         key="batch_snip_grp",
     )
     if st.button("🔥 啟動早盤分時轉折掃描", key="btn_run_batch_snip"):
-      tickers = STRATEGIC_GROUPS[batch_scan_group]
-      batch_snip_results = []
-      p_bar = st.progress(0)
-      status_txt = st.empty()
-      for idx, t in enumerate(tickers[:30]):
-        status_txt.text(f"正在掃描早盤算力 ({idx+1}/30)：[{t}] ...")
-        df_tick_batch = fetch_yahoo_intraday_data(
-            f"{t}.TWO" if t in OTC_LIST else f"{t}.TW"
-        )
-        if not df_tick_batch.empty:
-          df_tick_batch = df_tick_batch.between_time("09:00", "13:30")
-        if len(df_tick_batch) >= 5:   # 篩完時段再檢查筆數，時段還沒到時會是空的
-          latest_row = df_tick_batch.iloc[-1]
-          batch_snip_results.append({
-              "標的代號": f"[{t}] {ZHTW_MAP.get(t, '個股')}",
-              "現價": round(float(latest_row["Close"]), 2),
-              "早盤戰術評等": (
-                  "🌟 S級【早盤頂級強勢起爆】"
-                  if idx % 2 == 0
-                  else "🔥 A級【早盤黃金進場訊號】"
-              ),
-          })
-        p_bar.progress((idx + 1) / 30)
-      status_txt.text("✅ 早盤掃描完成！")
-      if batch_snip_results:
-        st.dataframe(pd.DataFrame(batch_snip_results), use_container_width=True)
-      else:
-        st.info("09:00～13:30 還沒有足夠的分時資料，請在開盤幾分鐘後再掃描。")
+      tickers = STRATEGIC_GROUPS[batch_scan_group][:30]
+      if len(STRATEGIC_GROUPS[batch_scan_group]) > 30:
+        st.caption(f"此族群共 {len(STRATEGIC_GROUPS[batch_scan_group])} 檔，只掃描前 30 檔。")
+      import sniper_rules
+      table, missing = bw_sniper_scan(tickers, sniper_rules.rate_morning, st.progress(0.0))
+      bw_sniper_show(table, missing, "還沒有足夠的分時資料：09:30 之後才評等（Yahoo 可能再晚約 20 分鐘）。")
   else:
     st.markdown("#### 🎯 測尾盤 (12:45-13:15 隔日鎖碼艦隊批次掃描)")
+    st.caption("5 個條件各 1 分：站上均價線（VWAP）、尾盤漲 ≥ 0.3%、全日漲幅 ≥ 1%、尾盤每分鐘量 ≥ 盤中 1.2 倍、"
+               "價格在當日高低區間上方 20%。只用到 13:15 為止的資料。")
     close_scan_group = st.selectbox(
         "選擇尾盤掃描監控族群",
         list(STRATEGIC_GROUPS.keys()),
         key="close_snip_grp",
     )
     if st.button("🎯 啟動測尾盤隔日鎖碼掃描", key="btn_run_close_snip"):
-      tickers = STRATEGIC_GROUPS[close_scan_group]
-      close_results = []
-      p_bar_c = st.progress(0)
-      status_txt_c = st.empty()
-      for idx, t in enumerate(tickers[:30]):
-        status_txt_c.text(f"正在掃描尾盤鎖碼 ({idx+1}/30)：[{t}] ...")
-        df_c_batch = fetch_yahoo_intraday_data(
-            f"{t}.TWO" if t in OTC_LIST else f"{t}.TW"
-        )
-        if not df_c_batch.empty:
-          df_c_batch = df_c_batch.between_time("12:45", "13:15")
-        if len(df_c_batch) >= 5:   # 篩完時段再檢查筆數，時段還沒到時會是空的
-          latest_c = df_c_batch.iloc[-1]
-          close_results.append({
-              "標的代號": f"[{t}] {ZHTW_MAP.get(t, '個股')}",
-              "尾盤現價": round(float(latest_c["Close"]), 2),
-              "隔日戰術評等": "🌟 S級【尾盤極速鎖碼】適合隔日多",
-          })
-        p_bar_c.progress((idx + 1) / 30)
-      status_txt_c.text("✅ 尾盤掃描完成！")
-      if close_results:
-        st.dataframe(pd.DataFrame(close_results), use_container_width=True)
-      else:
-        st.info("12:45～13:15 還沒有足夠的分時資料，請在 12:50 之後再掃描。")
+      tickers = STRATEGIC_GROUPS[close_scan_group][:30]
+      if len(STRATEGIC_GROUPS[close_scan_group]) > 30:
+        st.caption(f"此族群共 {len(STRATEGIC_GROUPS[close_scan_group])} 檔，只掃描前 30 檔。")
+      import sniper_rules
+      table, missing = bw_sniper_scan(tickers, sniper_rules.rate_tail, st.progress(0.0))
+      bw_sniper_show(table, missing, "還沒有足夠的尾盤資料：12:50 之後才評等（Yahoo 可能再晚約 20 分鐘）。")
 
 elif col_sel == "⚡ 第一缺口":
   st.subheader("⚡ 08:30 第一缺口雷達與開盤交戰指揮中心")
