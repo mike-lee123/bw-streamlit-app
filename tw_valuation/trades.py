@@ -41,9 +41,10 @@ def read_file(name: str, blob: bytes) -> pd.DataFrame:
     else:
         rows = _csv_rows(blob)
     out = []
-    for row in rows:
-        if len(out) > MAX_ROWS:
-            raise LogError(f"日志超過 {MAX_ROWS:,} 列，請分段上傳。")
+    # 空白列也要計數：Excel 只要在第一百萬列放一格，前面的空列就會逐列補出來
+    for n, row in enumerate(rows):
+        if n > MAX_ROWS:
+            raise LogError(f"日志超過 {MAX_ROWS:,} 列（含空白列），請刪除多餘的列或分段上傳。")
         if len(row) > MAX_COLS:
             raise LogError(f"日志超過 {MAX_COLS} 欄，請用範本的欄位。")
         if any(isinstance(c, str) and len(c) > MAX_CELL for c in row):

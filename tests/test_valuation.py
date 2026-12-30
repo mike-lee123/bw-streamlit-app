@@ -153,3 +153,14 @@ def test_upload_limits(monkeypatch):
     monkeypatch.setattr(trades, "MAX_UNZIPPED_MB", 0)
     with pytest.raises(trades.LogError):
         trades.read_file("a.xlsx", buf.getvalue())
+
+
+def test_blank_rows_count_toward_limit():
+    from openpyxl import Workbook
+    wb = Workbook()
+    wb.active["A1"], wb.active["A1048576"] = "日期", 1
+    buf = io.BytesIO(); wb.save(buf)
+    assert len(buf.getvalue()) < 10_000
+    for blob in (buf.getvalue(), b"a\n" + b"\n" * 1_000_000 + b"1\n"):
+        with pytest.raises(trades.LogError, match="空白列"):
+            trades.read_file("a", blob)
