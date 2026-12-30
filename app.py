@@ -1237,7 +1237,7 @@ def fetch_multitimeframe_data(
 @st.cache_data(ttl=60)
 def fetch_yahoo_intraday_data(symbol: str) -> pd.DataFrame:
   try:
-    clean_sym = symbol.strip().replace(".TW", "").replace(".TWO", "")
+    clean_sym = symbol.strip().upper().replace(".TWO", "").replace(".TW", "")   # 先去 .TWO，否則 5475.TWO 會變成 5475O
     target_t = f"{clean_sym}.TWO" if clean_sym in OTC_LIST else f"{clean_sym}.TW"
     url = f"https://query1.finance.yahoo.com/v8/finance/chart/{target_t}"
     headers = {"User-Agent": "Mozilla/5.0"}
@@ -1259,7 +1259,8 @@ def fetch_yahoo_intraday_data(symbol: str) -> pd.DataFrame:
             "Close": quote.get("close", []),
             "Volume": quote.get("volume", []),
         },
-        index=pd.to_datetime([datetime.fromtimestamp(ts) for ts in timestamps]),
+        # 固定換成台北時間：雲端主機是 UTC，用主機時區會讓 between_time 篩不到盤中資料
+        index=pd.to_datetime(timestamps, unit="s", utc=True).tz_convert("Asia/Taipei").tz_localize(None),
     ).dropna(subset=["Close"])
     return df
   except:
@@ -5634,6 +5635,9 @@ elif col_sel == "⚡ 分時狙擊艙":
             .sort_index()
             .between_time("09:00", "13:30")
         )
+        if df_tick.empty:
+          st.warning("⚠️ 09:00～13:30 沒有分時資料，請在開盤後再試。")
+          st.stop()
         df_tick["VWAP"] = (df_tick["Close"] * df_tick["Volume"]).cumsum() / (
             df_tick["Volume"].cumsum() + 1e-8
         )
@@ -5709,8 +5713,9 @@ elif col_sel == "⚡ 分時狙擊艙":
         df_tick_batch = fetch_yahoo_intraday_data(
             f"{t}.TWO" if t in OTC_LIST else f"{t}.TW"
         )
-        if not df_tick_batch.empty and len(df_tick_batch) >= 5:
+        if not df_tick_batch.empty:
           df_tick_batch = df_tick_batch.between_time("09:00", "13:30")
+        if len(df_tick_batch) >= 5:   # 篩完時段再檢查筆數，時段還沒到時會是空的
           latest_row = df_tick_batch.iloc[-1]
           batch_snip_results.append({
               "標的代號": f"[{t}] {ZHTW_MAP.get(t, '個股')}",
@@ -5725,6 +5730,8 @@ elif col_sel == "⚡ 分時狙擊艙":
       status_txt.text("✅ 早盤掃描完成！")
       if batch_snip_results:
         st.dataframe(pd.DataFrame(batch_snip_results), use_container_width=True)
+      else:
+        st.info("09:00～13:30 還沒有足夠的分時資料，請在開盤幾分鐘後再掃描。")
   else:
     st.markdown("#### 🎯 測尾盤 (12:45-13:15 隔日鎖碼艦隊批次掃描)")
     close_scan_group = st.selectbox(
@@ -5742,8 +5749,9 @@ elif col_sel == "⚡ 分時狙擊艙":
         df_c_batch = fetch_yahoo_intraday_data(
             f"{t}.TWO" if t in OTC_LIST else f"{t}.TW"
         )
-        if not df_c_batch.empty and len(df_c_batch) >= 5:
+        if not df_c_batch.empty:
           df_c_batch = df_c_batch.between_time("12:45", "13:15")
+        if len(df_c_batch) >= 5:   # 篩完時段再檢查筆數，時段還沒到時會是空的
           latest_c = df_c_batch.iloc[-1]
           close_results.append({
               "標的代號": f"[{t}] {ZHTW_MAP.get(t, '個股')}",
@@ -5754,6 +5762,8 @@ elif col_sel == "⚡ 分時狙擊艙":
       status_txt_c.text("✅ 尾盤掃描完成！")
       if close_results:
         st.dataframe(pd.DataFrame(close_results), use_container_width=True)
+      else:
+        st.info("12:45～13:15 還沒有足夠的分時資料，請在 12:50 之後再掃描。")
 
 elif col_sel == "⚡ 第一缺口":
   st.subheader("⚡ 08:30 第一缺口雷達與開盤交戰指揮中心")
