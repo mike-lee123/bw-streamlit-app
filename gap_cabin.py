@@ -12,14 +12,19 @@
 """
 from __future__ import annotations
 
+import csv
+import io
+import json
 import re
 import tempfile
+import time as clock
 from datetime import date, datetime, time, timedelta
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
+import requests
 import streamlit as st
 
 from tw_gap import tw_data_convert as conv
@@ -573,11 +578,70 @@ def _ext_ma20(daily: pd.DataFrame | None, day: str):
     return round((prior.iloc[-1] / prior.iloc[-20:].mean() - 1) * 100, 2)
 
 
+# 每個市場兩個來源，依序嘗試（代號、名稱、收盤、成交值的欄名）。櫃買先用輕量版：完整版含大量權證，
+# 約 5.4 MB，櫃買中心忙碌時容易讀取逾時；輕量版股票相同，只是成交值不含零股。
+LIST_SOURCES = {
+    "上市": [(sc.TWSE_URL, ("Code", "Name", "ClosingPrice", "TradeValue")),
+             ("https://www.twse.com.tw/exchangeReport/STOCK_DAY_ALL?response=open_data",
+              ("證券代號", "證券名稱", "收盤價", "成交金額"))],
+    "上櫃": [("https://www.tpex.org.tw/openapi/v1/tpex_mainboard_quotes",
+              ("SecuritiesCompanyCode", "CompanyName", "Close", "TransactionAmount")),
+             (sc.TPEX_URL, ("SecuritiesCompanyCode", "CompanyName", "Close", "TransactionAmount"))],
+}
+LIST_TIMEOUT = 15              # 秒；逾時就換下一個來源
+
+
+def _fetch_list(url: str, keys: tuple) -> list:
+    """一個來源的當日收盤清單 → [(代號, 名稱, 收盤, 成交值)]，JSON 或 CSV 都可以。"""
+    response = requests.get(url, timeout=LIST_TIMEOUT, headers={"User-Agent": "Mozilla/5.0"})
+    response.raise_for_status()
+    text = response.content.decode("utf-8-sig")
+    items = json.loads(text) if text.lstrip().startswith("[") else csv.DictReader(io.StringIO(text))
+    rows = [(str(i.get(keys[0]) or "").strip(), str(i.get(keys[1]) or "").strip(),
+             sc._num(i.get(keys[2])), sc._num(i.get(keys[3]))) for i in items]
+    rows = [row for row in rows if re.fullmatch(r"[1-9]\d{3}", row[0])]      # 只留普通股
+    if not rows:
+        raise ValueError("清單是空的")
+    return rows
+
+
+@st.cache_data(ttl=600, show_spinner=False)
+def _market_rows(market: str) -> list:
+    """依序試各來源，全部失敗再試一輪；仍失敗才丟出例外（例外不會被快取）。"""
+    error = None
+    for attempt in range(2):
+        for url, keys in LIST_SOURCES[market]:
+            try:
+                return _fetch_list(url, keys)
+            except (requests.RequestException, ValueError, csv.Error) as failed:
+                error = failed
+        if not attempt:
+            clock.sleep(2)
+    raise RuntimeError(f"{market}股票清單抓不到，請稍後再試（{type(error).__name__}）")
+
+
+def _stock_universe(include_otc: bool) -> tuple:
+    """同 sc.stock_universe，加上備援。回傳 (清單, 警告)；只有一個市場抓不到時仍回傳另一個市場。"""
+    rows, warnings, error = [], [], None
+    for market in ("上市", "上櫃") if include_otc else ("上市",):
+        try:
+            rows += [(market, *row) for row in _market_rows(market)]
+        except RuntimeError as failed:
+            error = failed
+            warnings.append(f"{market}股票清單暫時抓不到，這次結果不含{market}股票，請稍後再掃一次。")
+    if not rows:
+        raise error
+    df = pd.DataFrame(rows, columns=["市場", "代號", "名稱", "清單收盤", "成交值"]).drop_duplicates("代號")
+    df["yahoo"] = df["代號"] + df["市場"].map({"上市": ".TW", "上櫃": ".TWO"})
+    df["成交值億"] = (df["成交值"] / 1e8).round(2)
+    return df.drop(columns="成交值").reset_index(drop=True), warnings
+
+
 def _run_scan(settings, progress):
     """同 tw_gap_scanner.scan，多回傳整理後的日 K，用來算綠燈評分（sync_gap.py 會覆蓋套件，所以寫在艙裡）。"""
     notes = []
     progress(0.01, "取得上市櫃清單…")
-    universe = sc.stock_universe(settings.include_otc)
+    universe, warnings = _stock_universe(settings.include_otc)
     pool = universe[(universe["成交值億"] >= settings.min_value_e8) & (universe["清單收盤"] >= settings.min_price)]
     notes.append(f"普通股 {len(universe)} 檔，成交值 ≥ {settings.min_value_e8:g} 億且股價 ≥ "
                  f"{settings.min_price:g} 元的 {len(pool)} 檔進入掃描")
@@ -587,7 +651,7 @@ def _run_scan(settings, progress):
     watch, daily_clean = sc.daily_screen(pool, daily_map, settings)
     notes.append(f"日線候選 {len(watch)} 檔")
     if watch.empty:
-        return watch, pd.DataFrame(), notes
+        return watch, pd.DataFrame(), notes, warnings
     days = max(1, min(59, settings.recent_days + 1))
     intraday_map = sc.batch_download(watch["yahoo"].tolist(), period=f"{days}d", interval="5m",
                                      chunk=60, progress=progress, start=0.62, span=0.35, label="5 分 K")
@@ -595,7 +659,7 @@ def _run_scan(settings, progress):
     if not result.empty:
         result["乖離MA20%"] = [_ext_ma20(daily_clean.get(y), d) for y, d in zip(result["yahoo"], result["最新交易日"])]
     progress(1.0, "完成")
-    return watch, result, notes
+    return watch, result, notes, warnings
 
 
 def _stop_pct(price, edge):
@@ -660,13 +724,13 @@ def _page_scan():
                                    recent_days=int(recent), include_no_gap=include_no_gap, fill_quiet=fill_quiet)
         bar = st.progress(0.0, "準備中…")
         try:
-            watch, result, notes = _run_scan(settings, lambda f, msg: bar.progress(min(1.0, f), msg))
+            watch, result, notes, warnings = _run_scan(settings, lambda f, msg: bar.progress(min(1.0, f), msg))
         except Exception as error:          # 網路、證交所 API 或 Yahoo 出錯
             bar.empty()
             st.error(f"掃描失敗：{error}")
             return
         bar.empty()
-        SS["gap_scan"] = dict(watch=watch, result=result, notes=notes, recent=int(recent), confirm=int(confirm),
+        SS["gap_scan"] = dict(watch=watch, result=result, notes=notes, warnings=warnings, recent=int(recent), confirm=int(confirm),
                               at=pd.Timestamp.now(tz=conv.TZ).strftime("%Y-%m-%d %H:%M"))   # 雲端主機是 UTC，固定用台北時間
 
     scan = SS.get("gap_scan")
@@ -677,6 +741,8 @@ def _page_scan():
     watch: pd.DataFrame = scan["watch"]
     result: pd.DataFrame = _with_lights(scan["result"])
     sig_col = f"近{scan['recent']}日訊號數"
+    for warning in scan.get("warnings", []):
+        st.warning(warning)
     st.caption(f"掃描時間 {scan['at']}　·　" + "　·　".join(scan["notes"]))
 
     tab_sig, tab_watch, tab_help = st.tabs(["盤中訊號", "日線候選（下一交易日觀察清單）", "怎麼看"])
