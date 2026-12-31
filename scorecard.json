@@ -6,17 +6,17 @@
    "n_5d": 2,
    "avg_excess_5d": 3.93,
    "hit_rate_5d": 50,
-   "n_20d": 1,
-   "avg_excess_20d": -1.86,
-   "hit_rate_20d": 100,
+   "n_20d": 2,
+   "avg_excess_20d": 4.93,
+   "hit_rate_20d": 50,
    "n_total": 2
   },
   {
    "signal_type": "🔴 轉弱但情緒還熱",
    "bias": "bear",
-   "n_5d": 7,
-   "avg_excess_5d": -0.99,
-   "hit_rate_5d": 71,
+   "n_5d": 9,
+   "avg_excess_5d": -1.17,
+   "hit_rate_5d": 78,
    "n_20d": 7,
    "avg_excess_20d": 6.81,
    "hit_rate_20d": 71,
@@ -25,12 +25,12 @@
   {
    "signal_type": "🟠 黑馬但法人倒貨",
    "bias": "bear",
-   "n_5d": 25,
+   "n_5d": 26,
    "avg_excess_5d": -1.24,
-   "hit_rate_5d": 68,
-   "n_20d": 17,
-   "avg_excess_20d": -1.35,
-   "hit_rate_20d": 53,
+   "hit_rate_5d": 69,
+   "n_20d": 18,
+   "avg_excess_20d": -0.82,
+   "hit_rate_20d": 50,
    "n_total": 41
   },
   {
@@ -123,8 +123,8 @@
    "n_5d": 21,
    "avg_excess_5d": 3.49,
    "hit_rate_5d": 0,
-   "n_20d": 20,
-   "avg_excess_20d": 0.14,
+   "n_20d": 21,
+   "avg_excess_20d": 0.03,
    "hit_rate_20d": 0
   },
   {
@@ -143,8 +143,8 @@
    "n_5d": 83,
    "avg_excess_5d": -0.57,
    "hit_rate_5d": 0,
-   "n_20d": 77,
-   "avg_excess_20d": -1.06,
+   "n_20d": 78,
+   "avg_excess_20d": -1.11,
    "hit_rate_20d": 0
   }
  ],

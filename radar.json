@@ -1349,9 +1349,9 @@
   "price_at_report": 138,
   "ret_5d": -10.87,
   "mkt_ret_5d": -6.35,
-  "ret_20d": null,
-  "mkt_ret_20d": null,
-  "inst_20d": null,
+  "ret_20d": -7.97,
+  "mkt_ret_20d": -5.86,
+  "inst_20d": -25786,
   "analyzed_at": "2026-12-02 17:39"
  },
  {
@@ -1424,9 +1424,9 @@
   "price_at_report": 93,
   "ret_5d": -8.06,
   "mkt_ret_5d": -6.35,
-  "ret_20d": null,
-  "mkt_ret_20d": null,
-  "inst_20d": null,
+  "ret_20d": -10.65,
+  "mkt_ret_20d": -5.86,
+  "inst_20d": -420,
   "analyzed_at": "2026-12-02 17:39"
  },
  {
